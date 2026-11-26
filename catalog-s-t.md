@@ -1438,11 +1438,27 @@
 | 볼링공 | lb | RG | Diff | Int. Diff | 코어 | 외피 / 출고 표면 | 출처 |
 |---|---:|---:|---:|---:|---|---|---|
 | 100P | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| 300A | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| 300C | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| 300C Solid | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| 300T | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| 400A Special Edition | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| 300A | 16 | 2.580 | 0.023 | — | Track Symmetric / Symmetrical | Gen MA (Moderate Angle) / 800 Abranet®, 1000, 2000, 4000 Abralon®, Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/300a>) |
+| 300A | 15 | 2.570 | 0.029 | — | Track Symmetric / Symmetrical | Gen MA (Moderate Angle) / 800 Abranet®, 1000, 2000, 4000 Abralon®, Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/300a>) |
+| 300A | 14 | 2.560 | 0.036 | — | Track Symmetric / Symmetrical | Gen MA (Moderate Angle) / 800 Abranet®, 1000, 2000, 4000 Abralon®, Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/300a>) |
+| 300A | 13 | 2.530 | 0.055 | — | Track Symmetric / Symmetrical | Gen MA (Moderate Angle) / 800 Abranet®, 1000, 2000, 4000 Abralon®, Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/300a>) |
+| 300A | 12 | 2.600 | 0.039 | — | Track Symmetric / Symmetrical | Gen MA (Moderate Angle) / 800 Abranet®, 1000, 2000, 4000 Abralon®, Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/300a>) |
+| 300C | 16 | 2.550 | 0.022 | — | Track Symmetric / Symmetric | LMP Gen 1 Reactive™ With Performance Pearl Additive / 500, 1000, 2000, 4000 Abralon® Sanded, Polished With Power House Factory Finish | [자료](<https://trackbowling.com/products/300c-1>) |
+| 300C | 15 | 2.550 | 0.025 | — | Track Symmetric / Symmetric | LMP Gen 1 Reactive™ With Performance Pearl Additive / 500, 1000, 2000, 4000 Abralon® Sanded, Polished With Power House Factory Finish | [자료](<https://trackbowling.com/products/300c-1>) |
+| 300C | 14 | 2.560 | 0.028 | — | Track Symmetric / Symmetric | LMP Gen 1 Reactive™ With Performance Pearl Additive / 500, 1000, 2000, 4000 Abralon® Sanded, Polished With Power House Factory Finish | [자료](<https://trackbowling.com/products/300c-1>) |
+| 300C Solid | 16 | 2.580 | 0.055 | — | DNA | Gen MC (Moderate Continuation) / 800 Abranet®, 1000, 2000, 4000 Abralon®, Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/300c>) |
+| 300C Solid | 15 | 2.580 | 0.055 | — | DNA | Gen MC (Moderate Continuation) / 800 Abranet®, 1000, 2000, 4000 Abralon®, Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/300c>) |
+| 300C Solid | 14 | 2.600 | 0.052 | — | DNA | Gen MC (Moderate Continuation) / 800 Abranet®, 1000, 2000, 4000 Abralon®, Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/300c>) |
+| 300C Solid | 13 | 2.530 | 0.055 | — | DNA | Gen MC (Moderate Continuation) / 800 Abranet®, 1000, 2000, 4000 Abralon®, Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/300c>) |
+| 300C Solid | 12 | 2.600 | 0.039 | — | DNA | Gen MC (Moderate Continuation) / 800 Abranet®, 1000, 2000, 4000 Abralon®, Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/300c>) |
+| 300T | 16 | 2.580 | 0.023 | — | Track Symmetric / Symmetric | LMP Gen1T Solid / 800, 1000, 2000, 4000 Abralon® | [자료](<https://trackbowling.com/products/300t>) |
+| 300T | 15 | 2.570 | 0.090 | — | Track Symmetric / Symmetric | LMP Gen1T Solid / 800, 1000, 2000, 4000 Abralon® | [자료](<https://trackbowling.com/products/300t>) |
+| 300T | 14 | 2.560 | 0.036 | — | Track Symmetric / Symmetric | LMP Gen1T Solid / 800, 1000, 2000, 4000 Abralon® | [자료](<https://trackbowling.com/products/300t>) |
+| 400A Special Edition | 16 | 2.580 | 0.055 | — | DNA / Symmetrical | Luxury MA / 500, 800, 1000, 2000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/400a-special-edition>) |
+| 400A Special Edition | 15 | 2.580 | 0.055 | — | DNA / Symmetrical | Luxury MA / 500, 800, 1000, 2000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/400a-special-edition>) |
+| 400A Special Edition | 14 | 2.600 | 0.052 | — | DNA / Symmetrical | Luxury MA / 500, 800, 1000, 2000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/400a-special-edition>) |
+| 400A Special Edition | 13 | 2.530 | 0.055 | — | DNA / Symmetrical | Luxury MA / 500, 800, 1000, 2000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/400a-special-edition>) |
+| 400A Special Edition | 12 | 2.600 | 0.039 | — | DNA / Symmetrical | Luxury MA / 500, 800, 1000, 2000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/400a-special-edition>) |
 | 405A | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | 405C | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | 407C | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
@@ -1452,51 +1468,142 @@
 | 408C Encore | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | 408C Triple Crown | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | 502A | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| 503A | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| 503C | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| 503T | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| 505A | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| 505C | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| 503A | 16 | 2.510 | 0.052 | — | Packman | Gen MA (Moderate Angle) / 800, 1000, 2000 Abralon®, Power House™ Factory Finish Polish | [자료](<https://trackbowling.com/products/503a>) |
+| 503A | 15 | 2.510 | 0.057 | — | Packman | Gen MA (Moderate Angle) / 800, 1000, 2000 Abralon®, Power House™ Factory Finish Polish | [자료](<https://trackbowling.com/products/503a>) |
+| 503A | 14 | 2.540 | 0.054 | — | Packman | Gen MA (Moderate Angle) / 800, 1000, 2000 Abralon®, Power House™ Factory Finish Polish | [자료](<https://trackbowling.com/products/503a>) |
+| 503A | 13 | 2.530 | 0.055 | — | Packman | Gen MA (Moderate Angle) / 800, 1000, 2000 Abralon®, Power House™ Factory Finish Polish | [자료](<https://trackbowling.com/products/503a>) |
+| 503A | 12 | 2.600 | 0.039 | — | Packman | Gen MA (Moderate Angle) / 800, 1000, 2000 Abralon®, Power House™ Factory Finish Polish | [자료](<https://trackbowling.com/products/503a>) |
+| 503C | 16 | 2.510 | 0.052 | — | Packman / Asymmetrical | MP Gen 4C / 800, 1000, 2000, 4000 Abralon® Polished With Power House Factory Finish | [자료](<https://trackbowling.com/products/503c>) |
+| 503C | 15 | 2.510 | 0.057 | — | Packman / Asymmetrical | MP Gen 4C / 800, 1000, 2000, 4000 Abralon® Polished With Power House Factory Finish | [자료](<https://trackbowling.com/products/503c>) |
+| 503C | 14 | 2.540 | 0.054 | — | Packman / Asymmetrical | MP Gen 4C / 800, 1000, 2000, 4000 Abralon® Polished With Power House Factory Finish | [자료](<https://trackbowling.com/products/503c>) |
+| 503T | 16 | 2.510 | 0.052 | — | Packman | Gen MT (Moderate Traction) / 800 Abranet®, 1000, 2000 Abralon® | [자료](<https://trackbowling.com/products/503t>) |
+| 503T | 15 | 2.510 | 0.057 | — | Packman | Gen MT (Moderate Traction) / 800 Abranet®, 1000, 2000 Abralon® | [자료](<https://trackbowling.com/products/503t>) |
+| 503T | 14 | 2.540 | 0.054 | — | Packman | Gen MT (Moderate Traction) / 800 Abranet®, 1000, 2000 Abralon® | [자료](<https://trackbowling.com/products/503t>) |
+| 503T | 13 | 2.530 | 0.055 | — | Packman | Gen MT (Moderate Traction) / 800 Abranet®, 1000, 2000 Abralon® | [자료](<https://trackbowling.com/products/503t>) |
+| 503T | 12 | 2.600 | 0.039 | — | Packman | Gen MT (Moderate Traction) / 800 Abranet®, 1000, 2000 Abralon® | [자료](<https://trackbowling.com/products/503t>) |
+| 505A | 16 | 2.490 | 0.040 | — | Shuffle | MP Gen 3 Reactive Pearl With Performance Additive / 2000 Abralon® Polished With Power House Factory Finish | [자료](<https://trackbowling.com/products/505a>) |
+| 505A | 15 | 2.480 | 0.040 | — | Shuffle | MP Gen 3 Reactive Pearl With Performance Additive / 2000 Abralon® Polished With Power House Factory Finish | [자료](<https://trackbowling.com/products/505a>) |
+| 505A | 14 | 2.460 | 0.046 | — | Shuffle | MP Gen 3 Reactive Pearl With Performance Additive / 2000 Abralon® Polished With Power House Factory Finish | [자료](<https://trackbowling.com/products/505a>) |
+| 505C | 16 | 2.490 | 0.005 | — | Shuttle / Asymmetrical | Reactive Pearl | [자료](<https://trackbowling.com/products/505c>) |
+| 505C | 15 | 2.480 | 0.040 | — | Shuttle / Asymmetrical | Reactive Pearl | [자료](<https://trackbowling.com/products/505c>) |
+| 505C | 14 | 2.460 | 0.040 | — | Shuttle / Asymmetrical | Reactive Pearl | [자료](<https://trackbowling.com/products/505c>) |
 | 505C Special Edition | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| 505C2 | 16 | 2.510 | 0.036 | — | Modified Kinetic / Asymmetrical | Gen MC (Moderate Continuation) / 800, 1000, 2000 Abralon® Polished With Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/505c2>) |
+| 505C2 | 15 | 2.490 | 0.038 | — | Modified Kinetic / Asymmetrical | Gen MC (Moderate Continuation) / 800, 1000, 2000 Abralon® Polished With Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/505c2>) |
+| 505C2 | 14 | 2.480 | 0.041 | — | Modified Kinetic / Asymmetrical | Gen MC (Moderate Continuation) / 800, 1000, 2000 Abralon® Polished With Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/505c2>) |
+| 505C2 | 13 | 2.530 | 0.055 | — | Modified Kinetic / Asymmetrical | Gen MC (Moderate Continuation) / 800, 1000, 2000 Abralon® Polished With Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/505c2>) |
+| 505C2 | 12 | 2.600 | 0.039 | — | Modified Kinetic / Asymmetrical | Gen MC (Moderate Continuation) / 800, 1000, 2000 Abralon® Polished With Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/505c2>) |
 | 505C² | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| 505T | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| 508A | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| 607A Special Edition | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| 706A | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| 706C/A | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| 706T | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| 714C | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| 715A | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| 715C | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| 715T | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| 716C | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| 716T | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| 718A | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| 505T | 16 | 2.490 | 0.040 | — | Shuttle / Asymmetrical | All New MP Gen 4 Reactive™ / 500, 1000, 2000, 4000 Abralon® | [자료](<https://trackbowling.com/products/505t>) |
+| 505T | 15 | 2.480 | 0.040 | — | Shuttle / Asymmetrical | All New MP Gen 4 Reactive™ / 500, 1000, 2000, 4000 Abralon® | [자료](<https://trackbowling.com/products/505t>) |
+| 505T | 14 | 2.460 | 0.046 | — | Shuttle / Asymmetrical | All New MP Gen 4 Reactive™ / 500, 1000, 2000, 4000 Abralon® | [자료](<https://trackbowling.com/products/505t>) |
+| 508A | 16 | 2.530 | 0.041 | — | Legion / Asymmetrical | MP Gen 4 Reactive Pearl / 800 Abranet®, 1000, 2000 Abralon®, With Power House™ Factory Finish Polish | [자료](<https://trackbowling.com/products/508a>) |
+| 508A | 15 | 2.510 | 0.049 | — | Legion / Asymmetrical | MP Gen 4 Reactive Pearl / 800 Abranet®, 1000, 2000 Abralon®, With Power House™ Factory Finish Polish | [자료](<https://trackbowling.com/products/508a>) |
+| 508A | 14 | 2.530 | 0.047 | — | Legion / Asymmetrical | MP Gen 4 Reactive Pearl / 800 Abranet®, 1000, 2000 Abralon®, With Power House™ Factory Finish Polish | [자료](<https://trackbowling.com/products/508a>) |
+| 607A Special Edition | 16 | 2.460 | 0.039 | — | Modified Legion / Asymmetrical | “Se 6” GEN1 Reactive™ / 500, 1000, 2000, 2000 Abralon® Sanded, Polished With Power House Factory Finish | [자료](<https://trackbowling.com/products/607a-special-edition>) |
+| 607A Special Edition | 15 | 2.480 | 0.045 | — | Modified Legion / Asymmetrical | “Se 6” GEN1 Reactive™ / 500, 1000, 2000, 2000 Abralon® Sanded, Polished With Power House Factory Finish | [자료](<https://trackbowling.com/products/607a-special-edition>) |
+| 607A Special Edition | 14 | 2.510 | 0.037 | — | Modified Legion / Asymmetrical | “Se 6” GEN1 Reactive™ / 500, 1000, 2000, 2000 Abralon® Sanded, Polished With Power House Factory Finish | [자료](<https://trackbowling.com/products/607a-special-edition>) |
+| 706A | 16 | 2.530 | 0.047 | — | Helmet | Gen XA (Xtra Angle) / Abranet®, 1000, 2000 Abralon®, Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/706a>) |
+| 706A | 15 | 2.520 | 0.053 | — | Helmet | Gen XA (Xtra Angle) / Abranet®, 1000, 2000 Abralon®, Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/706a>) |
+| 706A | 14 | 2.540 | 0.054 | — | Helmet | Gen XA (Xtra Angle) / Abranet®, 1000, 2000 Abralon®, Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/706a>) |
+| 706A | 13 | 2.530 | 0.055 | — | Helmet | Gen XA (Xtra Angle) / Abranet®, 1000, 2000 Abralon®, Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/706a>) |
+| 706A | 12 | 2.600 | 0.039 | — | Helmet | Gen XA (Xtra Angle) / Abranet®, 1000, 2000 Abralon®, Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/706a>) |
+| 706C/A | 16 | 2.530 | 0.047 | — | Helmet / Asymmetrical | Gen X C/A Hybrid / 500 Abralon® /1500 Abranet Soft Polished With Power House Factory Finish Polish™ | [자료](<https://trackbowling.com/products/706c-a>) |
+| 706C/A | 15 | 2.520 | 0.053 | — | Helmet / Asymmetrical | Gen X C/A Hybrid / 500 Abralon® /1500 Abranet Soft Polished With Power House Factory Finish Polish™ | [자료](<https://trackbowling.com/products/706c-a>) |
+| 706C/A | 14 | 2.540 | 0.054 | — | Helmet / Asymmetrical | Gen X C/A Hybrid / 500 Abralon® /1500 Abranet Soft Polished With Power House Factory Finish Polish™ | [자료](<https://trackbowling.com/products/706c-a>) |
+| 706C/A | 13 | 2.530 | 0.055 | — | Helmet / Asymmetrical | Gen X C/A Hybrid / 500 Abralon® /1500 Abranet Soft Polished With Power House Factory Finish Polish™ | [자료](<https://trackbowling.com/products/706c-a>) |
+| 706C/A | 12 | 2.600 | 0.039 | — | Helmet / Asymmetrical | Gen X C/A Hybrid / 500 Abralon® /1500 Abranet Soft Polished With Power House Factory Finish Polish™ | [자료](<https://trackbowling.com/products/706c-a>) |
+| 706T | 16 | 2.530 | 0.047 | — | Helmet | Gen XT (Xtra Traction) / 800, 1000, 2000, 2000 Abralon® | [자료](<https://trackbowling.com/products/706t>) |
+| 706T | 15 | 2.520 | 0.053 | — | Helmet | Gen XT (Xtra Traction) / 800, 1000, 2000, 2000 Abralon® | [자료](<https://trackbowling.com/products/706t>) |
+| 706T | 14 | 2.540 | 0.054 | — | Helmet | Gen XT (Xtra Traction) / 800, 1000, 2000, 2000 Abralon® | [자료](<https://trackbowling.com/products/706t>) |
+| 706T | 13 | 2.530 | 0.055 | — | Helmet | Gen XT (Xtra Traction) / 800, 1000, 2000, 2000 Abralon® | [자료](<https://trackbowling.com/products/706t>) |
+| 706T | 12 | 2.600 | 0.039 | — | Helmet | Gen XT (Xtra Traction) / 800, 1000, 2000, 2000 Abralon® | [자료](<https://trackbowling.com/products/706t>) |
+| 714C | 16 | 2.530 | 0.044 | — | Asymmetrical | Gen Xc / 800 Abranet®,1000 ,2000, 3000 Abralon® | [자료](<https://trackbowling.com/products/714c>) |
+| 714C | 15 | 2.520 | 0.052 | — | Asymmetrical | Gen Xc / 800 Abranet®,1000 ,2000, 3000 Abralon® | [자료](<https://trackbowling.com/products/714c>) |
+| 714C | 14 | 2.540 | 0.049 | — | Asymmetrical | Gen Xc / 800 Abranet®,1000 ,2000, 3000 Abralon® | [자료](<https://trackbowling.com/products/714c>) |
+| 714C | 13 | 2.530 | 0.055 | — | Asymmetrical | Gen Xc / 800 Abranet®,1000 ,2000, 3000 Abralon® | [자료](<https://trackbowling.com/products/714c>) |
+| 714C | 12 | 2.600 | 0.039 | — | Asymmetrical | Gen Xc / 800 Abranet®,1000 ,2000, 3000 Abralon® | [자료](<https://trackbowling.com/products/714c>) |
+| 715A | 16 | 2.560 | 0.046 | — | Catback / Asymmetrical | Reactive / 4000 Grit Abralon®, Polished With Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/715a>) |
+| 715A | 15 | 2.520 | 0.052 | — | Catback / Asymmetrical | Reactive / 4000 Grit Abralon®, Polished With Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/715a>) |
+| 715A | 14 | 2.530 | 0.045 | — | Catback / Asymmetrical | Reactive / 4000 Grit Abralon®, Polished With Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/715a>) |
+| 715C | 16 | 2.560 | 0.046 | — | Catback / Asymmetrical | UMP Gen 4C With Pearl Essence / 2000 Abralon® with Power House Factory Finish | [자료](<https://trackbowling.com/products/715c>) |
+| 715C | 15 | 2.520 | 0.052 | — | Catback / Asymmetrical | UMP Gen 4C With Pearl Essence / 2000 Abralon® with Power House Factory Finish | [자료](<https://trackbowling.com/products/715c>) |
+| 715C | 14 | 2.530 | 0.045 | — | Catback / Asymmetrical | UMP Gen 4C With Pearl Essence / 2000 Abralon® with Power House Factory Finish | [자료](<https://trackbowling.com/products/715c>) |
+| 715T | 16 | 2.560 | 0.046 | — | Catback / Asymmetrical | UMP Gen4T / 500, 1000, 2000 Abralon® | [자료](<https://trackbowling.com/products/715t>) |
+| 715T | 15 | 2.520 | 0.052 | — | Catback / Asymmetrical | UMP Gen4T / 500, 1000, 2000 Abralon® | [자료](<https://trackbowling.com/products/715t>) |
+| 715T | 14 | 2.530 | 0.045 | — | Catback / Asymmetrical | UMP Gen4T / 500, 1000, 2000 Abralon® | [자료](<https://trackbowling.com/products/715t>) |
+| 716C | 16 | 2.520 | 0.045 | — | Modified Robot | UMP Gen 5C Solid / 500, 1000, 2000 Abralon® Polished With Power House Factory Finish | [자료](<https://trackbowling.com/products/716c>) |
+| 716C | 15 | 2.510 | 0.057 | — | Modified Robot | UMP Gen 5C Solid / 500, 1000, 2000 Abralon® Polished With Power House Factory Finish | [자료](<https://trackbowling.com/products/716c>) |
+| 716C | 14 | 2.540 | 0.051 | — | Modified Robot | UMP Gen 5C Solid / 500, 1000, 2000 Abralon® Polished With Power House Factory Finish | [자료](<https://trackbowling.com/products/716c>) |
+| 716T | 16 | 2.520 | 0.051 | — | Modified Robot | Gen XT (Xtra Traction) / Abralon® 500, 1,000, 2,000 | [자료](<https://trackbowling.com/products/716t>) |
+| 716T | 15 | 2.510 | 0.057 | — | Modified Robot | Gen XT (Xtra Traction) / Abralon® 500, 1,000, 2,000 | [자료](<https://trackbowling.com/products/716t>) |
+| 716T | 14 | 2.540 | 0.045 | — | Modified Robot | Gen XT (Xtra Traction) / Abralon® 500, 1,000, 2,000 | [자료](<https://trackbowling.com/products/716t>) |
+| 718A | 16 | 2.510 | 0.055 | — | Robot / Asymmetrical | UMP Gen 4A Reactive™ Pearl / 800, 1000, 2000, 2000 Abralon® Sanded, Polished With Power House Factory Finish | [자료](<https://trackbowling.com/products/718a>) |
+| 718A | 15 | 2.500 | 0.058 | — | Robot / Asymmetrical | UMP Gen 4A Reactive™ Pearl / 800, 1000, 2000, 2000 Abralon® Sanded, Polished With Power House Factory Finish | [자료](<https://trackbowling.com/products/718a>) |
+| 718A | 14 | 2.480 | 0.054 | — | Robot / Asymmetrical | UMP Gen 4A Reactive™ Pearl / 800, 1000, 2000, 2000 Abralon® Sanded, Polished With Power House Factory Finish | [자료](<https://trackbowling.com/products/718a>) |
 | 718A (Orange Pin) | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| 811A Special Edition | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| 811C/T | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| 811A Special Edition | 16 | 2.510 | 0.040 | — | Legion 2 Turbo / Asymmetrical | SE8 Gen1 / 500, 1000, 2000 Abralon®, Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/811a-special-edition>) |
+| 811A Special Edition | 15 | 2.501 | 0.046 | — | Legion 2 Turbo / Asymmetrical | SE8 Gen1 / 500, 1000, 2000 Abralon®, Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/811a-special-edition>) |
+| 811A Special Edition | 14 | 2.510 | 0.048 | — | Legion 2 Turbo / Asymmetrical | SE8 Gen1 / 500, 1000, 2000 Abralon®, Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/811a-special-edition>) |
+| 811C/T | 16 | 2.510 | 0.040 | — | Legion 2 Turbo / Asymmetrical | Gen X C/T Hybrid / 800 Abranet®,1000, 2000, 4000 Abralon® | [자료](<https://trackbowling.com/products/811c-t>) |
+| 811C/T | 15 | 2.500 | 0.046 | — | Legion 2 Turbo / Asymmetrical | Gen X C/T Hybrid / 800 Abranet®,1000, 2000, 4000 Abralon® | [자료](<https://trackbowling.com/products/811c-t>) |
+| 811C/T | 14 | 2.510 | 0.048 | — | Legion 2 Turbo / Asymmetrical | Gen X C/T Hybrid / 800 Abranet®,1000, 2000, 4000 Abralon® | [자료](<https://trackbowling.com/products/811c-t>) |
+| 811C/T | 13 | 2.530 | 0.055 | — | Legion 2 Turbo / Asymmetrical | Gen X C/T Hybrid / 800 Abranet®,1000, 2000, 4000 Abralon® | [자료](<https://trackbowling.com/products/811c-t>) |
+| 811C/T | 12 | 2.600 | 0.039 | — | Legion 2 Turbo / Asymmetrical | Gen X C/T Hybrid / 800 Abranet®,1000, 2000, 4000 Abralon® | [자료](<https://trackbowling.com/products/811c-t>) |
 | 811C/T Solid | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | 812T | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| 910A | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| 910A | 16 | 2.510 | 0.042 | — | Face / Asymmetrical | Gen EA (Extreme Angle) / 500 Abralon® /1500 Abranet™ Soft Polished With Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/910a>) |
+| 910A | 15 | 2.500 | 0.049 | — | Face / Asymmetrical | Gen EA (Extreme Angle) / 500 Abralon® /1500 Abranet™ Soft Polished With Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/910a>) |
+| 910A | 14 | 2.520 | 0.052 | — | Face / Asymmetrical | Gen EA (Extreme Angle) / 500 Abralon® /1500 Abranet™ Soft Polished With Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/910a>) |
+| 910A | 13 | 2.530 | 0.055 | — | Face / Asymmetrical | Gen EA (Extreme Angle) / 500 Abralon® /1500 Abranet™ Soft Polished With Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/910a>) |
+| 910A | 12 | 2.600 | 0.039 | — | Face / Asymmetrical | Gen EA (Extreme Angle) / 500 Abralon® /1500 Abranet™ Soft Polished With Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/910a>) |
 | 911T | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| 912T | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| 912T | 16 | 2.510 | 0.040 | 0.010 | Legion 2 Turbo / Asymmetrical | Gen ET (Extreme Traction) / 800, 800, 1500, 1500 Abranet® | [자료](<https://trackbowling.com/products/912t>) |
+| 912T | 15 | 2.500 | 0.046 | 0.011 | Legion 2 Turbo / Asymmetrical | Gen ET (Extreme Traction) / 800, 800, 1500, 1500 Abranet® | [자료](<https://trackbowling.com/products/912t>) |
+| 912T | 14 | 2.510 | 0.048 | 0.012 | Legion 2 Turbo / Asymmetrical | Gen ET (Extreme Traction) / 800, 800, 1500, 1500 Abranet® | [자료](<https://trackbowling.com/products/912t>) |
+| 912T | 13 | 2.530 | 0.055 | — | Legion 2 Turbo / Asymmetrical | Gen ET (Extreme Traction) / 800, 800, 1500, 1500 Abranet® | [자료](<https://trackbowling.com/products/912t>) |
+| 912T | 12 | 2.600 | 0.039 | — | Legion 2 Turbo / Asymmetrical | Gen ET (Extreme Traction) / 800, 800, 1500, 1500 Abranet® | [자료](<https://trackbowling.com/products/912t>) |
+| 916 All Terrain | 16 | 2.550 | 0.052 | — | Modified Leggo 2 / Asymmetrical | HP Gen 4 “All Terrain” / 500, 1000, 2000, 2000 Abralon® | [자료](<https://trackbowling.com/products/916-all-terrain>) |
+| 916 All Terrain | 15 | 2.530 | 0.055 | — | Modified Leggo 2 / Asymmetrical | HP Gen 4 “All Terrain” / 500, 1000, 2000, 2000 Abralon® | [자료](<https://trackbowling.com/products/916-all-terrain>) |
+| 916 All Terrain | 14 | 2.560 | 0.051 | — | Modified Leggo 2 / Asymmetrical | HP Gen 4 “All Terrain” / 500, 1000, 2000, 2000 Abralon® | [자료](<https://trackbowling.com/products/916-all-terrain>) |
 | 916AT All Terrain | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | 916AT Teal/Purple/Burgundy | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| 919C | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| 920A | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| 920T | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| 930T | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| 919C | 16 | 2.540 | 0.050 | — | Edge / Asymmetrical | New Haze HP9C / 500, 1000, 2000, 3000 Abralon® | [자료](<https://trackbowling.com/products/919c>) |
+| 919C | 15 | 2.530 | 0.049 | — | Edge / Asymmetrical | New Haze HP9C / 500, 1000, 2000, 3000 Abralon® | [자료](<https://trackbowling.com/products/919c>) |
+| 919C | 14 | 2.540 | 0.043 | — | Edge / Asymmetrical | New Haze HP9C / 500, 1000, 2000, 3000 Abralon® | [자료](<https://trackbowling.com/products/919c>) |
+| 920A | 16 | 2.560 | 0.053 | — | Modified Leggo | HP Gen 3 Pearl / 4000 Sanded | [자료](<https://trackbowling.com/products/920a>) |
+| 920A | 15 | 2.570 | 0.057 | — | Modified Leggo | HP Gen 3 Pearl / 4000 Sanded | [자료](<https://trackbowling.com/products/920a>) |
+| 920A | 14 | 2.580 | 0.050 | — | Modified Leggo | HP Gen 3 Pearl / 4000 Sanded | [자료](<https://trackbowling.com/products/920a>) |
+| 920T | 16 | 2.560 | 0.053 | — | Modified Leggo / Asymmetrical | Intermix Hybrid Technology / 500, 1000, 2000, 4000 Abralon® | [자료](<https://trackbowling.com/products/920t>) |
+| 920T | 15 | 2.570 | 0.057 | — | Modified Leggo / Asymmetrical | Intermix Hybrid Technology / 500, 1000, 2000, 4000 Abralon® | [자료](<https://trackbowling.com/products/920t>) |
+| 920T | 14 | 2.580 | 0.050 | — | Modified Leggo / Asymmetrical | Intermix Hybrid Technology / 500, 1000, 2000, 4000 Abralon® | [자료](<https://trackbowling.com/products/920t>) |
+| 930T | 16 | 2.540 | 0.049 | — | Reactive | Reactive / 4000 Grit Abralon® Sanded | [자료](<https://trackbowling.com/products/930t>) |
+| 930T | 15 | 2.480 | 0.056 | — | Reactive | Reactive / 4000 Grit Abralon® Sanded | [자료](<https://trackbowling.com/products/930t>) |
+| 930T | 14 | 2.540 | 0.053 | — | Reactive | Reactive / 4000 Grit Abralon® Sanded | [자료](<https://trackbowling.com/products/930t>) |
 | ABS K.O Punch Pro | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Alias | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Alias | 16 | 2.500 | 0.047 | — | Alias / Asymmetrical | Prime Hybrid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/alias>) |
+| Alias | 15 | 2.490 | 0.054 | — | Alias / Asymmetrical | Prime Hybrid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/alias>) |
+| Alias | 14 | 2.510 | 0.054 | — | Alias / Asymmetrical | Prime Hybrid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/alias>) |
+| Alias | 13 | 2.580 | 0.049 | — | Alias / Asymmetrical | Prime Hybrid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/alias>) |
+| Alias | 12 | 2.610 | 0.046 | — | Alias / Asymmetrical | Prime Hybrid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/alias>) |
 | Alias Xpress | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Animal | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Animal Untamed | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Archetype | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Archetype Hybrid | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Archetype | 16 | 2.526 | 0.046 | 0.018 | I-Core 3.0 Slim / Asymmetrical | QR-11 Solid / 500, 1500 Siaair | [자료](<https://trackbowling.com/products/archetype>) |
+| Archetype | 15 | 2.518 | 0.053 | 0.020 | I-Core 3.0 Slim / Asymmetrical | QR-11 Solid / 500, 1500 Siaair | [자료](<https://trackbowling.com/products/archetype>) |
+| Archetype | 14 | 2.523 | 0.053 | 0.024 | I-Core 3.0 Slim / Asymmetrical | QR-11 Solid / 500, 1500 Siaair | [자료](<https://trackbowling.com/products/archetype>) |
+| Archetype | 13 | 2.597 | 0.041 | 0.014 | I-Core 3.0 Slim / Asymmetrical | QR-11 Solid / 500, 1500 Siaair | [자료](<https://trackbowling.com/products/archetype>) |
+| Archetype | 12 | 2.593 | 0.041 | 0.014 | I-Core 3.0 Slim / Asymmetrical | QR-11 Solid / 500, 1500 Siaair | [자료](<https://trackbowling.com/products/archetype>) |
+| Archetype Hybrid | 16 | 2.526 | 0.046 | 0.018 | I-Core 3.0 Slim / Asymmetrical | QR-11 Hybrid (HK22) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/archetype-hybrid>) |
+| Archetype Hybrid | 15 | 2.518 | 0.053 | 0.020 | I-Core 3.0 Slim / Asymmetrical | QR-11 Hybrid (HK22) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/archetype-hybrid>) |
+| Archetype Hybrid | 14 | 2.523 | 0.053 | 0.024 | I-Core 3.0 Slim / Asymmetrical | QR-11 Hybrid (HK22) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/archetype-hybrid>) |
+| Archetype Hybrid | 13 | 2.597 | 0.041 | 0.014 | I-Core 3.0 Slim / Asymmetrical | QR-11 Hybrid (HK22) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/archetype-hybrid>) |
+| Archetype Hybrid | 12 | 2.593 | 0.041 | 0.014 | I-Core 3.0 Slim / Asymmetrical | QR-11 Hybrid (HK22) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/archetype-hybrid>) |
 | Archetype Red-Blue | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Archetype Rose/Sea | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Arsenal | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Arsenal Aggressive | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Arsenal Angular | — | — | — | — | Morpheus Radical Symmetric / Symmetrical | Peal Particle / Clean N Sheen | [자료](<https://trackbowling.com/products/arsenal-angular>) |
 | Arsenal Artillery | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Arsenal Reactive | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Assassin | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
@@ -1505,19 +1612,47 @@
 | Boxing Glove | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Code Red Special Edition | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Crash | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Criterion | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Criterion Hybrid | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Criterion Inverse | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Criterion | 16 | 2.509 | 0.046 | 0.015 | Criterion M.D. / Asymmetrical | QR-12 Solid (HK22C) / 500, 2000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/criterion>) |
+| Criterion | 15 | 2.500 | 0.052 | 0.018 | Criterion M.D. / Asymmetrical | QR-12 Solid (HK22C) / 500, 2000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/criterion>) |
+| Criterion | 14 | 2.504 | 0.052 | 0.018 | Criterion M.D. / Asymmetrical | QR-12 Solid (HK22C) / 500, 2000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/criterion>) |
+| Criterion | 13 | 2.597 | 0.041 | 0.014 | Criterion M.D. / Asymmetrical | QR-12 Solid (HK22C) / 500, 2000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/criterion>) |
+| Criterion | 12 | 2.593 | 0.041 | 0.014 | Criterion M.D. / Asymmetrical | QR-12 Solid (HK22C) / 500, 2000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/criterion>) |
+| Criterion Hybrid | 16 | 2.509 | 0.046 | 0.015 | Criterion M.D. / Asymmetrical | Super Response Hybrid (HK22C) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/criterion-hybrid>) |
+| Criterion Hybrid | 15 | 2.500 | 0.052 | 0.018 | Criterion M.D. / Asymmetrical | Super Response Hybrid (HK22C) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/criterion-hybrid>) |
+| Criterion Hybrid | 14 | 2.504 | 0.052 | 0.018 | Criterion M.D. / Asymmetrical | Super Response Hybrid (HK22C) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/criterion-hybrid>) |
+| Criterion Hybrid | 13 | 2.597 | 0.041 | 0.014 | Criterion M.D. / Asymmetrical | Super Response Hybrid (HK22C) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/criterion-hybrid>) |
+| Criterion Hybrid | 12 | 2.593 | 0.041 | 0.014 | Criterion M.D. / Asymmetrical | Super Response Hybrid (HK22C) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/criterion-hybrid>) |
+| Criterion Inverse | 16 | 2.506 | 0.041 | 0.014 | Criterion I.D. / Asymmetrical | Super Response Pearl (HK22C) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/criterion-inverse>) |
+| Criterion Inverse | 15 | 2.496 | 0.047 | 0.016 | Criterion I.D. / Asymmetrical | Super Response Pearl (HK22C) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/criterion-inverse>) |
+| Criterion Inverse | 14 | 2.499 | 0.047 | 0.016 | Criterion I.D. / Asymmetrical | Super Response Pearl (HK22C) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/criterion-inverse>) |
+| Criterion Inverse | 13 | 2.597 | 0.041 | 0.014 | Criterion I.D. / Asymmetrical | Super Response Pearl (HK22C) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/criterion-inverse>) |
+| Criterion Inverse | 12 | 2.593 | 0.041 | 0.014 | Criterion I.D. / Asymmetrical | Super Response Pearl (HK22C) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/criterion-inverse>) |
 | Critical Mass (Black/Smoke) | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Critical Mass (Purple) | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Critical Mass Code Red | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Crunch | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Crunch Time | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Cyborg | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Cyborg | 16 | 2.490 | 0.037 | — | Cyborg / Asymmetrical | QR-7 Hybrid / 500, 3000 Abralon® | [자료](<https://trackbowling.com/products/cyborg>) |
+| Cyborg | 15 | 2.480 | 0.043 | — | Cyborg / Asymmetrical | QR-7 Hybrid / 500, 3000 Abralon® | [자료](<https://trackbowling.com/products/cyborg>) |
+| Cyborg | 14 | 2.500 | 0.044 | — | Cyborg / Asymmetrical | QR-7 Hybrid / 500, 3000 Abralon® | [자료](<https://trackbowling.com/products/cyborg>) |
+| Cyborg | 13 | 2.530 | — | — | Cyborg / Asymmetrical | QR-7 Hybrid / 500, 3000 Abralon® | [자료](<https://trackbowling.com/products/cyborg>) |
+| Cyborg | 12 | 2.600 | 0.039 | — | Cyborg / Asymmetrical | QR-7 Hybrid / 500, 3000 Abralon® | [자료](<https://trackbowling.com/products/cyborg>) |
 | Cyborg (Yellow Pin) | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Cyborg Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Cypher | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Cypher Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Cyborg Pearl | 16 | 2.490 | 0.037 | — | Cyborg / Asymmetrical | QR-7 Pearl / 500, 1000 Abralon® Polished With Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/cyborg-pearl>) |
+| Cyborg Pearl | 15 | 2.480 | 0.043 | — | Cyborg / Asymmetrical | QR-7 Pearl / 500, 1000 Abralon® Polished With Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/cyborg-pearl>) |
+| Cyborg Pearl | 14 | 2.500 | 0.044 | — | Cyborg / Asymmetrical | QR-7 Pearl / 500, 1000 Abralon® Polished With Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/cyborg-pearl>) |
+| Cyborg Pearl | 13 | 2.530 | 0.055 | — | Cyborg / Asymmetrical | QR-7 Pearl / 500, 1000 Abralon® Polished With Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/cyborg-pearl>) |
+| Cyborg Pearl | 12 | 2.600 | 0.039 | — | Cyborg / Asymmetrical | QR-7 Pearl / 500, 1000 Abralon® Polished With Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/cyborg-pearl>) |
+| Cypher | 16 | 2.551 | 0.040 | — | Synergy | MR-8 Solid (HK22) / 500, 1000, 2000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/cypher>) |
+| Cypher | 15 | 2.540 | 0.047 | — | Synergy | MR-8 Solid (HK22) / 500, 1000, 2000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/cypher>) |
+| Cypher | 14 | 2.568 | 0.047 | — | Synergy | MR-8 Solid (HK22) / 500, 1000, 2000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/cypher>) |
+| Cypher | 13 | 2.582 | 0.042 | — | Synergy | MR-8 Solid (HK22) / 500, 1000, 2000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/cypher>) |
+| Cypher | 12 | 2.605 | 0.042 | — | Synergy | MR-8 Solid (HK22) / 500, 1000, 2000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/cypher>) |
+| Cypher Pearl | 16 | 2.551 | 0.040 | — | Synergy | Prime Response Pearl (HK22) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/cypher-pearl>) |
+| Cypher Pearl | 15 | 2.540 | 0.047 | — | Synergy | Prime Response Pearl (HK22) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/cypher-pearl>) |
+| Cypher Pearl | 14 | 2.568 | 0.047 | — | Synergy | Prime Response Pearl (HK22) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/cypher-pearl>) |
+| Cypher Pearl | 13 | 2.582 | 0.042 | — | Synergy | Prime Response Pearl (HK22) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/cypher-pearl>) |
+| Cypher Pearl | 12 | 2.605 | 0.042 | — | Synergy | Prime Response Pearl (HK22) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/cypher-pearl>) |
 | Darkside | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Desert Heat | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Domino | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
@@ -1539,24 +1674,58 @@
 | Freak Out Blue/Red/Silver | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Freak-A-Zoid | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Havoc | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Heat | 16 | 2.510 | 0.033 | — | Modified Tri-Core | DR-7 Solid / 500, 1000, 2000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/heat>) |
+| Heat | 15 | 2.500 | 0.038 | — | Modified Tri-Core | DR-7 Solid / 500, 1000, 2000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/heat>) |
+| Heat | 14 | 2.510 | 0.038 | — | Modified Tri-Core | DR-7 Solid / 500, 1000, 2000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/heat>) |
+| Heat | 13 | 2.574 | 0.040 | — | Modified Tri-Core | DR-7 Solid / 500, 1000, 2000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/heat>) |
+| Heat | 12 | 2.597 | 0.040 | — | Modified Tri-Core | DR-7 Solid / 500, 1000, 2000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/heat>) |
 | Heat 2 Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Heat Black/Purple/Silver | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Heat Black/Purple/Silver (Orange Pin) | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Heat Blast | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Heat Burgundy | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Heat Lava | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Heat Maroon Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Heat Lava | 16 | 2.510 | 0.033 | — | Modified Tri-Core / Symmetric | Qr-7 Pearl / 500, 1000 Abralon® Polished With Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/heat-lava>) |
+| Heat Lava | 15 | 2.500 | 0.038 | — | Modified Tri-Core / Symmetric | Qr-7 Pearl / 500, 1000 Abralon® Polished With Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/heat-lava>) |
+| Heat Lava | 14 | 2.490 | 0.045 | — | Modified Tri-Core / Symmetric | Qr-7 Pearl / 500, 1000 Abralon® Polished With Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/heat-lava>) |
+| Heat Lava | 13 | 2.530 | 0.055 | — | Modified Tri-Core / Symmetric | Qr-7 Pearl / 500, 1000 Abralon® Polished With Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/heat-lava>) |
+| Heat Lava | 12 | 2.600 | 0.039 | — | Modified Tri-Core / Symmetric | Qr-7 Pearl / 500, 1000 Abralon® Polished With Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/heat-lava>) |
+| Heat Maroon Pearl | 16 | 2.510 | 0.033 | — | Modified Tri-Core / Symmetrical | Dr-5 Pearl / 500, 2000 Abralon® Polished With Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/heat-original>) |
+| Heat Maroon Pearl | 15 | 2.500 | 0.038 | — | Modified Tri-Core / Symmetrical | Dr-5 Pearl / 500, 2000 Abralon® Polished With Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/heat-original>) |
+| Heat Maroon Pearl | 14 | 2.490 | 0.045 | — | Modified Tri-Core / Symmetrical | Dr-5 Pearl / 500, 2000 Abralon® Polished With Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/heat-original>) |
+| Heat Maroon Pearl | 13 | 2.530 | 0.055 | — | Modified Tri-Core / Symmetrical | Dr-5 Pearl / 500, 2000 Abralon® Polished With Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/heat-original>) |
+| Heat Maroon Pearl | 12 | 2.600 | 0.039 | — | Modified Tri-Core / Symmetrical | Dr-5 Pearl / 500, 2000 Abralon® Polished With Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/heat-original>) |
+| Heat Red | — | — | — | — | Tri-Core Technology | Power Plus With Mica / Tri-Core Technology | [자료](<https://trackbowling.com/products/heat-1>) |
 | Heat Ultraviolet | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Heat Wave | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Heat X-Treme | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Heat X-Treme | 16 | 2.510 | 0.033 | — | Modified Tri-Core / Symmetrical | QR-5 Solid / 500 / 2000 Abralon® | [자료](<https://trackbowling.com/products/heat-x-treme>) |
+| Heat X-Treme | 15 | 2.500 | 0.038 | — | Modified Tri-Core / Symmetrical | QR-5 Solid / 500 / 2000 Abralon® | [자료](<https://trackbowling.com/products/heat-x-treme>) |
+| Heat X-Treme | 14 | 2.490 | 0.045 | — | Modified Tri-Core / Symmetrical | QR-5 Solid / 500 / 2000 Abralon® | [자료](<https://trackbowling.com/products/heat-x-treme>) |
+| Heat X-Treme | 13 | 2.530 | 0.055 | — | Modified Tri-Core / Symmetrical | QR-5 Solid / 500 / 2000 Abralon® | [자료](<https://trackbowling.com/products/heat-x-treme>) |
+| Heat X-Treme | 12 | 2.600 | 0.039 | — | Modified Tri-Core / Symmetrical | QR-5 Solid / 500 / 2000 Abralon® | [자료](<https://trackbowling.com/products/heat-x-treme>) |
 | Heat X-Treme (Polished) | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Hex Darkside | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Hex-Plosion | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Hex-Treme | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Hx05 | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Hx10 | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Hx16 | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| In2ition | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Hx05 | 16 | 2.510 | 0.036 | — | Modified Kinetic / Asymmetrical | DR-4 Pearl / 500, 1000 Grit Abralon® Polished with Power House Factor Finish Polish | [자료](<https://trackbowling.com/products/hx05>) |
+| Hx05 | 15 | 2.490 | 0.038 | — | Modified Kinetic / Asymmetrical | DR-4 Pearl / 500, 1000 Grit Abralon® Polished with Power House Factor Finish Polish | [자료](<https://trackbowling.com/products/hx05>) |
+| Hx05 | 14 | 2.480 | 0.041 | — | Modified Kinetic / Asymmetrical | DR-4 Pearl / 500, 1000 Grit Abralon® Polished with Power House Factor Finish Polish | [자료](<https://trackbowling.com/products/hx05>) |
+| Hx05 | 13 | 2.530 | 0.055 | — | Modified Kinetic / Asymmetrical | DR-4 Pearl / 500, 1000 Grit Abralon® Polished with Power House Factor Finish Polish | [자료](<https://trackbowling.com/products/hx05>) |
+| Hx05 | 12 | 2.600 | 0.039 | — | Modified Kinetic / Asymmetrical | DR-4 Pearl / 500, 1000 Grit Abralon® Polished with Power House Factor Finish Polish | [자료](<https://trackbowling.com/products/hx05>) |
+| Hx10 | 16 | 2.510 | 0.042 | — | Face / Asymmetrical | DR-6 Hybrid / 500, 1000 Abralon® Polished with Power House Factory Finish | [자료](<https://trackbowling.com/products/hx10>) |
+| Hx10 | 15 | 2.500 | 0.049 | — | Face / Asymmetrical | DR-6 Hybrid / 500, 1000 Abralon® Polished with Power House Factory Finish | [자료](<https://trackbowling.com/products/hx10>) |
+| Hx10 | 14 | 2.520 | 0.052 | — | Face / Asymmetrical | DR-6 Hybrid / 500, 1000 Abralon® Polished with Power House Factory Finish | [자료](<https://trackbowling.com/products/hx10>) |
+| Hx10 | 13 | 2.530 | 0.055 | — | Face / Asymmetrical | DR-6 Hybrid / 500, 1000 Abralon® Polished with Power House Factory Finish | [자료](<https://trackbowling.com/products/hx10>) |
+| Hx10 | 12 | 2.600 | 0.039 | — | Face / Asymmetrical | DR-6 Hybrid / 500, 1000 Abralon® Polished with Power House Factory Finish | [자료](<https://trackbowling.com/products/hx10>) |
+| Hx16 | 16 | 2.500 | 0.047 | — | I-Core (Dual Density) / Asymmetrical | DR-8 Hybrid / 500, 1000 Abralon® Polished with Factory Finish Polish | [자료](<https://trackbowling.com/products/hx16>) |
+| Hx16 | 15 | 2.490 | 0.053 | — | I-Core (Dual Density) / Asymmetrical | DR-8 Hybrid / 500, 1000 Abralon® Polished with Factory Finish Polish | [자료](<https://trackbowling.com/products/hx16>) |
+| Hx16 | 14 | 2.520 | 0.052 | — | I-Core (Dual Density) / Asymmetrical | DR-8 Hybrid / 500, 1000 Abralon® Polished with Factory Finish Polish | [자료](<https://trackbowling.com/products/hx16>) |
+| Hx16 | 13 | 2.530 | 0.055 | — | I-Core (Dual Density) / Asymmetrical | DR-8 Hybrid / 500, 1000 Abralon® Polished with Factory Finish Polish | [자료](<https://trackbowling.com/products/hx16>) |
+| Hx16 | 12 | 2.600 | 0.039 | — | I-Core (Dual Density) / Asymmetrical | DR-8 Hybrid / 500, 1000 Abralon® Polished with Factory Finish Polish | [자료](<https://trackbowling.com/products/hx16>) |
+| In2ition | 16 | 2.500 | 0.047 | — | X-Type / Asymmetrical | Prime DT Pearl / 500, 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/in2ition>) |
+| In2ition | 15 | 2.480 | 0.054 | — | X-Type / Asymmetrical | Prime DT Pearl / 500, 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/in2ition>) |
+| In2ition | 14 | 2.500 | 0.054 | — | X-Type / Asymmetrical | Prime DT Pearl / 500, 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/in2ition>) |
+| In2ition | 13 | 2.550 | 0.045 | — | X-Type / Asymmetrical | Prime DT Pearl / 500, 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/in2ition>) |
+| In2ition | 12 | 2.600 | 0.037 | — | X-Type / Asymmetrical | Prime DT Pearl / 500, 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/in2ition>) |
 | In2ition Solid | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Inertia | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | K.O. Champ | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
@@ -1565,39 +1734,123 @@
 | Killer Project | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Kinetic | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Kinetic (EX) | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Kinetic Amethyst | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Kinetic Amethyst | 16 | 2.510 | 0.036 | — | Modified Kinetic / Asymmetrical | QR-6 Pearl / 500, 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/kinetic-amethyst>) |
+| Kinetic Amethyst | 15 | 2.490 | 0.038 | — | Modified Kinetic / Asymmetrical | QR-6 Pearl / 500, 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/kinetic-amethyst>) |
+| Kinetic Amethyst | 14 | 2.480 | 0.041 | — | Modified Kinetic / Asymmetrical | QR-6 Pearl / 500, 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/kinetic-amethyst>) |
+| Kinetic Amethyst | 13 | 2.530 | 0.055 | — | Modified Kinetic / Asymmetrical | QR-6 Pearl / 500, 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/kinetic-amethyst>) |
+| Kinetic Amethyst | 12 | 2.600 | 0.039 | — | Modified Kinetic / Asymmetrical | QR-6 Pearl / 500, 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/kinetic-amethyst>) |
 | Kinetic Art | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Kinetic Black | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Kinetic Black Ice | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Kinetic Cobalt | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Kinetic Emerald | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Kinetic Black Ice | 16 | 2.493 | 0.038 | 0.006 | Shuttle / Asymmetrical | QR-7 Pearl / 500, 1000, 1500 Siaair / Crown Factory Compound | [자료](<https://trackbowling.com/products/kinetic-black-ice>) |
+| Kinetic Black Ice | 15 | 2.480 | 0.040 | 0.006 | Shuttle / Asymmetrical | QR-7 Pearl / 500, 1000, 1500 Siaair / Crown Factory Compound | [자료](<https://trackbowling.com/products/kinetic-black-ice>) |
+| Kinetic Black Ice | 14 | 2.495 | 0.040 | 0.006 | Shuttle / Asymmetrical | QR-7 Pearl / 500, 1000, 1500 Siaair / Crown Factory Compound | [자료](<https://trackbowling.com/products/kinetic-black-ice>) |
+| Kinetic Black Ice | 13 | 2.589 | 0.043 | 0.011 | Shuttle / Asymmetrical | QR-7 Pearl / 500, 1000, 1500 Siaair / Crown Factory Compound | [자료](<https://trackbowling.com/products/kinetic-black-ice>) |
+| Kinetic Black Ice | 12 | 2.612 | 0.043 | 0.011 | Shuttle / Asymmetrical | QR-7 Pearl / 500, 1000, 1500 Siaair / Crown Factory Compound | [자료](<https://trackbowling.com/products/kinetic-black-ice>) |
+| Kinetic Cobalt | 16 | 2.493 | 0.038 | 0.006 | Shuttle / Asymmetrical | QR-7 Hybrid ( HK22) / 500, 1500, 4000 Siaair | [자료](<https://trackbowling.com/products/kinetic-cobalt>) |
+| Kinetic Cobalt | 15 | 2.480 | 0.040 | 0.006 | Shuttle / Asymmetrical | QR-7 Hybrid ( HK22) / 500, 1500, 4000 Siaair | [자료](<https://trackbowling.com/products/kinetic-cobalt>) |
+| Kinetic Cobalt | 14 | 2.495 | 0.040 | 0.006 | Shuttle / Asymmetrical | QR-7 Hybrid ( HK22) / 500, 1500, 4000 Siaair | [자료](<https://trackbowling.com/products/kinetic-cobalt>) |
+| Kinetic Cobalt | 13 | 2.589 | 0.043 | 0.011 | Shuttle / Asymmetrical | QR-7 Hybrid ( HK22) / 500, 1500, 4000 Siaair | [자료](<https://trackbowling.com/products/kinetic-cobalt>) |
+| Kinetic Cobalt | 12 | 2.612 | 0.043 | 0.011 | Shuttle / Asymmetrical | QR-7 Hybrid ( HK22) / 500, 1500, 4000 Siaair | [자료](<https://trackbowling.com/products/kinetic-cobalt>) |
+| Kinetic Emerald | 16 | 2.510 | 0.036 | — | Modified Kinetic / Asymmetrical | DR-6 Hybrid / 500, 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/kinetic-emerald>) |
+| Kinetic Emerald | 15 | 2.490 | 0.038 | — | Modified Kinetic / Asymmetrical | DR-6 Hybrid / 500, 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/kinetic-emerald>) |
+| Kinetic Emerald | 14 | 2.480 | 0.041 | — | Modified Kinetic / Asymmetrical | DR-6 Hybrid / 500, 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/kinetic-emerald>) |
+| Kinetic Emerald | 13 | 2.530 | 0.055 | — | Modified Kinetic / Asymmetrical | DR-6 Hybrid / 500, 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/kinetic-emerald>) |
+| Kinetic Emerald | 12 | 2.600 | 0.039 | — | Modified Kinetic / Asymmetrical | DR-6 Hybrid / 500, 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/kinetic-emerald>) |
 | Kinetic Energy | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Kinetic Gold | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Kinetic Obsidian | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Kinetic Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Kinetic Platinum | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Kinetic Obsidian | 16 | 2.510 | 0.036 | — | Modified Kinetic / Asymmetrical | DR-7 Solid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/kinetic-obsidian>) |
+| Kinetic Obsidian | 15 | 2.490 | 0.038 | — | Modified Kinetic / Asymmetrical | DR-7 Solid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/kinetic-obsidian>) |
+| Kinetic Obsidian | 14 | 2.480 | 0.041 | — | Modified Kinetic / Asymmetrical | DR-7 Solid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/kinetic-obsidian>) |
+| Kinetic Obsidian | 13 | 2.530 | 0.055 | — | Modified Kinetic / Asymmetrical | DR-7 Solid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/kinetic-obsidian>) |
+| Kinetic Obsidian | 12 | 2.600 | 0.039 | — | Modified Kinetic / Asymmetrical | DR-7 Solid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/kinetic-obsidian>) |
+| Kinetic Pearl | 16 | 2.490 | 0.042 | — | Shuttle / Asymmetrical | UMP Gen 2 Pearl / Shuttle | [자료](<https://trackbowling.com/products/kinetic-pearl>) |
+| Kinetic Pearl | 15 | 2.460 | 0.044 | — | Shuttle / Asymmetrical | UMP Gen 2 Pearl / Shuttle | [자료](<https://trackbowling.com/products/kinetic-pearl>) |
+| Kinetic Pearl | 14 | 2.460 | 0.046 | — | Shuttle / Asymmetrical | UMP Gen 2 Pearl / Shuttle | [자료](<https://trackbowling.com/products/kinetic-pearl>) |
+| Kinetic Platinum | 16 | 2.493 | 0.038 | 0.006 | Shuttle / Asymmetrical | DR-7 Pearl / 500, 1000, 1500 Siaair / Crown Factory Compound | [자료](<https://trackbowling.com/products/kinetic-platinum>) |
+| Kinetic Platinum | 15 | 2.480 | 0.040 | 0.006 | Shuttle / Asymmetrical | DR-7 Pearl / 500, 1000, 1500 Siaair / Crown Factory Compound | [자료](<https://trackbowling.com/products/kinetic-platinum>) |
+| Kinetic Platinum | 14 | 2.495 | 0.040 | 0.006 | Shuttle / Asymmetrical | DR-7 Pearl / 500, 1000, 1500 Siaair / Crown Factory Compound | [자료](<https://trackbowling.com/products/kinetic-platinum>) |
+| Kinetic Platinum | 13 | 2.589 | 0.043 | 0.011 | Shuttle / Asymmetrical | DR-7 Pearl / 500, 1000, 1500 Siaair / Crown Factory Compound | [자료](<https://trackbowling.com/products/kinetic-platinum>) |
+| Kinetic Platinum | 12 | 2.612 | 0.043 | 0.011 | Shuttle / Asymmetrical | DR-7 Pearl / 500, 1000, 1500 Siaair / Crown Factory Compound | [자료](<https://trackbowling.com/products/kinetic-platinum>) |
 | Kinetic Power | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Kinetic Ruby | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Kinetic Ruby | 16 | 2.510 | 0.036 | — | Modified Kinetic / Asymmetrical | QR-6 Solid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/kinetic-ruby>) |
+| Kinetic Ruby | 15 | 2.490 | 0.038 | — | Modified Kinetic / Asymmetrical | QR-6 Solid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/kinetic-ruby>) |
+| Kinetic Ruby | 14 | 2.480 | 0.041 | — | Modified Kinetic / Asymmetrical | QR-6 Solid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/kinetic-ruby>) |
+| Kinetic Ruby | 13 | 2.530 | 0.055 | — | Modified Kinetic / Asymmetrical | QR-6 Solid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/kinetic-ruby>) |
+| Kinetic Ruby | 12 | 2.600 | 0.039 | — | Modified Kinetic / Asymmetrical | QR-6 Solid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/kinetic-ruby>) |
 | Kinetic Ruby (Polished) | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Kinetic Sapphire | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Kinetic Sapphire Ice | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Latitude | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Latitude Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Kinetic Sapphire Ice | 16 | 2.493 | 0.038 | 0.006 | Shuttle / Asymmetrical | Prime Response Pearl (HK22) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/kinetic-sapphire-ice>) |
+| Kinetic Sapphire Ice | 15 | 2.480 | 0.040 | 0.006 | Shuttle / Asymmetrical | Prime Response Pearl (HK22) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/kinetic-sapphire-ice>) |
+| Kinetic Sapphire Ice | 14 | 2.495 | 0.040 | 0.006 | Shuttle / Asymmetrical | Prime Response Pearl (HK22) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/kinetic-sapphire-ice>) |
+| Kinetic Sapphire Ice | 13 | 2.589 | 0.043 | 0.011 | Shuttle / Asymmetrical | Prime Response Pearl (HK22) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/kinetic-sapphire-ice>) |
+| Kinetic Sapphire Ice | 12 | 2.612 | 0.043 | 0.011 | Shuttle / Asymmetrical | Prime Response Pearl (HK22) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/kinetic-sapphire-ice>) |
+| Latitude | 16 | 2.546 | 0.045 | — | MC2 Technology | QR8 Solid / 500, 3000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/latitude>) |
+| Latitude | 15 | 2.511 | 0.045 | — | MC2 Technology | QR8 Solid / 500, 3000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/latitude>) |
+| Latitude | 14 | 2.528 | 0.045 | — | MC2 Technology | QR8 Solid / 500, 3000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/latitude>) |
+| Latitude | 13 | 2.574 | 0.040 | — | MC2 Technology | QR8 Solid / 500, 3000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/latitude>) |
+| Latitude | 12 | 2.637 | 0.040 | — | MC2 Technology | QR8 Solid / 500, 3000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/latitude>) |
+| Latitude Pearl | 16 | 2.546 | 0.045 | — | MC2 Technology | QR-8 Pearl / 500, 1000 Siaair / Crown Factory Compound | [자료](<https://trackbowling.com/products/latitude-pearl>) |
+| Latitude Pearl | 15 | 2.511 | 0.045 | — | MC2 Technology | QR-8 Pearl / 500, 1000 Siaair / Crown Factory Compound | [자료](<https://trackbowling.com/products/latitude-pearl>) |
+| Latitude Pearl | 14 | 2.528 | 0.045 | — | MC2 Technology | QR-8 Pearl / 500, 1000 Siaair / Crown Factory Compound | [자료](<https://trackbowling.com/products/latitude-pearl>) |
+| Latitude Pearl | 13 | 2.574 | 0.040 | — | MC2 Technology | QR-8 Pearl / 500, 1000 Siaair / Crown Factory Compound | [자료](<https://trackbowling.com/products/latitude-pearl>) |
+| Latitude Pearl | 12 | 2.637 | 0.040 | — | MC2 Technology | QR-8 Pearl / 500, 1000 Siaair / Crown Factory Compound | [자료](<https://trackbowling.com/products/latitude-pearl>) |
 | Legion | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Legion - Original | 16 | 2.510 | 0.040 | — | LT-2 | MR-6 Hybrid / 500 / 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/legion-original>) |
+| Legion - Original | 15 | 2.500 | 0.046 | — | LT-2 | MR-6 Hybrid / 500 / 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/legion-original>) |
+| Legion - Original | 14 | 2.510 | 0.048 | — | LT-2 | MR-6 Hybrid / 500 / 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/legion-original>) |
+| Legion - Original | 13 | 2.530 | 0.055 | — | LT-2 | MR-6 Hybrid / 500 / 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/legion-original>) |
+| Legion - Original | 12 | 2.600 | 0.039 | — | LT-2 | MR-6 Hybrid / 500 / 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/legion-original>) |
 | Legion Cherry Silver | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Legion Cherry/Silver/Black | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Legion Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Legion Pearl | 16 | 2.510 | 0.040 | 0.010 | LT-2 / Asymmetrical | Prime Response Pearl / 500, 1000, 1500 Siaair / Crown Factory Compound | [자료](<https://trackbowling.com/products/legion-pearl>) |
+| Legion Pearl | 15 | 2.500 | 0.046 | 0.011 | LT-2 / Asymmetrical | Prime Response Pearl / 500, 1000, 1500 Siaair / Crown Factory Compound | [자료](<https://trackbowling.com/products/legion-pearl>) |
+| Legion Pearl | 14 | 2.510 | 0.046 | 0.012 | LT-2 / Asymmetrical | Prime Response Pearl / 500, 1000, 1500 Siaair / Crown Factory Compound | [자료](<https://trackbowling.com/products/legion-pearl>) |
+| Legion Pearl | 13 | 2.597 | 0.041 | 0.014 | LT-2 / Asymmetrical | Prime Response Pearl / 500, 1000, 1500 Siaair / Crown Factory Compound | [자료](<https://trackbowling.com/products/legion-pearl>) |
+| Legion Pearl | 12 | 2.593 | 0.041 | 0.014 | LT-2 / Asymmetrical | Prime Response Pearl / 500, 1000, 1500 Siaair / Crown Factory Compound | [자료](<https://trackbowling.com/products/legion-pearl>) |
 | Legion Purple/Teal/Red | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Legion Red/Black/Yellow | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Legion Solid | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Legion Solid | 16 | 2.510 | 0.040 | 0.010 | LT-2 / Asymmetrical | Prime Response Solid / 500, 2000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/legion-solid>) |
+| Legion Solid | 15 | 2.500 | 0.046 | 0.011 | LT-2 / Asymmetrical | Prime Response Solid / 500, 2000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/legion-solid>) |
+| Legion Solid | 14 | 2.510 | 0.046 | 0.012 | LT-2 / Asymmetrical | Prime Response Solid / 500, 2000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/legion-solid>) |
+| Legion Solid | 13 | 2.597 | 0.041 | 0.014 | LT-2 / Asymmetrical | Prime Response Solid / 500, 2000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/legion-solid>) |
+| Legion Solid | 12 | 2.593 | 0.041 | 0.014 | LT-2 / Asymmetrical | Prime Response Solid / 500, 2000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/legion-solid>) |
+| Legion Solid - Original | 16 | 2.510 | 0.040 | — | LT-2 | MR-6 Solid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/legion-solid-original>) |
+| Legion Solid - Original | 15 | 2.500 | 0.046 | — | LT-2 | MR-6 Solid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/legion-solid-original>) |
+| Legion Solid - Original | 14 | 2.510 | 0.048 | — | LT-2 | MR-6 Solid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/legion-solid-original>) |
+| Legion Solid - Original | 13 | 2.530 | 0.055 | — | LT-2 | MR-6 Solid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/legion-solid-original>) |
+| Legion Solid - Original | 12 | 2.600 | 0.039 | — | LT-2 | MR-6 Solid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/legion-solid-original>) |
 | Legion Solid Purple | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Logix | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Lx05 | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Lx10 | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Lx16 | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Logix | 16 | 2.510 | 0.040 | — | LT-2 / Asymmetrical | QR-7 Pearl / 500, 1000 Abralon® Polished With Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/logix>) |
+| Logix | 15 | 2.500 | 0.046 | — | LT-2 / Asymmetrical | QR-7 Pearl / 500, 1000 Abralon® Polished With Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/logix>) |
+| Logix | 14 | 2.510 | 0.048 | — | LT-2 / Asymmetrical | QR-7 Pearl / 500, 1000 Abralon® Polished With Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/logix>) |
+| Logix | 13 | 2.530 | 0.055 | — | LT-2 / Asymmetrical | QR-7 Pearl / 500, 1000 Abralon® Polished With Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/logix>) |
+| Logix | 12 | 2.600 | 0.039 | — | LT-2 / Asymmetrical | QR-7 Pearl / 500, 1000 Abralon® Polished With Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/logix>) |
+| Lx05 | 16 | 2.510 | 0.036 | — | Modified Kinetic / Asymmetrical | QR-4 Hybrid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/lx05>) |
+| Lx05 | 15 | 2.490 | 0.038 | — | Modified Kinetic / Asymmetrical | QR-4 Hybrid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/lx05>) |
+| Lx05 | 14 | 2.480 | 0.041 | — | Modified Kinetic / Asymmetrical | QR-4 Hybrid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/lx05>) |
+| Lx05 | 13 | 2.530 | 0.055 | — | Modified Kinetic / Asymmetrical | QR-4 Hybrid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/lx05>) |
+| Lx05 | 12 | 2.600 | 0.039 | — | Modified Kinetic / Asymmetrical | QR-4 Hybrid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/lx05>) |
+| Lx10 | 16 | 2.510 | 0.042 | — | Face / Asymmetrical | QR-6 Solid / 500, 3000 Abralon® | [자료](<https://trackbowling.com/products/lx10>) |
+| Lx10 | 15 | 2.500 | 0.049 | — | Face / Asymmetrical | QR-6 Solid / 500, 3000 Abralon® | [자료](<https://trackbowling.com/products/lx10>) |
+| Lx10 | 14 | 2.520 | 0.052 | — | Face / Asymmetrical | QR-6 Solid / 500, 3000 Abralon® | [자료](<https://trackbowling.com/products/lx10>) |
+| Lx10 | 13 | 2.530 | 0.055 | — | Face / Asymmetrical | QR-6 Solid / 500, 3000 Abralon® | [자료](<https://trackbowling.com/products/lx10>) |
+| Lx10 | 12 | 2.600 | 0.039 | — | Face / Asymmetrical | QR-6 Solid / 500, 3000 Abralon® | [자료](<https://trackbowling.com/products/lx10>) |
+| Lx16 | 16 | 2.500 | 0.047 | — | I-Core (Dual Density) / Asymmetrical | QR-8 Pearl / 800, 1000, 2000, 3000 Abralon® | [자료](<https://trackbowling.com/products/lx16>) |
+| Lx16 | 15 | 2.490 | 0.053 | — | I-Core (Dual Density) / Asymmetrical | QR-8 Pearl / 800, 1000, 2000, 3000 Abralon® | [자료](<https://trackbowling.com/products/lx16>) |
+| Lx16 | 14 | 2.520 | 0.052 | — | I-Core (Dual Density) / Asymmetrical | QR-8 Pearl / 800, 1000, 2000, 3000 Abralon® | [자료](<https://trackbowling.com/products/lx16>) |
+| Lx16 | 13 | 2.530 | 0.055 | — | I-Core (Dual Density) / Asymmetrical | QR-8 Pearl / 800, 1000, 2000, 3000 Abralon® | [자료](<https://trackbowling.com/products/lx16>) |
+| Lx16 | 12 | 2.600 | 0.039 | — | I-Core (Dual Density) / Asymmetrical | QR-8 Pearl / 800, 1000, 2000, 3000 Abralon® | [자료](<https://trackbowling.com/products/lx16>) |
 | Machine | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Mako | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Mako Attack | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Mako | 16 | 2.490 | 0.049 | — | Mako (Dual Density) / Asymmetrical | QR-10 Solid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/mako>) |
+| Mako | 15 | 2.480 | 0.053 | — | Mako (Dual Density) / Asymmetrical | QR-10 Solid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/mako>) |
+| Mako | 14 | 2.520 | 0.054 | — | Mako (Dual Density) / Asymmetrical | QR-10 Solid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/mako>) |
+| Mako | 13 | 2.530 | 0.055 | — | Mako (Dual Density) / Asymmetrical | QR-10 Solid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/mako>) |
+| Mako | 12 | 2.600 | 0.039 | — | Mako (Dual Density) / Asymmetrical | QR-10 Solid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/mako>) |
+| Mako Attack | 16 | 2.490 | 0.049 | — | Mako (Dual Density) | QR-10 Hybrid / 500, 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/mako-attack>) |
+| Mako Attack | 15 | 2.480 | 0.053 | — | Mako (Dual Density) | QR-10 Hybrid / 500, 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/mako-attack>) |
+| Mako Attack | 14 | 2.520 | 0.054 | — | Mako (Dual Density) | QR-10 Hybrid / 500, 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/mako-attack>) |
+| Mako Attack | 13 | 2.530 | 0.055 | — | Mako (Dual Density) | QR-10 Hybrid / 500, 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/mako-attack>) |
+| Mako Attack | 12 | 2.600 | 0.039 | — | Mako (Dual Density) | QR-10 Hybrid / 500, 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/mako-attack>) |
 | Mako Attack Red/Black/Magenta (Under 13 Lb. Only) | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Mako Critical | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Mako Pearl (Bite) | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
@@ -1608,42 +1861,98 @@
 | Mutant | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Mutant Joker | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Mutant Mania | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Mx05 | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Mx10 | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Mx16 | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Mx05 | 16 | 2.510 | 0.036 | — | Modified Kinetic / Asymmetrical | MR-4 Pearl / 500, 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/mx05>) |
+| Mx05 | 15 | 2.490 | 0.038 | — | Modified Kinetic / Asymmetrical | MR-4 Pearl / 500, 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/mx05>) |
+| Mx05 | 14 | 2.480 | 0.041 | — | Modified Kinetic / Asymmetrical | MR-4 Pearl / 500, 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/mx05>) |
+| Mx05 | 13 | 2.530 | 0.055 | — | Modified Kinetic / Asymmetrical | MR-4 Pearl / 500, 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/mx05>) |
+| Mx05 | 12 | 2.600 | 0.039 | — | Modified Kinetic / Asymmetrical | MR-4 Pearl / 500, 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/mx05>) |
+| Mx10 | 16 | 2.510 | 0.042 | — | Face / Asymmetrical | MR-6 Hybrid / 500, 1000 Grit Abralon® Polished with Power House Factor Finish Polish | [자료](<https://trackbowling.com/products/mx10>) |
+| Mx10 | 15 | 2.500 | 0.049 | — | Face / Asymmetrical | MR-6 Hybrid / 500, 1000 Grit Abralon® Polished with Power House Factor Finish Polish | [자료](<https://trackbowling.com/products/mx10>) |
+| Mx10 | 14 | 2.520 | 0.052 | — | Face / Asymmetrical | MR-6 Hybrid / 500, 1000 Grit Abralon® Polished with Power House Factor Finish Polish | [자료](<https://trackbowling.com/products/mx10>) |
+| Mx10 | 13 | 2.530 | 0.055 | — | Face / Asymmetrical | MR-6 Hybrid / 500, 1000 Grit Abralon® Polished with Power House Factor Finish Polish | [자료](<https://trackbowling.com/products/mx10>) |
+| Mx10 | 12 | 2.600 | 0.039 | — | Face / Asymmetrical | MR-6 Hybrid / 500, 1000 Grit Abralon® Polished with Power House Factor Finish Polish | [자료](<https://trackbowling.com/products/mx10>) |
+| Mx16 | 16 | 2.500 | 0.047 | — | I-Core (Dual Density) / Asymmetrical | MR-8 Hybrid / 500, 3000 Abralon® | [자료](<https://trackbowling.com/products/mx16>) |
+| Mx16 | 15 | 2.490 | 0.053 | — | I-Core (Dual Density) / Asymmetrical | MR-8 Hybrid / 500, 3000 Abralon® | [자료](<https://trackbowling.com/products/mx16>) |
+| Mx16 | 14 | 2.520 | 0.052 | — | I-Core (Dual Density) / Asymmetrical | MR-8 Hybrid / 500, 3000 Abralon® | [자료](<https://trackbowling.com/products/mx16>) |
+| Mx16 | 13 | 2.530 | 0.055 | — | I-Core (Dual Density) / Asymmetrical | MR-8 Hybrid / 500, 3000 Abralon® | [자료](<https://trackbowling.com/products/mx16>) |
+| Mx16 | 12 | 2.600 | 0.039 | — | I-Core (Dual Density) / Asymmetrical | MR-8 Hybrid / 500, 3000 Abralon® | [자료](<https://trackbowling.com/products/mx16>) |
 | MxPRO | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | N. R. G.(Burnt Orange.) | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Nuke | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Paradox | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Paradox Black | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Paradox | 16 | 2.490 | 0.049 | — | I-Core 2.0 (Dual Density) | QR-9 Hybrid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/paradox>) |
+| Paradox | 15 | 2.480 | 0.057 | — | I-Core 2.0 (Dual Density) | QR-9 Hybrid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/paradox>) |
+| Paradox | 14 | 2.520 | 0.055 | — | I-Core 2.0 (Dual Density) | QR-9 Hybrid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/paradox>) |
+| Paradox | 13 | 2.530 | 0.055 | — | I-Core 2.0 (Dual Density) | QR-9 Hybrid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/paradox>) |
+| Paradox | 12 | 2.600 | 0.039 | — | I-Core 2.0 (Dual Density) | QR-9 Hybrid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/paradox>) |
+| Paradox Black | 16 | 2.490 | 0.049 | — | I-Core 2.0 (Dual Density) / Asymmetric | QR-9 Hybrid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/paradox-black>) |
+| Paradox Black | 15 | 2.480 | 0.057 | — | I-Core 2.0 (Dual Density) / Asymmetric | QR-9 Hybrid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/paradox-black>) |
+| Paradox Black | 14 | 2.520 | 0.055 | — | I-Core 2.0 (Dual Density) / Asymmetric | QR-9 Hybrid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/paradox-black>) |
+| Paradox Black | 13 | 2.530 | 0.055 | — | I-Core 2.0 (Dual Density) / Asymmetric | QR-9 Hybrid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/paradox-black>) |
+| Paradox Black | 12 | 2.600 | 0.039 | — | I-Core 2.0 (Dual Density) / Asymmetric | QR-9 Hybrid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/paradox-black>) |
 | Paradox Black Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Paradox Extreme | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Paradox Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Paradox Pearl | 16 | 2.490 | 0.049 | — | I-Core 2.0 (Dual Density) / Asymmetrical | QR-9 Pearl / 500, 1000 Abralon® Polished with Power House Clean N’ Sheen | [자료](<https://trackbowling.com/products/paradox-pearl>) |
+| Paradox Pearl | 15 | 2.480 | 0.057 | — | I-Core 2.0 (Dual Density) / Asymmetrical | QR-9 Pearl / 500, 1000 Abralon® Polished with Power House Clean N’ Sheen | [자료](<https://trackbowling.com/products/paradox-pearl>) |
+| Paradox Pearl | 14 | 2.520 | 0.055 | — | I-Core 2.0 (Dual Density) / Asymmetrical | QR-9 Pearl / 500, 1000 Abralon® Polished with Power House Clean N’ Sheen | [자료](<https://trackbowling.com/products/paradox-pearl>) |
+| Paradox Pearl | 13 | 2.530 | 0.055 | — | I-Core 2.0 (Dual Density) / Asymmetrical | QR-9 Pearl / 500, 1000 Abralon® Polished with Power House Clean N’ Sheen | [자료](<https://trackbowling.com/products/paradox-pearl>) |
+| Paradox Pearl | 12 | 2.600 | 0.039 | — | I-Core 2.0 (Dual Density) / Asymmetrical | QR-9 Pearl / 500, 1000 Abralon® Polished with Power House Clean N’ Sheen | [자료](<https://trackbowling.com/products/paradox-pearl>) |
 | Paradox Pearl (Sanded) | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Paradox Red | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Paradox Red | 16 | 2.490 | 0.049 | — | I-Core 2.0 (Dual Density) / Asymmetrical | rime ET (Extra Traction) / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/paradox-red>) |
+| Paradox Red | 15 | 2.480 | 0.057 | — | I-Core 2.0 (Dual Density) / Asymmetrical | rime ET (Extra Traction) / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/paradox-red>) |
+| Paradox Red | 14 | 2.520 | 0.055 | — | I-Core 2.0 (Dual Density) / Asymmetrical | rime ET (Extra Traction) / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/paradox-red>) |
+| Paradox Red | 13 | 2.530 | 0.055 | — | I-Core 2.0 (Dual Density) / Asymmetrical | rime ET (Extra Traction) / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/paradox-red>) |
+| Paradox Red | 12 | 2.600 | 0.039 | — | I-Core 2.0 (Dual Density) / Asymmetrical | rime ET (Extra Traction) / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/paradox-red>) |
 | Paradox Red Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Paradox Return | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Paradox RV2 | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Paradox RV3 | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Paradox RV4 | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Paradox Secret | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Paradox Trilogy | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Paradox Trilogy | 16 | 2.490 | 0.049 | — | I-Core 2.0 (Dual Density) / Asymmetrical | QR-10 Hybrid / 500, 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/paradox-trilogy>) |
+| Paradox Trilogy | 15 | 2.480 | 0.057 | — | I-Core 2.0 (Dual Density) / Asymmetrical | QR-10 Hybrid / 500, 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/paradox-trilogy>) |
+| Paradox Trilogy | 14 | 2.520 | 0.055 | — | I-Core 2.0 (Dual Density) / Asymmetrical | QR-10 Hybrid / 500, 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/paradox-trilogy>) |
+| Paradox Trilogy | 13 | 2.530 | 0.055 | — | I-Core 2.0 (Dual Density) / Asymmetrical | QR-10 Hybrid / 500, 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/paradox-trilogy>) |
+| Paradox Trilogy | 12 | 2.600 | 0.039 | — | I-Core 2.0 (Dual Density) / Asymmetrical | QR-10 Hybrid / 500, 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/paradox-trilogy>) |
 | Paradox TX2 | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Paradox TX3 | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Paradox TX4 | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Paradox V | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Paragon | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Paradox V | 16 | 2.490 | 0.049 | — | I-Core 2.0 (Dual Density) / Asymmetrical | Prime Pearl / 500, 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/paradox-v>) |
+| Paradox V | 15 | 2.480 | 0.057 | — | I-Core 2.0 (Dual Density) / Asymmetrical | Prime Pearl / 500, 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/paradox-v>) |
+| Paradox V | 14 | 2.520 | 0.055 | — | I-Core 2.0 (Dual Density) / Asymmetrical | Prime Pearl / 500, 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/paradox-v>) |
+| Paradox V | 13 | 2.530 | 0.055 | — | I-Core 2.0 (Dual Density) / Asymmetrical | Prime Pearl / 500, 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/paradox-v>) |
+| Paradox V | 12 | 2.600 | 0.039 | — | I-Core 2.0 (Dual Density) / Asymmetrical | Prime Pearl / 500, 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/paradox-v>) |
+| Paragon | 16 | 2.501 | 0.047 | 0.014 | I-Core 3.0 / Asymmetrical | QR-11 Solid / 500, 1500 Siaair Micro Pad | [자료](<https://trackbowling.com/products/paragon>) |
+| Paragon | 15 | 2.486 | 0.056 | 0.015 | I-Core 3.0 / Asymmetrical | QR-11 Solid / 500, 1500 Siaair Micro Pad | [자료](<https://trackbowling.com/products/paragon>) |
+| Paragon | 14 | 2.490 | 0.056 | 0.019 | I-Core 3.0 / Asymmetrical | QR-11 Solid / 500, 1500 Siaair Micro Pad | [자료](<https://trackbowling.com/products/paragon>) |
+| Paragon | 13 | 2.597 | 0.041 | 0.014 | I-Core 3.0 / Asymmetrical | QR-11 Solid / 500, 1500 Siaair Micro Pad | [자료](<https://trackbowling.com/products/paragon>) |
+| Paragon | 12 | 2.593 | 0.041 | 0.014 | I-Core 3.0 / Asymmetrical | QR-11 Solid / 500, 1500 Siaair Micro Pad | [자료](<https://trackbowling.com/products/paragon>) |
 | Paragon (Battle) | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Paragon (Charger) | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Paragon (Fire) | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Paragon (Fire) | 16 | 2.501 | 0.047 | 0.014 | I-Core 3.0 / Asymmetrical | Prime Response Solid (HK22C ² ) / 500, 2000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/paragon-fire>) |
+| Paragon (Fire) | 15 | 2.486 | 0.056 | 0.015 | I-Core 3.0 / Asymmetrical | Prime Response Solid (HK22C ² ) / 500, 2000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/paragon-fire>) |
+| Paragon (Fire) | 14 | 2.490 | 0.056 | 0.019 | I-Core 3.0 / Asymmetrical | Prime Response Solid (HK22C ² ) / 500, 2000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/paragon-fire>) |
+| Paragon (Fire) | 13 | 2.597 | 0.041 | 0.014 | I-Core 3.0 / Asymmetrical | Prime Response Solid (HK22C ² ) / 500, 2000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/paragon-fire>) |
+| Paragon (Fire) | 12 | 2.593 | 0.041 | 0.014 | I-Core 3.0 / Asymmetrical | Prime Response Solid (HK22C ² ) / 500, 2000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/paragon-fire>) |
 | Paragon (Impact) | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Paragon (SE) | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Paragon (Shadow) | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Paragon (Shadow) | 16 | 2.501 | 0.047 | 0.014 | I-Core 3.0 / Asymmetrical | QR-12 Hybrid (HK22C) / 500, 1500 Siaair Micro Pad | [자료](<https://trackbowling.com/products/paragon-shadow>) |
+| Paragon (Shadow) | 15 | 2.486 | 0.056 | 0.015 | I-Core 3.0 / Asymmetrical | QR-12 Hybrid (HK22C) / 500, 1500 Siaair Micro Pad | [자료](<https://trackbowling.com/products/paragon-shadow>) |
+| Paragon (Shadow) | 14 | 2.490 | 0.056 | 0.019 | I-Core 3.0 / Asymmetrical | QR-12 Hybrid (HK22C) / 500, 1500 Siaair Micro Pad | [자료](<https://trackbowling.com/products/paragon-shadow>) |
+| Paragon (Shadow) | 13 | 2.597 | 0.041 | 0.014 | I-Core 3.0 / Asymmetrical | QR-12 Hybrid (HK22C) / 500, 1500 Siaair Micro Pad | [자료](<https://trackbowling.com/products/paragon-shadow>) |
+| Paragon (Shadow) | 12 | 2.593 | 0.041 | 0.014 | I-Core 3.0 / Asymmetrical | QR-12 Hybrid (HK22C) / 500, 1500 Siaair Micro Pad | [자료](<https://trackbowling.com/products/paragon-shadow>) |
 | Paragon (Surge) | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Paragon (Weapon) | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Paragon Black Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Paragon Hybrid | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Paragon Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Paragon Hybrid | 16 | 2.501 | 0.047 | 0.014 | I-Core 3.0 / Asymmetrical | QR-11 Hybrid / 500, 1000, 1500 Siaair / Crown Factory Compound | [자료](<https://trackbowling.com/products/paragon-hybrid>) |
+| Paragon Hybrid | 15 | 2.486 | 0.056 | 0.015 | I-Core 3.0 / Asymmetrical | QR-11 Hybrid / 500, 1000, 1500 Siaair / Crown Factory Compound | [자료](<https://trackbowling.com/products/paragon-hybrid>) |
+| Paragon Hybrid | 14 | 2.490 | 0.056 | 0.019 | I-Core 3.0 / Asymmetrical | QR-11 Hybrid / 500, 1000, 1500 Siaair / Crown Factory Compound | [자료](<https://trackbowling.com/products/paragon-hybrid>) |
+| Paragon Hybrid | 13 | 2.597 | 0.041 | 0.014 | I-Core 3.0 / Asymmetrical | QR-11 Hybrid / 500, 1000, 1500 Siaair / Crown Factory Compound | [자료](<https://trackbowling.com/products/paragon-hybrid>) |
+| Paragon Hybrid | 12 | 2.593 | 0.041 | 0.014 | I-Core 3.0 / Asymmetrical | QR-11 Hybrid / 500, 1000, 1500 Siaair / Crown Factory Compound | [자료](<https://trackbowling.com/products/paragon-hybrid>) |
+| Paragon Pearl | 16 | 2.501 | 0.047 | 0.014 | I-Core 3.0 / Asymmetrical | QR-11 Pearl (HK22) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/paragon-pearl>) |
+| Paragon Pearl | 15 | 2.486 | 0.056 | 0.015 | I-Core 3.0 / Asymmetrical | QR-11 Pearl (HK22) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/paragon-pearl>) |
+| Paragon Pearl | 14 | 2.490 | 0.056 | 0.019 | I-Core 3.0 / Asymmetrical | QR-11 Pearl (HK22) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/paragon-pearl>) |
+| Paragon Pearl | 13 | 2.597 | 0.041 | 0.014 | I-Core 3.0 / Asymmetrical | QR-11 Pearl (HK22) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/paragon-pearl>) |
+| Paragon Pearl | 12 | 2.593 | 0.041 | 0.014 | I-Core 3.0 / Asymmetrical | QR-11 Pearl (HK22) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/paragon-pearl>) |
 | Paragon Red | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Paragon Solid | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | PBA Tour Racing | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
@@ -1663,15 +1972,35 @@
 | Phoenix Silver/Yellow/Red (SF) | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Power Machine | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Power Machine Black/Red/Blue | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Precision | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Precision | 16 | 2.500 | 0.047 | — | Precision SD / Asymmetrical | Prime Pearl / 500, 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/precision>) |
+| Precision | 15 | 2.490 | 0.054 | — | Precision SD / Asymmetrical | Prime Pearl / 500, 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/precision>) |
+| Precision | 14 | 2.510 | 0.054 | — | Precision SD / Asymmetrical | Prime Pearl / 500, 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/precision>) |
+| Precision | 13 | 2.550 | 0.047 | — | Precision SD / Asymmetrical | Prime Pearl / 500, 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/precision>) |
+| Precision | 12 | 2.620 | 0.036 | — | Precision SD / Asymmetrical | Prime Pearl / 500, 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/precision>) |
 | Precision Black/Violet/Purple | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Precision Red | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Precision Solid | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Precision Solid | 16 | 2.500 | 0.047 | — | Precision SD (Single Density) / Asymmetrical | Prime Solid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/precision-solid>) |
+| Precision Solid | 15 | 2.490 | 0.054 | — | Precision SD (Single Density) / Asymmetrical | Prime Solid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/precision-solid>) |
+| Precision Solid | 14 | 2.510 | 0.054 | — | Precision SD (Single Density) / Asymmetrical | Prime Solid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/precision-solid>) |
+| Precision Solid | 13 | 2.550 | 0.047 | — | Precision SD (Single Density) / Asymmetrical | Prime Solid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/precision-solid>) |
+| Precision Solid | 12 | 2.620 | 0.036 | — | Precision SD (Single Density) / Asymmetrical | Prime Solid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/precision-solid>) |
 | Project | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Project Navy/Turquoise/Silver | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Proof | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Proof Hybrid | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Proof Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Proof | 16 | 2.506 | 0.052 | 0.020 | Proof / Asymmetrical | Prime Response / 500, 2000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/proof>) |
+| Proof | 15 | 2.519 | 0.052 | 0.020 | Proof / Asymmetrical | Prime Response / 500, 2000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/proof>) |
+| Proof | 14 | 2.538 | 0.052 | 0.020 | Proof / Asymmetrical | Prime Response / 500, 2000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/proof>) |
+| Proof | 13 | 2.589 | 0.043 | 0.011 | Proof / Asymmetrical | Prime Response / 500, 2000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/proof>) |
+| Proof | 12 | 2.612 | 0.043 | 0.011 | Proof / Asymmetrical | Prime Response / 500, 2000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/proof>) |
+| Proof Hybrid | 16 | 2.506 | 0.052 | 0.020 | Proof / Asymmetrical | Prime Response Hybrid / 500, 3000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/proof-hybrid>) |
+| Proof Hybrid | 15 | 2.519 | 0.052 | 0.020 | Proof / Asymmetrical | Prime Response Hybrid / 500, 3000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/proof-hybrid>) |
+| Proof Hybrid | 14 | 2.538 | 0.052 | 0.020 | Proof / Asymmetrical | Prime Response Hybrid / 500, 3000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/proof-hybrid>) |
+| Proof Hybrid | 13 | 2.589 | 0.043 | 0.011 | Proof / Asymmetrical | Prime Response Hybrid / 500, 3000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/proof-hybrid>) |
+| Proof Hybrid | 12 | 2.612 | 0.043 | 0.011 | Proof / Asymmetrical | Prime Response Hybrid / 500, 3000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/proof-hybrid>) |
+| Proof Pearl | 16 | 2.506 | 0.052 | 0.020 | Proof / Asymmetrical | Prime Response Pearl / 500, 1000 Siaair / Crown Factory Compound | [자료](<https://trackbowling.com/products/proof-pearl>) |
+| Proof Pearl | 15 | 2.519 | 0.052 | 0.020 | Proof / Asymmetrical | Prime Response Pearl / 500, 1000 Siaair / Crown Factory Compound | [자료](<https://trackbowling.com/products/proof-pearl>) |
+| Proof Pearl | 14 | 2.538 | 0.052 | 0.020 | Proof / Asymmetrical | Prime Response Pearl / 500, 1000 Siaair / Crown Factory Compound | [자료](<https://trackbowling.com/products/proof-pearl>) |
+| Proof Pearl | 13 | 2.589 | 0.043 | 0.011 | Proof / Asymmetrical | Prime Response Pearl / 500, 1000 Siaair / Crown Factory Compound | [자료](<https://trackbowling.com/products/proof-pearl>) |
+| Proof Pearl | 12 | 2.612 | 0.042 | 0.011 | Proof / Asymmetrical | Prime Response Pearl / 500, 1000 Siaair / Crown Factory Compound | [자료](<https://trackbowling.com/products/proof-pearl>) |
 | Race T 800 | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Revmaster | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Revmaster Magic | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
@@ -1682,43 +2011,84 @@
 | Rising Particle | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Rising Reboot | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Rising SE | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Rising Special Edition | 16 | 2.480 | 0.055 | — | Mega Tron / Asymmetrical | GEN 2 Reactive Pearl / 4000 Unpolished | [자료](<https://trackbowling.com/products/rising-special-edition>) |
+| Rising Special Edition | 15 | 2.490 | 0.057 | — | Mega Tron / Asymmetrical | GEN 2 Reactive Pearl / 4000 Unpolished | [자료](<https://trackbowling.com/products/rising-special-edition>) |
+| Rising Special Edition | 14 | 2.490 | 0.055 | — | Mega Tron / Asymmetrical | GEN 2 Reactive Pearl / 4000 Unpolished | [자료](<https://trackbowling.com/products/rising-special-edition>) |
 | Rising Star | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Rising Sun | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Robo Rule | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Rule | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Rule Blue/Gold | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Rule Delta | — | — | — | — | Delta 1 / Asymmetrical | Goo LS Reactive / 900 Grit Sanded | [자료](<https://trackbowling.com/products/rule-delta>) |
 | Rule Delta 1 | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Rule GP2 | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Sensor | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Sensor | 16 | 2.503 | 0.029 | — | Regulator | DR-6 Pearl / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/sensor>) |
+| Sensor | 15 | 2.490 | 0.034 | — | Regulator | DR-6 Pearl / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/sensor>) |
+| Sensor | 14 | 2.506 | 0.034 | — | Regulator | DR-6 Pearl / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/sensor>) |
+| Sensor | 13 | 2.574 | 0.040 | — | Regulator | DR-6 Pearl / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/sensor>) |
+| Sensor | 12 | 2.597 | 0.040 | — | Regulator | DR-6 Pearl / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/sensor>) |
 | Sensor 2 | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Sensor 2 Plus | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Sensor Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Sensor Solid | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Sensor Solid | 16 | 2.503 | 0.029 | — | Regulator | MR-6 Solid / 500, 2000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/sensor-solid>) |
+| Sensor Solid | 15 | 2.490 | 0.034 | — | Regulator | MR-6 Solid / 500, 2000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/sensor-solid>) |
+| Sensor Solid | 14 | 2.506 | 0.034 | — | Regulator | MR-6 Solid / 500, 2000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/sensor-solid>) |
+| Sensor Solid | 13 | 2.574 | 0.040 | — | Regulator | MR-6 Solid / 500, 2000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/sensor-solid>) |
+| Sensor Solid | 12 | 2.597 | 0.040 | — | Regulator | MR-6 Solid / 500, 2000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/sensor-solid>) |
 | Sensor/C | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Shark | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Shark Urethane (15-Lb. Only) | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Sheer Havoc | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Silencer | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Slash | — | — | — | — | Core 2 Technology | Power Plus EX Reactive / Smooth | [자료](<https://trackbowling.com/products/slash>) |
 | Slash Blue | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Slash red | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Solution Power Plus | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Solution Power Plus EX | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Spare + | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Spare + | 16 | 2.540 | 0.042 | — | I-Core (Single Density) / Asymmetrical | Polyester / 800, 800, 1000,2000 Abralon® Polished with Power House Factory Finish | [자료](<https://trackbowling.com/products/spare>) |
+| Spare + | 15 | 2.530 | 0.050 | — | I-Core (Single Density) / Asymmetrical | Polyester / 800, 800, 1000,2000 Abralon® Polished with Power House Factory Finish | [자료](<https://trackbowling.com/products/spare>) |
+| Spare + | 14 | 2.560 | 0.048 | — | I-Core (Single Density) / Asymmetrical | Polyester / 800, 800, 1000,2000 Abralon® Polished with Power House Factory Finish | [자료](<https://trackbowling.com/products/spare>) |
+| Spare + | 13 | 2.620 | 0.037 | — | I-Core (Single Density) / Asymmetrical | Polyester / 800, 800, 1000,2000 Abralon® Polished with Power House Factory Finish | [자료](<https://trackbowling.com/products/spare>) |
+| Spare + | 12 | 2.680 | 0.027 | — | I-Core (Single Density) / Asymmetrical | Polyester / 800, 800, 1000,2000 Abralon® Polished with Power House Factory Finish | [자료](<https://trackbowling.com/products/spare>) |
 | Spare + Purple/Black/Blue | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Spell | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Stealth | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Stealth | 16 | 2.498 | 0.048 | — | Stealth | QR-9 Solid / 500, 1000, 1500 Siaair | [자료](<https://trackbowling.com/products/stealth>) |
+| Stealth | 15 | 2.482 | 0.056 | — | Stealth | QR-9 Solid / 500, 1000, 1500 Siaair | [자료](<https://trackbowling.com/products/stealth>) |
+| Stealth | 14 | 2.509 | 0.056 | — | Stealth | QR-9 Solid / 500, 1000, 1500 Siaair | [자료](<https://trackbowling.com/products/stealth>) |
+| Stealth | 13 | 2.574 | 0.040 | — | Stealth | QR-9 Solid / 500, 1000, 1500 Siaair | [자료](<https://trackbowling.com/products/stealth>) |
+| Stealth | 12 | 2.597 | 0.040 | — | Stealth | QR-9 Solid / 500, 1000, 1500 Siaair | [자료](<https://trackbowling.com/products/stealth>) |
 | Stealth (Armor) | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Stealth Blue | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Stealth Hybrid | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Stealth Mode | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Stealth Mode Hybrid | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Stealth Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Stealth Hybrid | 16 | 2.498 | 0.048 | — | Stealth | Prime Response Hybrid ( HK22) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/stealth-hybrid>) |
+| Stealth Hybrid | 15 | 2.482 | 0.056 | — | Stealth | Prime Response Hybrid ( HK22) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/stealth-hybrid>) |
+| Stealth Hybrid | 14 | 2.509 | 0.056 | — | Stealth | Prime Response Hybrid ( HK22) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/stealth-hybrid>) |
+| Stealth Hybrid | 13 | 2.574 | 0.040 | — | Stealth | Prime Response Hybrid ( HK22) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/stealth-hybrid>) |
+| Stealth Hybrid | 12 | 2.597 | 0.040 | — | Stealth | Prime Response Hybrid ( HK22) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/stealth-hybrid>) |
+| Stealth Mode | 16 | 2.498 | 0.048 | — | Stealth | QR-10 Solid / 500, 1500 Siaair Micro Pad | [자료](<https://trackbowling.com/products/stealth-mode>) |
+| Stealth Mode | 15 | 2.482 | 0.056 | — | Stealth | QR-10 Solid / 500, 1500 Siaair Micro Pad | [자료](<https://trackbowling.com/products/stealth-mode>) |
+| Stealth Mode | 14 | 2.509 | 0.056 | — | Stealth | QR-10 Solid / 500, 1500 Siaair Micro Pad | [자료](<https://trackbowling.com/products/stealth-mode>) |
+| Stealth Mode | 13 | 2.574 | 0.040 | — | Stealth | QR-10 Solid / 500, 1500 Siaair Micro Pad | [자료](<https://trackbowling.com/products/stealth-mode>) |
+| Stealth Mode | 12 | 2.597 | 0.040 | — | Stealth | QR-10 Solid / 500, 1500 Siaair Micro Pad | [자료](<https://trackbowling.com/products/stealth-mode>) |
+| Stealth Mode Hybrid | 16 | 2.498 | 0.048 | — | Stealth | Super Response Hybrid (HK22C) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/stealth-mode-hybrid>) |
+| Stealth Mode Hybrid | 15 | 2.482 | 0.056 | — | Stealth | Super Response Hybrid (HK22C) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/stealth-mode-hybrid>) |
+| Stealth Mode Hybrid | 14 | 2.509 | 0.056 | — | Stealth | Super Response Hybrid (HK22C) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/stealth-mode-hybrid>) |
+| Stealth Mode Hybrid | 13 | 2.574 | 0.040 | — | Stealth | Super Response Hybrid (HK22C) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/stealth-mode-hybrid>) |
+| Stealth Mode Hybrid | 12 | 2.597 | 0.040 | — | Stealth | Super Response Hybrid (HK22C) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/stealth-mode-hybrid>) |
+| Stealth Pearl | 16 | 2.498 | 0.048 | — | Stealth | QR-9 Pearl ( HK22) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/stealth-pearl>) |
+| Stealth Pearl | 15 | 2.482 | 0.056 | — | Stealth | QR-9 Pearl ( HK22) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/stealth-pearl>) |
+| Stealth Pearl | 14 | 2.509 | 0.056 | — | Stealth | QR-9 Pearl ( HK22) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/stealth-pearl>) |
+| Stealth Pearl | 13 | 2.574 | 0.040 | — | Stealth | QR-9 Pearl ( HK22) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/stealth-pearl>) |
+| Stealth Pearl | 12 | 2.597 | 0.040 | — | Stealth | QR-9 Pearl ( HK22) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/stealth-pearl>) |
 | Stealth Red | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Stealth Scarlet | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Stomp | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Stomp Black | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Stomp Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Strata | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Strata | 16 | 2.488 | 0.044 | 0.015 | Strata / Asymmetrical | QR-11 Solid / 500, 1000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/strata>) |
+| Strata | 15 | 2.475 | 0.050 | 0.017 | Strata / Asymmetrical | QR-11 Solid / 500, 1000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/strata>) |
+| Strata | 14 | 2.492 | 0.050 | 0.017 | Strata / Asymmetrical | QR-11 Solid / 500, 1000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/strata>) |
+| Strata | 13 | 2.597 | 0.041 | 0.014 | Strata / Asymmetrical | QR-11 Solid / 500, 1000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/strata>) |
+| Strata | 12 | 2.593 | 0.041 | 0.014 | Strata / Asymmetrical | QR-11 Solid / 500, 1000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/strata>) |
 | Strata Black Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Strata Hybrid | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Strike Machine | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
@@ -1730,8 +2100,16 @@
 | Synergy ETS Burgundy/Emerald/Blue | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Synergy ETS Teal/Blue/Red | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Synergy LF | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Synthesis | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Synthesis Prime | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Synthesis | 16 | 2.493 | 0.046 | 0.018 | I-Core Gen4 / Asymmetrical | QR-12 Solid (HK22C) / 500, 1500 Siaair Micro Pad | [자료](<https://trackbowling.com/products/synthesis>) |
+| Synthesis | 15 | 2.480 | 0.053 | 0.020 | I-Core Gen4 / Asymmetrical | QR-12 Solid (HK22C) / 500, 1500 Siaair Micro Pad | [자료](<https://trackbowling.com/products/synthesis>) |
+| Synthesis | 14 | 2.484 | 0.053 | 0.024 | I-Core Gen4 / Asymmetrical | QR-12 Solid (HK22C) / 500, 1500 Siaair Micro Pad | [자료](<https://trackbowling.com/products/synthesis>) |
+| Synthesis | 13 | 2.597 | 0.041 | 0.014 | I-Core Gen4 / Asymmetrical | QR-12 Solid (HK22C) / 500, 1500 Siaair Micro Pad | [자료](<https://trackbowling.com/products/synthesis>) |
+| Synthesis | 12 | 2.593 | 0.041 | 0.014 | I-Core Gen4 / Asymmetrical | QR-12 Solid (HK22C) / 500, 1500 Siaair Micro Pad | [자료](<https://trackbowling.com/products/synthesis>) |
+| Synthesis Prime | 16 | 2.493 | 0.046 | 0.018 | I-Core Gen4 / Asymmetrical | Prime Response Pearl (HK22C ² ) / 500, 1500, 3000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/synthesis-prime>) |
+| Synthesis Prime | 15 | 2.480 | 0.053 | 0.020 | I-Core Gen4 / Asymmetrical | Prime Response Pearl (HK22C ² ) / 500, 1500, 3000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/synthesis-prime>) |
+| Synthesis Prime | 14 | 2.484 | 0.053 | 0.024 | I-Core Gen4 / Asymmetrical | Prime Response Pearl (HK22C ² ) / 500, 1500, 3000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/synthesis-prime>) |
+| Synthesis Prime | 13 | 2.597 | 0.041 | 0.014 | I-Core Gen4 / Asymmetrical | Prime Response Pearl (HK22C ² ) / 500, 1500, 3000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/synthesis-prime>) |
+| Synthesis Prime | 12 | 2.593 | 0.041 | 0.014 | I-Core Gen4 / Asymmetrical | Prime Response Pearl (HK22C ² ) / 500, 1500, 3000 Siaair Micro Pad | [자료](<https://trackbowling.com/products/synthesis-prime>) |
 | Synthesis Xenon | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | T-Shark | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | T-Shark Black | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
@@ -1741,25 +2119,56 @@
 | T-Shark Purple | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | T-Shark Purple/Black | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | T-Shark Red | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Tactix | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Tactix | 16 | 2.500 | 0.045 | — | Starship / Asymmetrical | QR-9 Solid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/tactix>) |
+| Tactix | 15 | 2.490 | 0.051 | — | Starship / Asymmetrical | QR-9 Solid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/tactix>) |
+| Tactix | 14 | 2.500 | 0.053 | — | Starship / Asymmetrical | QR-9 Solid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/tactix>) |
+| Tactix | 13 | 2.530 | 0.055 | — | Starship / Asymmetrical | QR-9 Solid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/tactix>) |
+| Tactix | 12 | 2.600 | 0.039 | — | Starship / Asymmetrical | QR-9 Solid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/tactix>) |
 | Tactix Black | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Tactix Green | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Tactix Hybrid | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Tactix Hybrid | 16 | 2.500 | 0.045 | — | Starship / Asymmetrical | QR-9 Hybrid / 500, 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/tactix-hybrid>) |
+| Tactix Hybrid | 15 | 2.490 | 0.051 | — | Starship / Asymmetrical | QR-9 Hybrid / 500, 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/tactix-hybrid>) |
+| Tactix Hybrid | 14 | 2.500 | 0.053 | — | Starship / Asymmetrical | QR-9 Hybrid / 500, 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/tactix-hybrid>) |
+| Tactix Hybrid | 13 | 2.530 | 0.055 | — | Starship / Asymmetrical | QR-9 Hybrid / 500, 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/tactix-hybrid>) |
+| Tactix Hybrid | 12 | 2.600 | 0.039 | — | Starship / Asymmetrical | QR-9 Hybrid / 500, 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/tactix-hybrid>) |
 | Tactix Red | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Tantrum | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Temper | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Tempo | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Tantrum | 16 | 2.460 | 0.039 | — | Legion / Asymmetrical | MP Gen 2 Reactive / 1000 Polished | [자료](<https://trackbowling.com/products/tantrum>) |
+| Tantrum | 15 | 2.460 | 0.041 | — | Legion / Asymmetrical | MP Gen 2 Reactive / 1000 Polished | [자료](<https://trackbowling.com/products/tantrum>) |
+| Tantrum | 14 | 2.510 | 0.037 | — | Legion / Asymmetrical | MP Gen 2 Reactive / 1000 Polished | [자료](<https://trackbowling.com/products/tantrum>) |
+| Temper | 16 | 2.460 | 0.039 | — | Legion / Asymmetrical | MP Gen 1 Reactive / 2000 Polished | [자료](<https://trackbowling.com/products/temper>) |
+| Temper | 15 | 2.460 | 0.041 | — | Legion / Asymmetrical | MP Gen 1 Reactive / 2000 Polished | [자료](<https://trackbowling.com/products/temper>) |
+| Temper | 14 | 2.510 | 0.037 | — | Legion / Asymmetrical | MP Gen 1 Reactive / 2000 Polished | [자료](<https://trackbowling.com/products/temper>) |
+| Tempo | 16 | 2.547 | 0.038 | — | Tempo / Symmetric | DR-5 Pearl / 500, 1000 Siaair / Crown Factory Compound | [자료](<https://trackbowling.com/products/tempo>) |
+| Tempo | 15 | 2.560 | 0.038 | — | Tempo / Symmetric | DR-5 Pearl / 500, 1000 Siaair / Crown Factory Compound | [자료](<https://trackbowling.com/products/tempo>) |
+| Tempo | 14 | 2.576 | 0.038 | — | Tempo / Symmetric | DR-5 Pearl / 500, 1000 Siaair / Crown Factory Compound | [자료](<https://trackbowling.com/products/tempo>) |
+| Tempo | 13 | 2.574 | 0.040 | — | Tempo / Symmetric | DR-5 Pearl / 500, 1000 Siaair / Crown Factory Compound | [자료](<https://trackbowling.com/products/tempo>) |
+| Tempo | 12 | 2.637 | 0.040 | — | Tempo / Symmetric | DR-5 Pearl / 500, 1000 Siaair / Crown Factory Compound | [자료](<https://trackbowling.com/products/tempo>) |
 | The Kinetic | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | The Kinetic Hybrid | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | The Kinetic Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Theorem | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| The Rising | 16 | 2.500 | 0.048 | — | Mega Tron / Asymmetrical | HP Gen 1 Reactive / 4000 | [자료](<https://trackbowling.com/products/the-rising>) |
+| The Rising | 15 | 2.500 | 0.055 | — | Mega Tron / Asymmetrical | HP Gen 1 Reactive / 4000 | [자료](<https://trackbowling.com/products/the-rising>) |
+| The Rising | 14 | 2.510 | 0.053 | — | Mega Tron / Asymmetrical | HP Gen 1 Reactive / 4000 | [자료](<https://trackbowling.com/products/the-rising>) |
+| Theorem | 16 | 2.485 | 0.044 | 0.017 | MC 2 Asym / Asymmetrical | Prime Response Hybrid (HK22) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/theorem>) |
+| Theorem | 15 | 2.473 | 0.046 | 0.017 | MC 2 Asym / Asymmetrical | Prime Response Hybrid (HK22) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/theorem>) |
+| Theorem | 14 | 2.487 | 0.046 | 0.017 | MC 2 Asym / Asymmetrical | Prime Response Hybrid (HK22) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/theorem>) |
+| Theorem | 13 | 2.597 | 0.041 | 0.014 | MC 2 Asym / Asymmetrical | Prime Response Hybrid (HK22) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/theorem>) |
+| Theorem | 12 | 2.593 | 0.041 | 0.014 | MC 2 Asym / Asymmetrical | Prime Response Hybrid (HK22) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/theorem>) |
 | Theorem 78D Urethane | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Theorem Black Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Theorem Black Pearl Urethane | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Theorem Black Urethane | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Theorem Black/Smoke | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Theorem Delta | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Theorem Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Theorem Delta | 16 | 2.485 | 0.044 | 0.017 | MC 2 Asym / Asymmetrical | Super Response Hybrid (HK22) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/theorem-delta>) |
+| Theorem Delta | 15 | 2.473 | 0.046 | 0.017 | MC 2 Asym / Asymmetrical | Super Response Hybrid (HK22) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/theorem-delta>) |
+| Theorem Delta | 14 | 2.487 | 0.046 | 0.017 | MC 2 Asym / Asymmetrical | Super Response Hybrid (HK22) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/theorem-delta>) |
+| Theorem Delta | 13 | 2.597 | 0.041 | 0.014 | MC 2 Asym / Asymmetrical | Super Response Hybrid (HK22) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/theorem-delta>) |
+| Theorem Delta | 12 | 2.593 | 0.041 | 0.014 | MC 2 Asym / Asymmetrical | Super Response Hybrid (HK22) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/theorem-delta>) |
+| Theorem Pearl | 16 | 2.485 | 0.044 | 0.017 | MC 2 Asym / Asymmetrical | Prime Response Pearl ( HK22) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/theorem-pearl>) |
+| Theorem Pearl | 15 | 2.473 | 0.046 | 0.017 | MC 2 Asym / Asymmetrical | Prime Response Pearl ( HK22) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/theorem-pearl>) |
+| Theorem Pearl | 14 | 2.487 | 0.046 | 0.017 | MC 2 Asym / Asymmetrical | Prime Response Pearl ( HK22) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/theorem-pearl>) |
+| Theorem Pearl | 13 | 2.597 | 0.041 | 0.014 | MC 2 Asym / Asymmetrical | Prime Response Pearl ( HK22) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/theorem-pearl>) |
+| Theorem Pearl | 12 | 2.593 | 0.041 | 0.014 | MC 2 Asym / Asymmetrical | Prime Response Pearl ( HK22) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/theorem-pearl>) |
 | Theorem Purple-Black | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Theorem Red Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Theorem Siege | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
@@ -1772,26 +2181,65 @@
 | Thrash | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Threat | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | TKO Contender | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Tour SiC | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Tour X | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Tour X Solid | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Tour SiC | 16 | 2.590 | 0.027 | — | I-Core | MR-6 Solid / 500, 3000 Abralon® | [자료](<https://trackbowling.com/products/tour-sic>) |
+| Tour SiC | 15 | 2.590 | 0.032 | — | I-Core | MR-6 Solid / 500, 3000 Abralon® | [자료](<https://trackbowling.com/products/tour-sic>) |
+| Tour SiC | 14 | 2.600 | 0.038 | — | I-Core | MR-6 Solid / 500, 3000 Abralon® | [자료](<https://trackbowling.com/products/tour-sic>) |
+| Tour SiC | 13 | 2.530 | 0.055 | — | I-Core | MR-6 Solid / 500, 3000 Abralon® | [자료](<https://trackbowling.com/products/tour-sic>) |
+| Tour SiC | 12 | 2.600 | 0.039 | — | I-Core | MR-6 Solid / 500, 3000 Abralon® | [자료](<https://trackbowling.com/products/tour-sic>) |
+| Tour X | 16 | 2.580 | 0.055 | — | DNA / Symmetrical | Luxury DR-4 Pearl / 500, 800, 1000, 2000 Abralon® Polished With Power House Factory Finish | [자료](<https://trackbowling.com/products/tour-x>) |
+| Tour X | 15 | 2.580 | 0.055 | — | DNA / Symmetrical | Luxury DR-4 Pearl / 500, 800, 1000, 2000 Abralon® Polished With Power House Factory Finish | [자료](<https://trackbowling.com/products/tour-x>) |
+| Tour X | 14 | 2.600 | 0.048 | — | DNA / Symmetrical | Luxury DR-4 Pearl / 500, 800, 1000, 2000 Abralon® Polished With Power House Factory Finish | [자료](<https://trackbowling.com/products/tour-x>) |
+| Tour X | 13 | 2.530 | 0.055 | — | DNA / Symmetrical | Luxury DR-4 Pearl / 500, 800, 1000, 2000 Abralon® Polished With Power House Factory Finish | [자료](<https://trackbowling.com/products/tour-x>) |
+| Tour X | 12 | 2.600 | 0.039 | — | DNA / Symmetrical | Luxury DR-4 Pearl / 500, 800, 1000, 2000 Abralon® Polished With Power House Factory Finish | [자료](<https://trackbowling.com/products/tour-x>) |
+| Tour X Solid | 16 | 2.580 | 0.055 | — | DNA / Symmetrical | DR-4 Solid / 500 / 3000 Abralon® with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/tour-x-solid>) |
+| Tour X Solid | 15 | 2.580 | 0.055 | — | DNA / Symmetrical | DR-4 Solid / 500 / 3000 Abralon® with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/tour-x-solid>) |
+| Tour X Solid | 14 | 2.600 | 0.048 | — | DNA / Symmetrical | DR-4 Solid / 500 / 3000 Abralon® with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/tour-x-solid>) |
+| Tour X Solid | 13 | 2.530 | 0.055 | — | DNA / Symmetrical | DR-4 Solid / 500 / 3000 Abralon® with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/tour-x-solid>) |
+| Tour X Solid | 12 | 2.600 | 0.039 | — | DNA / Symmetrical | DR-4 Solid / 500 / 3000 Abralon® with Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/tour-x-solid>) |
 | Track Magic | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Track Magic "The Hex" | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Track Spare | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Triple Threat | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Triton | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Triton Elite | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Triton Elite | 16 | 2.510 | 0.040 | — | MC2 Technology / Symmetrical | QR-7 Solid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/triton-elite>) |
+| Triton Elite | 15 | 2.510 | 0.046 | — | MC2 Technology / Symmetrical | QR-7 Solid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/triton-elite>) |
+| Triton Elite | 14 | 2.530 | 0.045 | — | MC2 Technology / Symmetrical | QR-7 Solid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/triton-elite>) |
+| Triton Elite | 13 | 2.530 | 0.055 | — | MC2 Technology / Symmetrical | QR-7 Solid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/triton-elite>) |
+| Triton Elite | 12 | 2.600 | 0.039 | — | MC2 Technology / Symmetrical | QR-7 Solid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/triton-elite>) |
 | Triton Elite Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Triton Elite Purple Sparkle | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Triton Heat | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Triton Heat 2 | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Triton Hot Coral | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Tundra | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Tundra Blue Fire | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Tundra Fire | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Tundra Solid | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Ultra Heat | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Uprising | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Tundra | 16 | 2.580 | 0.023 | — | Track Symmetric / Symmetrical | DR-4 Pearl / 500, 1000 Abralon® Polished With Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/tundra>) |
+| Tundra | 15 | 2.570 | 0.029 | — | Track Symmetric / Symmetrical | DR-4 Pearl / 500, 1000 Abralon® Polished With Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/tundra>) |
+| Tundra | 14 | 2.560 | 0.036 | — | Track Symmetric / Symmetrical | DR-4 Pearl / 500, 1000 Abralon® Polished With Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/tundra>) |
+| Tundra | 13 | 2.530 | 0.055 | — | Track Symmetric / Symmetrical | DR-4 Pearl / 500, 1000 Abralon® Polished With Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/tundra>) |
+| Tundra | 12 | 2.600 | 0.039 | — | Track Symmetric / Symmetrical | DR-4 Pearl / 500, 1000 Abralon® Polished With Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/tundra>) |
+| Tundra Blue Fire | 16 | 2.570 | 0.025 | — | Track Symmetric / Symmetrical | DR-6 Pearl ( HK22) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/tundra-blue-fire>) |
+| Tundra Blue Fire | 15 | 2.561 | 0.030 | — | Track Symmetric / Symmetrical | DR-6 Pearl ( HK22) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/tundra-blue-fire>) |
+| Tundra Blue Fire | 14 | 2.578 | 0.030 | — | Track Symmetric / Symmetrical | DR-6 Pearl ( HK22) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/tundra-blue-fire>) |
+| Tundra Blue Fire | 13 | 2.574 | 0.040 | — | Track Symmetric / Symmetrical | DR-6 Pearl ( HK22) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/tundra-blue-fire>) |
+| Tundra Blue Fire | 12 | 2.597 | 0.040 | — | Track Symmetric / Symmetrical | DR-6 Pearl ( HK22) / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://trackbowling.com/products/tundra-blue-fire>) |
+| Tundra Fire | 16 | 2.570 | 0.025 | — | Track Symmetric / Symmetrical | DR-5 Pearl ( HK22) / 500, 1000, 1500 Siaair / Crown Factory Compound | [자료](<https://trackbowling.com/products/tundra-fire>) |
+| Tundra Fire | 15 | 2.561 | 0.030 | — | Track Symmetric / Symmetrical | DR-5 Pearl ( HK22) / 500, 1000, 1500 Siaair / Crown Factory Compound | [자료](<https://trackbowling.com/products/tundra-fire>) |
+| Tundra Fire | 14 | 2.578 | 0.030 | — | Track Symmetric / Symmetrical | DR-5 Pearl ( HK22) / 500, 1000, 1500 Siaair / Crown Factory Compound | [자료](<https://trackbowling.com/products/tundra-fire>) |
+| Tundra Fire | 13 | 2.574 | 0.040 | — | Track Symmetric / Symmetrical | DR-5 Pearl ( HK22) / 500, 1000, 1500 Siaair / Crown Factory Compound | [자료](<https://trackbowling.com/products/tundra-fire>) |
+| Tundra Fire | 12 | 2.597 | 0.040 | — | Track Symmetric / Symmetrical | DR-5 Pearl ( HK22) / 500, 1000, 1500 Siaair / Crown Factory Compound | [자료](<https://trackbowling.com/products/tundra-fire>) |
+| Tundra Solid | 16 | 2.580 | 0.023 | — | Track Symmetric / Symmetrical | QR-4 Solid / 500, 1000, 3000 Abralon® | [자료](<https://trackbowling.com/products/tundra-solid>) |
+| Tundra Solid | 15 | 2.570 | 0.029 | — | Track Symmetric / Symmetrical | QR-4 Solid / 500, 1000, 3000 Abralon® | [자료](<https://trackbowling.com/products/tundra-solid>) |
+| Tundra Solid | 14 | 2.560 | 0.036 | — | Track Symmetric / Symmetrical | QR-4 Solid / 500, 1000, 3000 Abralon® | [자료](<https://trackbowling.com/products/tundra-solid>) |
+| Tundra Solid | 13 | 2.530 | 0.055 | — | Track Symmetric / Symmetrical | QR-4 Solid / 500, 1000, 3000 Abralon® | [자료](<https://trackbowling.com/products/tundra-solid>) |
+| Tundra Solid | 12 | 2.600 | 0.039 | — | Track Symmetric / Symmetrical | QR-4 Solid / 500, 1000, 3000 Abralon® | [자료](<https://trackbowling.com/products/tundra-solid>) |
+| Ultra Heat | 16 | 2.510 | 0.033 | — | Modified Tri-Core / Symmetrical | DR-6 Hybrid / 500, 1000 Abralon® Polished With Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/ultra-heat>) |
+| Ultra Heat | 15 | 2.500 | 0.038 | — | Modified Tri-Core / Symmetrical | DR-6 Hybrid / 500, 1000 Abralon® Polished With Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/ultra-heat>) |
+| Ultra Heat | 14 | 2.490 | 0.045 | — | Modified Tri-Core / Symmetrical | DR-6 Hybrid / 500, 1000 Abralon® Polished With Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/ultra-heat>) |
+| Ultra Heat | 13 | 2.530 | 0.055 | — | Modified Tri-Core / Symmetrical | DR-6 Hybrid / 500, 1000 Abralon® Polished With Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/ultra-heat>) |
+| Ultra Heat | 12 | 2.600 | 0.039 | — | Modified Tri-Core / Symmetrical | DR-6 Hybrid / 500, 1000 Abralon® Polished With Power House Factory Finish Polish | [자료](<https://trackbowling.com/products/ultra-heat>) |
+| Untamed Animal | — | — | — | — | Morpheus | Smooth / Smooth | [자료](<https://trackbowling.com/products/untamed-animal>) |
+| Uprising | 16 | 2.480 | 0.048 | — | Mega Tron / Asymmetrical | HP Gen 2 Reactive / 4000 Polished | [자료](<https://trackbowling.com/products/up-rising>) |
+| Uprising | 15 | 2.480 | 0.056 | — | Mega Tron / Asymmetrical | HP Gen 2 Reactive / 4000 Polished | [자료](<https://trackbowling.com/products/up-rising>) |
+| Uprising | 14 | 2.500 | 0.053 | — | Mega Tron / Asymmetrical | HP Gen 2 Reactive / 4000 Polished | [자료](<https://trackbowling.com/products/up-rising>) |
 | Uprising Red/Gold/Blue | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Volcano | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Volcano R | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |

@@ -645,13 +645,33 @@
 
 | 볼링공 | lb | RG | Diff | Int. Diff | 코어 | 외피 / 출고 표면 | 출처 |
 |---|---:|---:|---:|---:|---|---|---|
-| Antidote | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Antidote Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Antidote | 16 | 2.472 | 0.055 | — | New Era 149 Symmetric | GPS Navigational Solid / 2000 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/antidote.html>) |
+| Antidote | 15 | 2.496 | 0.053 | — | New Era 149 Symmetric | GPS Navigational Solid / 2000 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/antidote.html>) |
+| Antidote | 14 | 2.564 | 0.041 | — | New Era 149 Symmetric | GPS Navigational Solid / 2000 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/antidote.html>) |
+| Antidote | 13 | 2.622 | 0.027 | — | New Era 149 Symmetric | GPS Navigational Solid / 2000 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/antidote.html>) |
+| Antidote | 12 | 2.713 | 0.009 | — | New Era 149 Symmetric | GPS Navigational Solid / 2000 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/antidote.html>) |
+| Antidote Pearl | 16 | 2.472 | 0.055 | — | New Era 149 Symmetric | GPS Navigational Pearl / 2000 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/antidote-pearl.html>) |
+| Antidote Pearl | 15 | 2.496 | 0.053 | — | New Era 149 Symmetric | GPS Navigational Pearl / 2000 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/antidote-pearl.html>) |
+| Antidote Pearl | 14 | 2.564 | 0.041 | — | New Era 149 Symmetric | GPS Navigational Pearl / 2000 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/antidote-pearl.html>) |
+| Antidote Pearl | 13 | 2.622 | 0.027 | — | New Era 149 Symmetric | GPS Navigational Pearl / 2000 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/antidote-pearl.html>) |
+| Antidote Pearl | 12 | 2.713 | 0.009 | — | New Era 149 Symmetric | GPS Navigational Pearl / 2000 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/antidote-pearl.html>) |
 | Blood Moon | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Blood Moon Evolve | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Blood Moon Evolve | 16 | 2.490 | 0.040 | — | SG Equinox Symmetric | GPS Navigational Pearl+ / 2000 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/bloodmoon-evolve.html>) |
+| Blood Moon Evolve | 15 | 2.469 | 0.047 | — | SG Equinox Symmetric | GPS Navigational Pearl+ / 2000 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/bloodmoon-evolve.html>) |
+| Blood Moon Evolve | 14 | 2.538 | 0.040 | — | SG Equinox Symmetric | GPS Navigational Pearl+ / 2000 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/bloodmoon-evolve.html>) |
+| Blood Moon Evolve | 13 | 2.592 | 0.031 | — | SG Equinox Symmetric | GPS Navigational Pearl+ / 2000 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/bloodmoon-evolve.html>) |
+| Blood Moon Evolve | 12 | 2.664 | 0.021 | — | SG Equinox Symmetric | GPS Navigational Pearl+ / 2000 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/bloodmoon-evolve.html>) |
 | Blood Moon Infinity | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Blood Moon Rising | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Blood Moon Rising Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Blood Moon Rising | 16 | 2.480 | 0.048 | 0.018 | SG 19.5 Dual Density Asymmetric / Asymmetric | GPS Navigational Hybrid / 2000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/bloodmoon-rising.html>) |
+| Blood Moon Rising | 15 | 2.499 | 0.051 | 0.020 | SG 19.5 Dual Density Asymmetric / Asymmetric | GPS Navigational Hybrid / 2000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/bloodmoon-rising.html>) |
+| Blood Moon Rising | 14 | 2.555 | 0.040 | 0.013 | SG 19.5 Dual Density Asymmetric / Asymmetric | GPS Navigational Hybrid / 2000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/bloodmoon-rising.html>) |
+| Blood Moon Rising | 13 | 2.592 | 0.035 | 0.012 | SG 19.5 Dual Density Asymmetric / Asymmetric | GPS Navigational Hybrid / 2000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/bloodmoon-rising.html>) |
+| Blood Moon Rising | 12 | 2.682 | 0.020 | 0.005 | SG 19.5 Dual Density Asymmetric / Asymmetric | GPS Navigational Hybrid / 2000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/bloodmoon-rising.html>) |
+| Blood Moon Rising Pearl | 16 | 2.480 | 0.048 | 0.018 | SG 19.5 Dual Density Asymmetric | GPS Navigational Pearl / 2000 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/bloodmoon-rising-pearl.html>) |
+| Blood Moon Rising Pearl | 15 | 2.499 | 0.051 | 0.020 | SG 19.5 Dual Density Asymmetric | GPS Navigational Pearl / 2000 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/bloodmoon-rising-pearl.html>) |
+| Blood Moon Rising Pearl | 14 | 2.555 | 0.040 | 0.013 | SG 19.5 Dual Density Asymmetric | GPS Navigational Pearl / 2000 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/bloodmoon-rising-pearl.html>) |
+| Blood Moon Rising Pearl | 13 | 2.592 | 0.035 | 0.012 | SG 19.5 Dual Density Asymmetric | GPS Navigational Pearl / 2000 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/bloodmoon-rising-pearl.html>) |
+| Blood Moon Rising Pearl | 12 | 2.682 | 0.020 | 0.005 | SG 19.5 Dual Density Asymmetric | GPS Navigational Pearl / 2000 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/bloodmoon-rising-pearl.html>) |
 | Blue Moon | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Blueprint | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Blueprint Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
@@ -672,45 +692,186 @@
 | Divergent Path Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Enchanted Path | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Enchanted Path Purple-Black-Silver | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Enchanted Path Rising | 16 | 2.529 | 0.049 | — | New Era 139 | Path Hybrid Reactive / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/enchanted-path.html>) |
+| Enchanted Path Rising | 15 | 2.545 | 0.043 | — | New Era 139 | Path Hybrid Reactive / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/enchanted-path.html>) |
+| Enchanted Path Rising | 14 | 2.599 | 0.034 | — | New Era 139 | Path Hybrid Reactive / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/enchanted-path.html>) |
+| Enchanted Path Rising | 13 | 2.589 | 0.046 | — | New Era 139 | Path Hybrid Reactive / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/enchanted-path.html>) |
+| Enchanted Path Rising | 12 | 2.651 | 0.027 | — | New Era 139 | Path Hybrid Reactive / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/enchanted-path.html>) |
+| Enchanted Path Rising | 11 | 2.750 | 0.022 | — | New Era 139 | Path Hybrid Reactive / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/enchanted-path.html>) |
+| Enchanted Path Rising | 10 | 2.794 | 0.024 | — | New Era 139 | Path Hybrid Reactive / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/enchanted-path.html>) |
+| Enchanted Path Rising | 8 | 2.835 | 0.027 | — | New Era 139 | Path Hybrid Reactive / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/enchanted-path.html>) |
+| Enchanted Path Rising Purple/Black/Silver | 16 | 2.529 | 0.049 | — | New Era 139 | Path Hybrid Reactive / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/enchanted-path-purple-black-silver.html>) |
+| Enchanted Path Rising Purple/Black/Silver | 15 | 2.545 | 0.043 | — | New Era 139 | Path Hybrid Reactive / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/enchanted-path-purple-black-silver.html>) |
+| Enchanted Path Rising Purple/Black/Silver | 14 | 2.599 | 0.034 | — | New Era 139 | Path Hybrid Reactive / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/enchanted-path-purple-black-silver.html>) |
+| Enchanted Path Rising Purple/Black/Silver | 13 | 2.589 | 0.046 | — | New Era 139 | Path Hybrid Reactive / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/enchanted-path-purple-black-silver.html>) |
+| Enchanted Path Rising Purple/Black/Silver | 12 | 2.651 | 0.027 | — | New Era 139 | Path Hybrid Reactive / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/enchanted-path-purple-black-silver.html>) |
+| Enchanted Path Rising Purple/Black/Silver | 11 | 2.750 | 0.022 | — | New Era 139 | Path Hybrid Reactive / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/enchanted-path-purple-black-silver.html>) |
+| Enchanted Path Rising Purple/Black/Silver | 10 | 2.794 | 0.024 | — | New Era 139 | Path Hybrid Reactive / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/enchanted-path-purple-black-silver.html>) |
+| Enchanted Path Rising Purple/Black/Silver | 8 | 2.835 | 0.027 | — | New Era 139 | Path Hybrid Reactive / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/enchanted-path-purple-black-silver.html>) |
 | Force | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Force Black Label | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Force Gold Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Force Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Force Pink Label | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Force Pink Label | 16 | 2.535 | 0.043 | 0.015 | SG Precessional Asymmetric | GPS Navigational ATK Pearl / 4000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/force-pink-label.html>) |
+| Force Pink Label | 15 | 2.550 | 0.049 | 0.017 | SG Precessional Asymmetric | GPS Navigational ATK Pearl / 4000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/force-pink-label.html>) |
+| Force Pink Label | 14 | 2.553 | 0.051 | 0.019 | SG Precessional Asymmetric | GPS Navigational ATK Pearl / 4000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/force-pink-label.html>) |
+| Force Pink Label | 13 | 2.579 | 0.048 | 0.008 | SG Precessional Asymmetric | GPS Navigational ATK Pearl / 4000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/force-pink-label.html>) |
+| Force Pink Label | 12 | 2.670 | 0.023 | 0.007 | SG Precessional Asymmetric | GPS Navigational ATK Pearl / 4000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/force-pink-label.html>) |
 | Force Purple-Black | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Force Unleashed | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Fortress | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Fortress Endgame | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Fortress Hybrid | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Fortress | 16 | 2.490 | 0.040 | — | SG Equinox Symmetric | XF Gravitational Pearl / 2000 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/fortress.html>) |
+| Fortress | 15 | 2.469 | 0.047 | — | SG Equinox Symmetric | XF Gravitational Pearl / 2000 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/fortress.html>) |
+| Fortress | 14 | 2.538 | 0.040 | — | SG Equinox Symmetric | XF Gravitational Pearl / 2000 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/fortress.html>) |
+| Fortress | 13 | 2.592 | 0.031 | — | SG Equinox Symmetric | XF Gravitational Pearl / 2000 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/fortress.html>) |
+| Fortress | 12 | 2.664 | 0.021 | — | SG Equinox Symmetric | XF Gravitational Pearl / 2000 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/fortress.html>) |
+| Fortress Endgame | 16 | 2.476 | 0.039 | 0.015 | SG 19.5 AI Asymmetric | GPS Navigational ATX-XX / 2000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/fortress-endgame.html>) |
+| Fortress Endgame | 15 | 2.454 | 0.051 | 0.023 | SG 19.5 AI Asymmetric | GPS Navigational ATX-XX / 2000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/fortress-endgame.html>) |
+| Fortress Endgame | 14 | 2.498 | 0.046 | 0.021 | SG 19.5 AI Asymmetric | GPS Navigational ATX-XX / 2000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/fortress-endgame.html>) |
+| Fortress Endgame | 13 | 2.581 | 0.029 | 0.014 | SG 19.5 AI Asymmetric | GPS Navigational ATX-XX / 2000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/fortress-endgame.html>) |
+| Fortress Endgame | 12 | 2.652 | 0.017 | 0.004 | SG 19.5 AI Asymmetric | GPS Navigational ATX-XX / 2000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/fortress-endgame.html>) |
+| Fortress Hybrid | 16 | 2.490 | 0.040 | — | SG Equinox Symmetric | XF Gravitational Hybrid / 2000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/fortress-hybrid.html>) |
+| Fortress Hybrid | 15 | 2.469 | 0.047 | — | SG Equinox Symmetric | XF Gravitational Hybrid / 2000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/fortress-hybrid.html>) |
+| Fortress Hybrid | 14 | 2.538 | 0.040 | — | SG Equinox Symmetric | XF Gravitational Hybrid / 2000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/fortress-hybrid.html>) |
+| Fortress Hybrid | 13 | 2.592 | 0.031 | — | SG Equinox Symmetric | XF Gravitational Hybrid / 2000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/fortress-hybrid.html>) |
+| Fortress Hybrid | 12 | 2.664 | 0.021 | — | SG Equinox Symmetric | XF Gravitational Hybrid / 2000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/fortress-hybrid.html>) |
 | Fortress Solid | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Guardian | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Guardian | 16 | 2.480 | 0.048 | 0.018 | SG 19.5 Asymmetric | XF Gravitational Solid / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/guardian.html>) |
+| Guardian | 15 | 2.499 | 0.051 | 0.020 | SG 19.5 Asymmetric | XF Gravitational Solid / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/guardian.html>) |
+| Guardian | 14 | 2.555 | 0.040 | 0.013 | SG 19.5 Asymmetric | XF Gravitational Solid / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/guardian.html>) |
+| Guardian | 13 | 2.592 | 0.035 | 0.012 | SG 19.5 Asymmetric | XF Gravitational Solid / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/guardian.html>) |
+| Guardian | 12 | 2.682 | 0.020 | 0.005 | SG 19.5 Asymmetric | XF Gravitational Solid / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/guardian.html>) |
 | Guardian Pink-Black-White | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Path (All Colors) | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Path Origin | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Path Origin Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Path Rising Black Solid | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Path Rising Aqua/Silver Pearl | 16 | 2.529 | 0.049 | — | New Era 139 | Path Reactive / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-aqua-silver-pearl.html>) |
+| Path Rising Aqua/Silver Pearl | 15 | 2.545 | 0.043 | — | New Era 139 | Path Reactive / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-aqua-silver-pearl.html>) |
+| Path Rising Aqua/Silver Pearl | 14 | 2.599 | 0.034 | — | New Era 139 | Path Reactive / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-aqua-silver-pearl.html>) |
+| Path Rising Aqua/Silver Pearl | 13 | 2.589 | 0.046 | — | New Era 139 | Path Reactive / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-aqua-silver-pearl.html>) |
+| Path Rising Aqua/Silver Pearl | 12 | 2.651 | 0.027 | — | New Era 139 | Path Reactive / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-aqua-silver-pearl.html>) |
+| Path Rising Aqua/Silver Pearl | 11 | 2.750 | 0.022 | — | New Era 139 | Path Reactive / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-aqua-silver-pearl.html>) |
+| Path Rising Aqua/Silver Pearl | 10 | 2.794 | 0.024 | — | New Era 139 | Path Reactive / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-aqua-silver-pearl.html>) |
+| Path Rising Aqua/Silver Pearl | 8 | 2.835 | 0.027 | — | New Era 139 | Path Reactive / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-aqua-silver-pearl.html>) |
+| Path Rising Black Solid | 16 | 2.529 | 0.049 | — | New Era 139 | Path Reactive / 1500 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-black-solid.html>) |
+| Path Rising Black Solid | 15 | 2.545 | 0.043 | — | New Era 139 | Path Reactive / 1500 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-black-solid.html>) |
+| Path Rising Black Solid | 14 | 2.599 | 0.034 | — | New Era 139 | Path Reactive / 1500 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-black-solid.html>) |
+| Path Rising Black Solid | 13 | 2.589 | 0.046 | — | New Era 139 | Path Reactive / 1500 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-black-solid.html>) |
+| Path Rising Black Solid | 12 | 2.651 | 0.027 | — | New Era 139 | Path Reactive / 1500 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-black-solid.html>) |
+| Path Rising Black Solid | 11 | 2.750 | 0.022 | — | New Era 139 | Path Reactive / 1500 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-black-solid.html>) |
+| Path Rising Black Solid | 10 | 2.794 | 0.024 | — | New Era 139 | Path Reactive / 1500 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-black-solid.html>) |
+| Path Rising Black Solid | 8 | 2.835 | 0.027 | — | New Era 139 | Path Reactive / 1500 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-black-solid.html>) |
 | Path Rising Black/Hot Pink | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Path Rising Black/Hot Pink Pearl | 16 | 2.529 | 0.049 | — | New Era 139 | Path Reactive Pearl / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-black-hot-pink-pearl.html>) |
+| Path Rising Black/Hot Pink Pearl | 15 | 2.545 | 0.043 | — | New Era 139 | Path Reactive Pearl / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-black-hot-pink-pearl.html>) |
+| Path Rising Black/Hot Pink Pearl | 14 | 2.599 | 0.034 | — | New Era 139 | Path Reactive Pearl / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-black-hot-pink-pearl.html>) |
+| Path Rising Black/Hot Pink Pearl | 13 | 2.589 | 0.046 | — | New Era 139 | Path Reactive Pearl / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-black-hot-pink-pearl.html>) |
+| Path Rising Black/Hot Pink Pearl | 12 | 2.651 | 0.027 | — | New Era 139 | Path Reactive Pearl / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-black-hot-pink-pearl.html>) |
+| Path Rising Black/Hot Pink Pearl | 11 | 2.750 | 0.022 | — | New Era 139 | Path Reactive Pearl / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-black-hot-pink-pearl.html>) |
+| Path Rising Black/Hot Pink Pearl | 10 | 2.794 | 0.024 | — | New Era 139 | Path Reactive Pearl / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-black-hot-pink-pearl.html>) |
+| Path Rising Black/Hot Pink Pearl | 8 | 2.835 | 0.027 | — | New Era 139 | Path Reactive Pearl / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-black-hot-pink-pearl.html>) |
 | Path Rising Black/Silver | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Path Rising Black/Silver Pearl | 16 | 2.529 | 0.049 | — | New Era 139 | Path Reactive Pearl / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-black-silver-pearl.html>) |
+| Path Rising Black/Silver Pearl | 15 | 2.545 | 0.043 | — | New Era 139 | Path Reactive Pearl / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-black-silver-pearl.html>) |
+| Path Rising Black/Silver Pearl | 14 | 2.599 | 0.034 | — | New Era 139 | Path Reactive Pearl / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-black-silver-pearl.html>) |
+| Path Rising Black/Silver Pearl | 13 | 2.589 | 0.046 | — | New Era 139 | Path Reactive Pearl / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-black-silver-pearl.html>) |
+| Path Rising Black/Silver Pearl | 12 | 2.651 | 0.027 | — | New Era 139 | Path Reactive Pearl / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-black-silver-pearl.html>) |
+| Path Rising Black/Silver Pearl | 11 | 2.750 | 0.022 | — | New Era 139 | Path Reactive Pearl / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-black-silver-pearl.html>) |
+| Path Rising Black/Silver Pearl | 10 | 2.794 | 0.024 | — | New Era 139 | Path Reactive Pearl / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-black-silver-pearl.html>) |
+| Path Rising Black/Silver Pearl | 8 | 2.835 | 0.027 | — | New Era 139 | Path Reactive Pearl / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-black-silver-pearl.html>) |
 | Path Rising Blue/Dark Blue | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Path Rising Blue/Dark Blue Pearl | 16 | 2.529 | 0.049 | — | New Era 139 | Path Reactive / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-blue-dark-blue-pearl.html>) |
+| Path Rising Blue/Dark Blue Pearl | 15 | 2.545 | 0.043 | — | New Era 139 | Path Reactive / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-blue-dark-blue-pearl.html>) |
+| Path Rising Blue/Dark Blue Pearl | 14 | 2.599 | 0.034 | — | New Era 139 | Path Reactive / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-blue-dark-blue-pearl.html>) |
+| Path Rising Blue/Dark Blue Pearl | 13 | 2.589 | 0.046 | — | New Era 139 | Path Reactive / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-blue-dark-blue-pearl.html>) |
+| Path Rising Blue/Dark Blue Pearl | 12 | 2.651 | 0.027 | — | New Era 139 | Path Reactive / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-blue-dark-blue-pearl.html>) |
+| Path Rising Blue/Dark Blue Pearl | 11 | 2.750 | 0.022 | — | New Era 139 | Path Reactive / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-blue-dark-blue-pearl.html>) |
+| Path Rising Blue/Dark Blue Pearl | 10 | 2.794 | 0.024 | — | New Era 139 | Path Reactive / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-blue-dark-blue-pearl.html>) |
+| Path Rising Blue/Dark Blue Pearl | 8 | 2.835 | 0.027 | — | New Era 139 | Path Reactive / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-blue-dark-blue-pearl.html>) |
 | Path Rising Kelly Green Sparkle | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Path Rising Lime Green/Orange | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Path Rising Purple Solid | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Path Rising Purple Solid | 16 | 2.529 | 0.049 | — | New Era 139 | Path Reactive / 1500 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-purple-solid.html>) |
+| Path Rising Purple Solid | 15 | 2.545 | 0.043 | — | New Era 139 | Path Reactive / 1500 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-purple-solid.html>) |
+| Path Rising Purple Solid | 14 | 2.599 | 0.034 | — | New Era 139 | Path Reactive / 1500 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-purple-solid.html>) |
+| Path Rising Purple Solid | 13 | 2.589 | 0.046 | — | New Era 139 | Path Reactive / 1500 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-purple-solid.html>) |
+| Path Rising Purple Solid | 12 | 2.651 | 0.027 | — | New Era 139 | Path Reactive / 1500 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-purple-solid.html>) |
+| Path Rising Purple Solid | 11 | 2.750 | 0.022 | — | New Era 139 | Path Reactive / 1500 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-purple-solid.html>) |
+| Path Rising Purple Solid | 10 | 2.794 | 0.024 | — | New Era 139 | Path Reactive / 1500 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-purple-solid.html>) |
+| Path Rising Purple Solid | 8 | 2.835 | 0.027 | — | New Era 139 | Path Reactive / 1500 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-purple-solid.html>) |
 | Path Rising Purple/Steel Blue | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Path Rising Purple/Steel Blue Pearl | 16 | 2.529 | 0.049 | — | New Era 139 | Path Reactive Pearl / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-purple-stell-blue-pearl.html>) |
+| Path Rising Purple/Steel Blue Pearl | 15 | 2.545 | 0.043 | — | New Era 139 | Path Reactive Pearl / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-purple-stell-blue-pearl.html>) |
+| Path Rising Purple/Steel Blue Pearl | 14 | 2.599 | 0.034 | — | New Era 139 | Path Reactive Pearl / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-purple-stell-blue-pearl.html>) |
+| Path Rising Purple/Steel Blue Pearl | 13 | 2.589 | 0.046 | — | New Era 139 | Path Reactive Pearl / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-purple-stell-blue-pearl.html>) |
+| Path Rising Purple/Steel Blue Pearl | 12 | 2.651 | 0.027 | — | New Era 139 | Path Reactive Pearl / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-purple-stell-blue-pearl.html>) |
+| Path Rising Purple/Steel Blue Pearl | 11 | 2.750 | 0.022 | — | New Era 139 | Path Reactive Pearl / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-purple-stell-blue-pearl.html>) |
+| Path Rising Purple/Steel Blue Pearl | 10 | 2.794 | 0.024 | — | New Era 139 | Path Reactive Pearl / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-purple-stell-blue-pearl.html>) |
+| Path Rising Purple/Steel Blue Pearl | 8 | 2.835 | 0.027 | — | New Era 139 | Path Reactive Pearl / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-purple-stell-blue-pearl.html>) |
 | Path Rising Red/White/Blue | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Path Rising Red/White/Blue Pearl | 16 | 2.529 | 0.049 | — | New Era 139 | Path Reactive / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-red-white-blue.html>) |
+| Path Rising Red/White/Blue Pearl | 15 | 2.545 | 0.043 | — | New Era 139 | Path Reactive / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-red-white-blue.html>) |
+| Path Rising Red/White/Blue Pearl | 14 | 2.599 | 0.034 | — | New Era 139 | Path Reactive / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-red-white-blue.html>) |
+| Path Rising Red/White/Blue Pearl | 13 | 2.589 | 0.046 | — | New Era 139 | Path Reactive / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-red-white-blue.html>) |
+| Path Rising Red/White/Blue Pearl | 12 | 2.651 | 0.027 | — | New Era 139 | Path Reactive / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-red-white-blue.html>) |
+| Path Rising Red/White/Blue Pearl | 11 | 2.750 | 0.022 | — | New Era 139 | Path Reactive / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-red-white-blue.html>) |
+| Path Rising Red/White/Blue Pearl | 10 | 2.794 | 0.024 | — | New Era 139 | Path Reactive / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-red-white-blue.html>) |
+| Path Rising Red/White/Blue Pearl | 8 | 2.835 | 0.027 | — | New Era 139 | Path Reactive / 1500 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/path-rising-red-white-blue.html>) |
 | Path Rising Sea Blue/Silver Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Pathogen | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Pathogen Asym | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Pathogen Plague | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Pathogen Plague Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Pathogen | 16 | 2.529 | 0.049 | — | New Era 139 Symmetric | GPS Navigational Solid / 2000 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/pathogen.html>) |
+| Pathogen | 15 | 2.545 | 0.043 | — | New Era 139 Symmetric | GPS Navigational Solid / 2000 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/pathogen.html>) |
+| Pathogen | 14 | 2.599 | 0.034 | — | New Era 139 Symmetric | GPS Navigational Solid / 2000 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/pathogen.html>) |
+| Pathogen | 13 | 2.589 | 0.046 | — | New Era 139 Symmetric | GPS Navigational Solid / 2000 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/pathogen.html>) |
+| Pathogen | 12 | 2.651 | 0.027 | — | New Era 139 Symmetric | GPS Navigational Solid / 2000 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/pathogen.html>) |
+| Pathogen Asym | 16 | 2.514 | 0.050 | 0.024 | SG 19.5 Portal Asymmetric | GPS Navigational Solid / 2000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/pathogen-asym.html>) |
+| Pathogen Asym | 15 | 2.533 | 0.050 | 0.023 | SG 19.5 Portal Asymmetric | GPS Navigational Solid / 2000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/pathogen-asym.html>) |
+| Pathogen Asym | 14 | 2.557 | 0.047 | 0.021 | SG 19.5 Portal Asymmetric | GPS Navigational Solid / 2000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/pathogen-asym.html>) |
+| Pathogen Asym | 13 | 2.615 | 0.038 | 0.011 | SG 19.5 Portal Asymmetric | GPS Navigational Solid / 2000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/pathogen-asym.html>) |
+| Pathogen Asym | 12 | 2.679 | 0.022 | 0.009 | SG 19.5 Portal Asymmetric | GPS Navigational Solid / 2000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/pathogen-asym.html>) |
+| Pathogen Blue Dot | 16 | 2.480 | 0.048 | 0.018 | SG 19.5 Dual Density Asymmetric | Path Polyester / Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/pathogen-spare.html>) |
+| Pathogen Blue Dot | 15 | 2.499 | 0.051 | 0.020 | SG 19.5 Dual Density Asymmetric | Path Polyester / Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/pathogen-spare.html>) |
+| Pathogen Blue Dot | 14 | 2.555 | 0.040 | 0.013 | SG 19.5 Dual Density Asymmetric | Path Polyester / Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/pathogen-spare.html>) |
+| Pathogen Blue Dot | 13 | 2.592 | 0.035 | 0.012 | SG 19.5 Dual Density Asymmetric | Path Polyester / Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/pathogen-spare.html>) |
+| Pathogen Blue Dot | 12 | 2.682 | 0.020 | 0.005 | SG 19.5 Dual Density Asymmetric | Path Polyester / Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/pathogen-spare.html>) |
+| Pathogen Plague | 16 | 2.529 | 0.049 | — | New Era 139 Symmetric | GPS Navigational Urethane / 1000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/pathogen-plague.html>) |
+| Pathogen Plague | 15 | 2.545 | 0.043 | — | New Era 139 Symmetric | GPS Navigational Urethane / 1000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/pathogen-plague.html>) |
+| Pathogen Plague | 14 | 2.599 | 0.034 | — | New Era 139 Symmetric | GPS Navigational Urethane / 1000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/pathogen-plague.html>) |
+| Pathogen Plague | 13 | 2.589 | 0.046 | — | New Era 139 Symmetric | GPS Navigational Urethane / 1000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/pathogen-plague.html>) |
+| Pathogen Plague | 12 | 2.651 | 0.027 | — | New Era 139 Symmetric | GPS Navigational Urethane / 1000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/pathogen-plague.html>) |
+| Pathogen Plague Pearl | 16 | 2.480 | 0.048 | 0.018 | SG 19.5 Asymmetric | GPS Navigational Urethane Pearl / 1000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/pathogen-plague-pearl.html>) |
+| Pathogen Plague Pearl | 15 | 2.499 | 0.051 | 0.020 | SG 19.5 Asymmetric | GPS Navigational Urethane Pearl / 1000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/pathogen-plague-pearl.html>) |
+| Pathogen Plague Pearl | 14 | 2.555 | 0.040 | 0.013 | SG 19.5 Asymmetric | GPS Navigational Urethane Pearl / 1000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/pathogen-plague-pearl.html>) |
+| Pathogen Plague Pearl | 13 | 2.592 | 0.035 | 0.012 | SG 19.5 Asymmetric | GPS Navigational Urethane Pearl / 1000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/pathogen-plague-pearl.html>) |
+| Pathogen Plague Pearl | 12 | 2.682 | 0.020 | 0.005 | SG 19.5 Asymmetric | GPS Navigational Urethane Pearl / 1000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/pathogen-plague-pearl.html>) |
+| Pathogen Plague Pearl | 11 | 2.750 | 0.022 | — | SG 19.5 Asymmetric | GPS Navigational Urethane Pearl / 1000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/pathogen-plague-pearl.html>) |
+| Pathogen Plague Pearl | 10 | 2.794 | 0.024 | — | SG 19.5 Asymmetric | GPS Navigational Urethane Pearl / 1000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/pathogen-plague-pearl.html>) |
 | Pathogen Spare | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Pathogen X | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Pathogen X ATK | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Pathogen X² | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Pink Moon | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Power Moon | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Prime Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Prime Solid | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Scarab | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Pink Moon | 16 | 2.480 | 0.048 | 0.018 | SG 19.5 Dual Density Asymmetric | GPS Navigational ATK / 2000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/pink-moon.html>) |
+| Pink Moon | 15 | 2.499 | 0.051 | 0.020 | SG 19.5 Dual Density Asymmetric | GPS Navigational ATK / 2000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/pink-moon.html>) |
+| Pink Moon | 14 | 2.555 | 0.040 | 0.013 | SG 19.5 Dual Density Asymmetric | GPS Navigational ATK / 2000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/pink-moon.html>) |
+| Pink Moon | 13 | 2.592 | 0.035 | 0.012 | SG 19.5 Dual Density Asymmetric | GPS Navigational ATK / 2000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/pink-moon.html>) |
+| Pink Moon | 12 | 2.682 | 0.020 | 0.005 | SG 19.5 Dual Density Asymmetric | GPS Navigational ATK / 2000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/pink-moon.html>) |
+| Power Moon | 16 | 2.480 | 0.048 | 0.018 | SG 19.5 Dual Density Asymmetric | XF Gravitational Hybrid / 2000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/powermoon.html>) |
+| Power Moon | 15 | 2.499 | 0.051 | 0.020 | SG 19.5 Dual Density Asymmetric | XF Gravitational Hybrid / 2000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/powermoon.html>) |
+| Power Moon | 14 | 2.555 | 0.040 | 0.013 | SG 19.5 Dual Density Asymmetric | XF Gravitational Hybrid / 2000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/powermoon.html>) |
+| Power Moon | 13 | 2.592 | 0.035 | 0.012 | SG 19.5 Dual Density Asymmetric | XF Gravitational Hybrid / 2000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/powermoon.html>) |
+| Power Moon | 12 | 2.682 | 0.020 | 0.005 | SG 19.5 Dual Density Asymmetric | XF Gravitational Hybrid / 2000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/powermoon.html>) |
+| Prime Pearl | 16 | 2.535 | 0.051 | 0.017 | Fractal Torus Asymmetric | GPS Navigational Pearl ATX-XX / 2000 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/primepearl.html>) |
+| Prime Pearl | 15 | 2.547 | 0.050 | 0.018 | Fractal Torus Asymmetric | GPS Navigational Pearl ATX-XX / 2000 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/primepearl.html>) |
+| Prime Pearl | 14 | 2.558 | 0.049 | 0.017 | Fractal Torus Asymmetric | GPS Navigational Pearl ATX-XX / 2000 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/primepearl.html>) |
+| Prime Pearl | 13 | 2.638 | 0.048 | 0.010 | Fractal Torus Asymmetric | GPS Navigational Pearl ATX-XX / 2000 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/primepearl.html>) |
+| Prime Pearl | 12 | 2.657 | 0.049 | 0.010 | Fractal Torus Asymmetric | GPS Navigational Pearl ATX-XX / 2000 Grit Abralon/Polish | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/primepearl.html>) |
+| Prime Solid | 16 | 2.535 | 0.051 | 0.017 | Fractal Torus Asymmetric | GPS Navigational Solid ATX-XX / 2000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/primesolid.html>) |
+| Prime Solid | 15 | 2.547 | 0.050 | 0.018 | Fractal Torus Asymmetric | GPS Navigational Solid ATX-XX / 2000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/primesolid.html>) |
+| Prime Solid | 14 | 2.558 | 0.049 | 0.017 | Fractal Torus Asymmetric | GPS Navigational Solid ATX-XX / 2000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/primesolid.html>) |
+| Prime Solid | 13 | 2.638 | 0.048 | 0.010 | Fractal Torus Asymmetric | GPS Navigational Solid ATX-XX / 2000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/primesolid.html>) |
+| Prime Solid | 12 | 2.657 | 0.049 | 0.010 | Fractal Torus Asymmetric | GPS Navigational Solid ATX-XX / 2000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/primesolid.html>) |
+| Scarab | 16 | 2.480 | 0.048 | — | SG 19.5 Dual Density Asymmetric | XF Gravitational ATX-XX Hybrid / 2000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/scarab.html>) |
+| Scarab | 15 | 2.499 | 0.051 | — | SG 19.5 Dual Density Asymmetric | XF Gravitational ATX-XX Hybrid / 2000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/scarab.html>) |
+| Scarab | 14 | 2.555 | 0.040 | — | SG 19.5 Dual Density Asymmetric | XF Gravitational ATX-XX Hybrid / 2000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/scarab.html>) |
+| Scarab | 13 | 2.592 | 0.035 | — | SG 19.5 Dual Density Asymmetric | XF Gravitational ATX-XX Hybrid / 2000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/scarab.html>) |
+| Scarab | 12 | 2.682 | 0.020 | — | SG 19.5 Dual Density Asymmetric | XF Gravitational ATX-XX Hybrid / 2000 Grit Abralon | [자료](<https://www.pyramidbowling.com/bowling-balls/PathPerformance/scarab.html>) |
 | Supermoon | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Supermoon Luna | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Supermoon Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |

@@ -2136,119 +2136,330 @@
 | 볼링공 | lb | RG | Diff | Int. Diff | 코어 | 외피 / 출고 표면 | 출처 |
 |---|---:|---:|---:|---:|---|---|---|
 | A-Ball | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Action | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Action Attack | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| ABC Masters Yellow Dot | — | — | — | — | 3-Piece | Urethane / Urethane | [자료](<https://columbia300.com/products/abc-masters-yellow-dot>) |
+| ABC White Dot Limited Edition | — | — | — | — | 3-Piece | Polyester / Polyester | [자료](<https://columbia300.com/products/abc-white-dot-le>) |
+| Action | 16 | 2.438 | 0.050 | — | 2-Piece | Reactive | [자료](<https://columbia300.com/products/action>) |
+| Action Attack | 16 | 2.450 | 0.054 | — | 2-Piece | M80-2 Friction Plus / 3000 Grit Polished | [자료](<https://columbia300.com/products/action-attack>) |
 | Action Force | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Action Max | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Action Max | 16 | 2.450 | 0.054 | — | 2-Piece | Reactive | [자료](<https://columbia300.com/products/action-max>) |
 | Action Nano-Flex | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Action Newbrid | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Action Packed | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Action Packed | 16 | 2.450 | 0.054 | — | 2-Piece | Reactive | [자료](<https://columbia300.com/products/action-packed>) |
 | After Shock | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | After Shock ( Pearl Red ) | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Aftershock Pearl | — | — | — | — | 2-Piece | Reactive Pearl | [자료](<https://columbia300.com/products/aftershock-pearl>) |
 | Alter Ego | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Alter Ego Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Antics | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Antics | 16 | 2.50 | 0.047 | 0.014 | High Dynamix / Asymmetrical | AR300 / 500, 3000 Abralon� | [자료](<https://columbia300.com/products/antics>) |
+| Antics | 15 | 2.50 | 0.054 | 0.016 | High Dynamix / Asymmetrical | AR300 / 500, 3000 Abralon� | [자료](<https://columbia300.com/products/antics>) |
+| Antics | 14 | 2.51 | 0.052 | 0.016 | High Dynamix / Asymmetrical | AR300 / 500, 3000 Abralon� | [자료](<https://columbia300.com/products/antics>) |
+| Antics | 13 | 2.53 | 0.055 | — | High Dynamix | AR300 / 500, 3000 Abralon� | [자료](<https://columbia300.com/products/antics>) |
+| Antics | 12 | 2.60 | 0.039 | — | High Dynamix | AR300 / 500, 3000 Abralon� | [자료](<https://columbia300.com/products/antics>) |
 | Antics Black/Orange/Green | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Antics Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Apogee | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Arch Rival | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Atlas | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Atlas Hybrid | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Authority | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Authority Solid | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Apogee | 16 | 2.480 | 0.047 | — | 2-Piece Asymmetrical / Asymmetrical | M80 / Polished | [자료](<https://columbia300.com/products/apogee>) |
+| Arch Rival | 16 | 2.49 | 0.040 | — | Spinner | 300 Reactive Plus / 4000 Abralon� | [자료](<https://columbia300.com/products/arch-rival>) |
+| Arch Rival | 15 | 2.47 | 0.045 | — | Spinner | 300 Reactive Plus / 4000 Abralon� | [자료](<https://columbia300.com/products/arch-rival>) |
+| Arch Rival | 14 | 2.52 | 0.047 | — | Spinner | 300 Reactive Plus / 4000 Abralon� | [자료](<https://columbia300.com/products/arch-rival>) |
+| Atlas | 16 | 2.530 | 0.047 | 0.016 | Atlas / Asymmetrical | Formula 1 Solid / 500, 2000 Siaair Micro Pad | [자료](<https://columbia300.com/products/atlas>) |
+| Atlas | 15 | 2.520 | 0.054 | 0.018 | Atlas / Asymmetrical | Formula 1 Solid / 500, 2000 Siaair Micro Pad | [자료](<https://columbia300.com/products/atlas>) |
+| Atlas | 14 | 2.542 | 0.054 | 0.018 | Atlas / Asymmetrical | Formula 1 Solid / 500, 2000 Siaair Micro Pad | [자료](<https://columbia300.com/products/atlas>) |
+| Atlas | 13 | 2.597 | 0.041 | 0.014 | Atlas / Asymmetrical | Formula 1 Solid / 500, 2000 Siaair Micro Pad | [자료](<https://columbia300.com/products/atlas>) |
+| Atlas | 12 | 2.593 | 0.041 | 0.014 | Atlas / Asymmetrical | Formula 1 Solid / 500, 2000 Siaair Micro Pad | [자료](<https://columbia300.com/products/atlas>) |
+| Atlas Hybrid | 16 | 2.530 | 0.047 | 0.016 | Atlas / Asymmetrical | HK22 - Formula 1 Hybrid / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://columbia300.com/products/atlas-hybrid>) |
+| Atlas Hybrid | 15 | 2.520 | 0.054 | 0.018 | Atlas / Asymmetrical | HK22 - Formula 1 Hybrid / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://columbia300.com/products/atlas-hybrid>) |
+| Atlas Hybrid | 14 | 2.542 | 0.054 | 0.018 | Atlas / Asymmetrical | HK22 - Formula 1 Hybrid / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://columbia300.com/products/atlas-hybrid>) |
+| Atlas Hybrid | 13 | 2.597 | 0.041 | 0.014 | Atlas / Asymmetrical | HK22 - Formula 1 Hybrid / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://columbia300.com/products/atlas-hybrid>) |
+| Atlas Hybrid | 12 | 2.593 | 0.041 | 0.014 | Atlas / Asymmetrical | HK22 - Formula 1 Hybrid / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://columbia300.com/products/atlas-hybrid>) |
+| Authority | 16 | 2.513 | 0.043 | 0.017 | Authority / Asymmetrical | ERT 2.0 Pearl / 500, 1000 Siaair / Crown Factory Compound | [자료](<https://columbia300.com/products/authority>) |
+| Authority | 15 | 2.503 | 0.050 | 0.020 | Authority / Asymmetrical | ERT 2.0 Pearl / 500, 1000 Siaair / Crown Factory Compound | [자료](<https://columbia300.com/products/authority>) |
+| Authority | 14 | 2.520 | 0.050 | 0.020 | Authority / Asymmetrical | ERT 2.0 Pearl / 500, 1000 Siaair / Crown Factory Compound | [자료](<https://columbia300.com/products/authority>) |
+| Authority | 13 | 2.597 | 0.041 | 0.014 | Authority / Asymmetrical | ERT 2.0 Pearl / 500, 1000 Siaair / Crown Factory Compound | [자료](<https://columbia300.com/products/authority>) |
+| Authority | 12 | 2.593 | 0.041 | 0.014 | Authority / Asymmetrical | ERT 2.0 Pearl / 500, 1000 Siaair / Crown Factory Compound | [자료](<https://columbia300.com/products/authority>) |
+| Authority Solid | 16 | 2.513 | 0.043 | 0.017 | Authority / Asymmetrical | ERT 2.0 Solid / 500, 1000 Siaair Micro Pad | [자료](<https://columbia300.com/products/authority-solid>) |
+| Authority Solid | 15 | 2.503 | 0.050 | 0.020 | Authority / Asymmetrical | ERT 2.0 Solid / 500, 1000 Siaair Micro Pad | [자료](<https://columbia300.com/products/authority-solid>) |
+| Authority Solid | 14 | 2.520 | 0.050 | 0.020 | Authority / Asymmetrical | ERT 2.0 Solid / 500, 1000 Siaair Micro Pad | [자료](<https://columbia300.com/products/authority-solid>) |
+| Authority Solid | 13 | 2.597 | 0.041 | 0.014 | Authority / Asymmetrical | ERT 2.0 Solid / 500, 1000 Siaair Micro Pad | [자료](<https://columbia300.com/products/authority-solid>) |
+| Authority Solid | 12 | 2.593 | 0.041 | 0.014 | Authority / Asymmetrical | ERT 2.0 Solid / 500, 1000 Siaair Micro Pad | [자료](<https://columbia300.com/products/authority-solid>) |
 | B-Ball | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Backyard Bully | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Baller | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Bedlam | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Benchmark | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Beast | — | — | — | — | 2-Piece | Reactive | [자료](<https://columbia300.com/products/beast>) |
+| BEAST - BLACK / PINK / PURPLE | 16 | 2.540 | 0.033 | — | Beast | Bend-It / 500 Siaair / Crown Factory Compound / Crown Factory Polish | [자료](<https://columbia300.com/products/beast-black-pink-purple>) |
+| BEAST - BLACK / PINK / PURPLE | 15 | 2.540 | 0.033 | — | Beast | Bend-It / 500 Siaair / Crown Factory Compound / Crown Factory Polish | [자료](<https://columbia300.com/products/beast-black-pink-purple>) |
+| BEAST - BLACK / PINK / PURPLE | 14 | 2.540 | 0.033 | — | Beast | Bend-It / 500 Siaair / Crown Factory Compound / Crown Factory Polish | [자료](<https://columbia300.com/products/beast-black-pink-purple>) |
+| BEAST - BLACK / PINK / PURPLE | 13 | 2.590 | 0.033 | — | Beast | Bend-It / 500 Siaair / Crown Factory Compound / Crown Factory Polish | [자료](<https://columbia300.com/products/beast-black-pink-purple>) |
+| BEAST - BLACK / PINK / PURPLE | 12 | 2.620 | 0.033 | — | Beast | Bend-It / 500 Siaair / Crown Factory Compound / Crown Factory Polish | [자료](<https://columbia300.com/products/beast-black-pink-purple>) |
+| BEAST - BLACK / PINK / PURPLE | 11 | 2.769 | 0.002 | — | Beast | Bend-It / 500 Siaair / Crown Factory Compound / Crown Factory Polish | [자료](<https://columbia300.com/products/beast-black-pink-purple>) |
+| BEAST - BLACK / PINK / PURPLE | 10 | 2.800 | 0.002 | — | Beast | Bend-It / 500 Siaair / Crown Factory Compound / Crown Factory Polish | [자료](<https://columbia300.com/products/beast-black-pink-purple>) |
+| BEAST - BLUE / BLACK / WHITE | — | — | — | — | Beast / Symmetric | Bend-It / 500/2000 Abralon Polished w/Powerhouse Factory Finish Polish | [자료](<https://columbia300.com/products/beast-blue-black-white>) |
+| BEAST - BLUE / RED / BLACK | 16 | 2.540 | 0.033 | — | Beast | Bend-It / 500 Siaair / Crown Factory Compound / Crown Factory Polish | [자료](<https://columbia300.com/products/beast-blue-red-black>) |
+| BEAST - BLUE / RED / BLACK | 15 | 2.540 | 0.033 | — | Beast | Bend-It / 500 Siaair / Crown Factory Compound / Crown Factory Polish | [자료](<https://columbia300.com/products/beast-blue-red-black>) |
+| BEAST - BLUE / RED / BLACK | 14 | 2.540 | 0.033 | — | Beast | Bend-It / 500 Siaair / Crown Factory Compound / Crown Factory Polish | [자료](<https://columbia300.com/products/beast-blue-red-black>) |
+| BEAST - BLUE / RED / BLACK | 13 | 2.590 | 0.033 | — | Beast | Bend-It / 500 Siaair / Crown Factory Compound / Crown Factory Polish | [자료](<https://columbia300.com/products/beast-blue-red-black>) |
+| BEAST - BLUE / RED / BLACK | 12 | 2.620 | 0.033 | — | Beast | Bend-It / 500 Siaair / Crown Factory Compound / Crown Factory Polish | [자료](<https://columbia300.com/products/beast-blue-red-black>) |
+| BEAST - BLUE / RED / BLACK | 11 | 2.769 | 0.002 | — | Beast | Bend-It / 500 Siaair / Crown Factory Compound / Crown Factory Polish | [자료](<https://columbia300.com/products/beast-blue-red-black>) |
+| BEAST - BLUE / RED / BLACK | 10 | 2.800 | 0.002 | — | Beast | Bend-It / 500 Siaair / Crown Factory Compound / Crown Factory Polish | [자료](<https://columbia300.com/products/beast-blue-red-black>) |
+| BEAST - BLUE PEARL | 16 | 2.540 | 0.033 | — | Beast | Bend-It / 500 Siaair / Crown Factory Compound / Crown Factory Polish | [자료](<https://columbia300.com/products/beast-blue-pearl>) |
+| BEAST - BLUE PEARL | 15 | 2.540 | 0.033 | — | Beast | Bend-It / 500 Siaair / Crown Factory Compound / Crown Factory Polish | [자료](<https://columbia300.com/products/beast-blue-pearl>) |
+| BEAST - BLUE PEARL | 14 | 2.540 | 0.033 | — | Beast | Bend-It / 500 Siaair / Crown Factory Compound / Crown Factory Polish | [자료](<https://columbia300.com/products/beast-blue-pearl>) |
+| BEAST - BLUE PEARL | 13 | 2.590 | 0.033 | — | Beast | Bend-It / 500 Siaair / Crown Factory Compound / Crown Factory Polish | [자료](<https://columbia300.com/products/beast-blue-pearl>) |
+| BEAST - BLUE PEARL | 12 | 2.620 | 0.033 | — | Beast | Bend-It / 500 Siaair / Crown Factory Compound / Crown Factory Polish | [자료](<https://columbia300.com/products/beast-blue-pearl>) |
+| BEAST - BLUE PEARL | 11 | 2.769 | 0.002 | — | Beast | Bend-It / 500 Siaair / Crown Factory Compound / Crown Factory Polish | [자료](<https://columbia300.com/products/beast-blue-pearl>) |
+| BEAST - BLUE PEARL | 10 | 2.800 | 0.002 | — | Beast | Bend-It / 500 Siaair / Crown Factory Compound / Crown Factory Polish | [자료](<https://columbia300.com/products/beast-blue-pearl>) |
+| BEAST - CHERRY / GOLD / WHITE | — | — | — | — | Beast / Symmetric | Bend-It / 500/2000 Abralon Polished w/Powerhouse Factory Finish Polish | [자료](<https://columbia300.com/products/beast-cherry-gold-white>) |
+| BEAST - LIME / SKY / BLACK | 16 | 2.540 | 0.033 | — | Beast | Bend-It / 500 Siaair / Crown Factory Compound / Crown Factory Polish | [자료](<https://columbia300.com/products/beast-lime-sky-black>) |
+| BEAST - LIME / SKY / BLACK | 15 | 2.540 | 0.033 | — | Beast | Bend-It / 500 Siaair / Crown Factory Compound / Crown Factory Polish | [자료](<https://columbia300.com/products/beast-lime-sky-black>) |
+| BEAST - LIME / SKY / BLACK | 14 | 2.540 | 0.033 | — | Beast | Bend-It / 500 Siaair / Crown Factory Compound / Crown Factory Polish | [자료](<https://columbia300.com/products/beast-lime-sky-black>) |
+| BEAST - LIME / SKY / BLACK | 13 | 2.590 | 0.033 | — | Beast | Bend-It / 500 Siaair / Crown Factory Compound / Crown Factory Polish | [자료](<https://columbia300.com/products/beast-lime-sky-black>) |
+| BEAST - LIME / SKY / BLACK | 12 | 2.620 | 0.033 | — | Beast | Bend-It / 500 Siaair / Crown Factory Compound / Crown Factory Polish | [자료](<https://columbia300.com/products/beast-lime-sky-black>) |
+| BEAST - LIME / SKY / BLACK | 11 | 2.769 | 0.002 | — | Beast | Bend-It / 500 Siaair / Crown Factory Compound / Crown Factory Polish | [자료](<https://columbia300.com/products/beast-lime-sky-black>) |
+| BEAST - LIME / SKY / BLACK | 10 | 2.800 | 0.002 | — | Beast | Bend-It / 500 Siaair / Crown Factory Compound / Crown Factory Polish | [자료](<https://columbia300.com/products/beast-lime-sky-black>) |
+| Beast - Limited Edition | — | — | — | — | 2-Piece | Reactive / Matte | [자료](<https://columbia300.com/products/beast-le>) |
+| BEAST - PURPLE / LIME / SILVER | — | — | — | — | Beast / Symmetric | Bend - It / 500/2000 Abralon Polished w/Powerhouse Factory Finish Polish | [자료](<https://columbia300.com/products/beast-purple-lime-silver>) |
+| BEAST - PURPLE SPARKLE | 16 | 2.540 | 0.033 | — | Beast | Bend-It / 500 Siaair / Crown Factory Compound / Crown Factory Polish | [자료](<https://columbia300.com/products/beast-purple-sparkle>) |
+| BEAST - PURPLE SPARKLE | 15 | 2.540 | 0.033 | — | Beast | Bend-It / 500 Siaair / Crown Factory Compound / Crown Factory Polish | [자료](<https://columbia300.com/products/beast-purple-sparkle>) |
+| BEAST - PURPLE SPARKLE | 14 | 2.540 | 0.033 | — | Beast | Bend-It / 500 Siaair / Crown Factory Compound / Crown Factory Polish | [자료](<https://columbia300.com/products/beast-purple-sparkle>) |
+| BEAST - PURPLE SPARKLE | 13 | 2.590 | 0.033 | — | Beast | Bend-It / 500 Siaair / Crown Factory Compound / Crown Factory Polish | [자료](<https://columbia300.com/products/beast-purple-sparkle>) |
+| BEAST - PURPLE SPARKLE | 12 | 2.620 | 0.033 | — | Beast | Bend-It / 500 Siaair / Crown Factory Compound / Crown Factory Polish | [자료](<https://columbia300.com/products/beast-purple-sparkle>) |
+| BEAST - PURPLE SPARKLE | 11 | 2.769 | 0.002 | — | Beast | Bend-It / 500 Siaair / Crown Factory Compound / Crown Factory Polish | [자료](<https://columbia300.com/products/beast-purple-sparkle>) |
+| BEAST - PURPLE SPARKLE | 10 | 2.800 | 0.002 | — | Beast | Bend-It / 500 Siaair / Crown Factory Compound / Crown Factory Polish | [자료](<https://columbia300.com/products/beast-purple-sparkle>) |
+| Beast Master | — | — | — | — | 2-Piece | Particle | [자료](<https://columbia300.com/products/beast-master>) |
+| Beast Pearl Limited Edition | — | — | — | — | 2-Piece | Particle / Polished | [자료](<https://columbia300.com/products/beast-pearl-le>) |
+| Bedlam | 16 | 2.51 | 0.043 | — | Bedlam Asymmetric / Asymmetrical | Full Tilt 4.0 / 2000 grit Abralon� w/Powerhouse Factory Finish | [자료](<https://columbia300.com/products/bedlam>) |
+| Bedlam | 15 | 2.50 | 0.051 | — | Bedlam Asymmetric / Asymmetrical | Full Tilt 4.0 / 2000 grit Abralon� w/Powerhouse Factory Finish | [자료](<https://columbia300.com/products/bedlam>) |
+| Bedlam | 14 | 2.49 | 0.039 | — | Bedlam Asymmetric / Asymmetrical | Full Tilt 4.0 / 2000 grit Abralon� w/Powerhouse Factory Finish | [자료](<https://columbia300.com/products/bedlam>) |
+| Benchmark | 16 | 2.52 | 0.043 | — | Tri-Rib | 800 Abranet�, 1000, 2000, 4000 Abralon� | [자료](<https://columbia300.com/products/benchmark>) |
+| Benchmark | 15 | 2.51 | 0.052 | — | Tri-Rib | 800 Abranet�, 1000, 2000, 4000 Abralon� | [자료](<https://columbia300.com/products/benchmark>) |
+| Benchmark | 14 | 2.53 | 0.054 | — | Tri-Rib | 800 Abranet�, 1000, 2000, 4000 Abralon� | [자료](<https://columbia300.com/products/benchmark>) |
+| Benchmark | 13 | 2.53 | 0.055 | — | Tri-Rib | 800 Abranet�, 1000, 2000, 4000 Abralon� | [자료](<https://columbia300.com/products/benchmark>) |
+| Benchmark | 12 | 2.60 | 0.039 | — | Tri-Rib | 800 Abranet�, 1000, 2000, 4000 Abralon� | [자료](<https://columbia300.com/products/benchmark>) |
 | Benchmark Traction | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Big Bully | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Big Bully | 16 | 2.480 | 0.045 | — | 2-Piece Asymmetrical / Asymmetrical | Reactive | [자료](<https://columbia300.com/products/big-bully>) |
 | Big Bully Black/Silver | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Big Bully Purple/Blue/Red | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Big Buster | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Big Shot | 16 | 2.476 | 0.050 | — | 2-Piece | Reactive | [자료](<https://columbia300.com/products/big-shot>) |
+| Black Knight | — | — | — | — | 3-Piece | Polyester / Polished | [자료](<https://columbia300.com/products/black-knight>) |
+| Black Shadow | — | — | — | — | 3-Piece | Urethane / Matte | [자료](<https://columbia300.com/products/black-shadow>) |
+| Black U-Dot | — | — | — | — | 3-Piece | Urethane / Sanded | [자료](<https://columbia300.com/products/black-u-dot-reactive>) |
+| Blood Beast | — | — | — | — | 3-Piece | Reactive / Matte | [자료](<https://columbia300.com/products/blood-beast>) |
+| Blue Beast | — | — | — | — | 2-Piece | Urethane / Sanded | [자료](<https://columbia300.com/products/blue-beast>) |
 | Blue Dot | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Blur Hybrid | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Blur Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Blur Solid | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Blue Knight | — | — | — | — | 3-Piece | Urethane / Sanded | [자료](<https://columbia300.com/products/blue-knight>) |
+| Blue Pearl Shadow | — | — | — | — | 3-Piece | Urethane / Polished | [자료](<https://columbia300.com/products/blue-pearl-shadow>) |
+| Blue Pulse | — | — | — | — | 2-Piece | Reactive Pearl / Polished | [자료](<https://columbia300.com/products/blue-pulse>) |
+| Blue Pulse Remake | — | — | — | — | 2-Piece | Reactive Pearl / Polished | [자료](<https://columbia300.com/products/blue-pulse-remake>) |
+| Blur Hybrid | 16 | 2.53 | 0.041 | — | Blur | Full Tilt 5.0 Hybrid / 800 Abranet� 1000/2000/4000 Abralon� W/ Factory Finish Polish | [자료](<https://columbia300.com/products/blur-hybrid>) |
+| Blur Hybrid | 15 | 2.52 | 0.045 | — | Blur | Full Tilt 5.0 Hybrid / 800 Abranet� 1000/2000/4000 Abralon� W/ Factory Finish Polish | [자료](<https://columbia300.com/products/blur-hybrid>) |
+| Blur Hybrid | 14 | 2.51 | 0.053 | — | Blur | Full Tilt 5.0 Hybrid / 800 Abranet� 1000/2000/4000 Abralon� W/ Factory Finish Polish | [자료](<https://columbia300.com/products/blur-hybrid>) |
+| Blur Hybrid | 13 | 2.53 | 0.055 | — | Blur | Full Tilt 5.0 Hybrid / 800 Abranet� 1000/2000/4000 Abralon� W/ Factory Finish Polish | [자료](<https://columbia300.com/products/blur-hybrid>) |
+| Blur Hybrid | 12 | 2.60 | 0.039 | — | Blur | Full Tilt 5.0 Hybrid / 800 Abranet� 1000/2000/4000 Abralon� W/ Factory Finish Polish | [자료](<https://columbia300.com/products/blur-hybrid>) |
+| Blur Hybrid | 11 | 2.62 | 0.039 | — | Blur | Full Tilt 5.0 Hybrid / 800 Abranet� 1000/2000/4000 Abralon� W/ Factory Finish Polish | [자료](<https://columbia300.com/products/blur-hybrid>) |
+| Blur Hybrid | 10 | 2.72 | 0.031 | — | Blur | Full Tilt 5.0 Hybrid / 800 Abranet� 1000/2000/4000 Abralon� W/ Factory Finish Polish | [자료](<https://columbia300.com/products/blur-hybrid>) |
+| Blur Pearl | 16 | 2.53 | 0.041 | — | Blur | Full Tilt 5.0 Pearl / 800 Abranet� 1000/2000/4000 Abralon� W/ Factory Finish Polish | [자료](<https://columbia300.com/products/blur-pearl>) |
+| Blur Pearl | 15 | 2.52 | 0.045 | — | Blur | Full Tilt 5.0 Pearl / 800 Abranet� 1000/2000/4000 Abralon� W/ Factory Finish Polish | [자료](<https://columbia300.com/products/blur-pearl>) |
+| Blur Pearl | 14 | 2.51 | 0.053 | — | Blur | Full Tilt 5.0 Pearl / 800 Abranet� 1000/2000/4000 Abralon� W/ Factory Finish Polish | [자료](<https://columbia300.com/products/blur-pearl>) |
+| Blur Pearl | 13 | 2.53 | 0.055 | — | Blur | Full Tilt 5.0 Pearl / 800 Abranet� 1000/2000/4000 Abralon� W/ Factory Finish Polish | [자료](<https://columbia300.com/products/blur-pearl>) |
+| Blur Pearl | 12 | 2.60 | 0.039 | — | Blur | Full Tilt 5.0 Pearl / 800 Abranet� 1000/2000/4000 Abralon� W/ Factory Finish Polish | [자료](<https://columbia300.com/products/blur-pearl>) |
+| Blur Pearl | 11 | 2.62 | 0.039 | — | Blur | Full Tilt 5.0 Pearl / 800 Abranet� 1000/2000/4000 Abralon� W/ Factory Finish Polish | [자료](<https://columbia300.com/products/blur-pearl>) |
+| Blur Pearl | 10 | 2.72 | 0.031 | — | Blur | Full Tilt 5.0 Pearl / 800 Abranet� 1000/2000/4000 Abralon� W/ Factory Finish Polish | [자료](<https://columbia300.com/products/blur-pearl>) |
+| Blur Solid | 16 | 2.53 | 0.041 | — | Blur | Full Tilt 5.0 Solid / 800 Abranet� 1000/2000/4000 Abralon� W/ Factory Finish Polish | [자료](<https://columbia300.com/products/blur-solid>) |
+| Blur Solid | 15 | 2.52 | 0.045 | — | Blur | Full Tilt 5.0 Solid / 800 Abranet� 1000/2000/4000 Abralon� W/ Factory Finish Polish | [자료](<https://columbia300.com/products/blur-solid>) |
+| Blur Solid | 14 | 2.51 | 0.053 | — | Blur | Full Tilt 5.0 Solid / 800 Abranet� 1000/2000/4000 Abralon� W/ Factory Finish Polish | [자료](<https://columbia300.com/products/blur-solid>) |
+| Blur Solid | 13 | 2.53 | 0.055 | — | Blur | Full Tilt 5.0 Solid / 800 Abranet� 1000/2000/4000 Abralon� W/ Factory Finish Polish | [자료](<https://columbia300.com/products/blur-solid>) |
+| Blur Solid | 12 | 2.60 | 0.039 | — | Blur | Full Tilt 5.0 Solid / 800 Abranet� 1000/2000/4000 Abralon� W/ Factory Finish Polish | [자료](<https://columbia300.com/products/blur-solid>) |
+| Blur Solid | 11 | 2.62 | 0.039 | — | Blur | Full Tilt 5.0 Solid / 800 Abranet� 1000/2000/4000 Abralon� W/ Factory Finish Polish | [자료](<https://columbia300.com/products/blur-solid>) |
+| Blur Solid | 10 | 2.72 | 0.031 | — | Blur | Full Tilt 5.0 Solid / 800 Abranet� 1000/2000/4000 Abralon� W/ Factory Finish Polish | [자료](<https://columbia300.com/products/blur-solid>) |
 | Bonanza | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Boss | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Boss 2012 | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Boss 2012 Black/Purple/Yellow | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Boss Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Boss Plastic Limited Edition | — | — | — | — | 3-Piece | Polyester / Polished | [자료](<https://columbia300.com/products/boss-plastic-le>) |
 | BUD 2 | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Bully | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Burst | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Bud II | — | — | — | — | 2-Piece | Urethane / Matte | [자료](<https://columbia300.com/products/bud-ii>) |
+| Bully | 16 | 2.526 | 0.048 | — | 2-Piece Asymmetrical / Asymmetrical | Reactive | [자료](<https://columbia300.com/products/bully>) |
+| Burgundy Shadow/R | — | — | — | — | 3-Piece | Reactive / Polished | [자료](<https://columbia300.com/products/burgundy-shadow-r>) |
+| Burst | 16 | 2.47 | 0.035 | — | Resurgence | New Era | [자료](<https://columbia300.com/products/burst>) |
+| Burst | 15 | 2.46 | 0.040 | — | Resurgence | New Era | [자료](<https://columbia300.com/products/burst>) |
+| Burst | 14 | 2.50 | 0.042 | — | Resurgence | New Era | [자료](<https://columbia300.com/products/burst>) |
 | C-Ball | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| C/Beast | — | — | — | — | 2-Piece | Urethane / Sanded | [자료](<https://columbia300.com/products/c-beast>) |
 | Chaos | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Chaos Black | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Chaos Green/Smoke | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Chaos Limited | — | — | — | — | 2-Piece | Particle / Matte | [자료](<https://columbia300.com/products/chaos-limited>) |
 | Chris Barnes Professional | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Chris Barnes Select | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Classic Rock | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Classic Rock | 16 | 2.518 | 0.042 | — | 2-Piece | TEC 2 Particle / Polished | [자료](<https://columbia300.com/products/clear-ball-le-1>) |
+| Clear Ball Limited Edition | — | — | — | — | 2-Piece | Polyester / Polished | [자료](<https://columbia300.com/products/clear-ball-le>) |
 | Code Red Antics | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Columbia Special | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Command | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Command Solid | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Complete Bedlam | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Command | 16 | 2.523 | 0.046 | 0.018 | Movement / Asymmetrical | A. R. S. (Angular Reaction System) / 500 Siaair / Crown Factory Compound | [자료](<https://columbia300.com/products/command>) |
+| Command | 15 | 2.513 | 0.053 | 0.021 | Movement / Asymmetrical | A. R. S. (Angular Reaction System) / 500 Siaair / Crown Factory Compound | [자료](<https://columbia300.com/products/command>) |
+| Command | 14 | 2.530 | 0.053 | 0.020 | Movement / Asymmetrical | A. R. S. (Angular Reaction System) / 500 Siaair / Crown Factory Compound | [자료](<https://columbia300.com/products/command>) |
+| Command | 13 | 2.597 | 0.041 | 0.014 | Movement / Asymmetrical | A. R. S. (Angular Reaction System) / 500 Siaair / Crown Factory Compound | [자료](<https://columbia300.com/products/command>) |
+| Command | 12 | 2.593 | 0.041 | 0.014 | Movement / Asymmetrical | A. R. S. (Angular Reaction System) / 500 Siaair / Crown Factory Compound | [자료](<https://columbia300.com/products/command>) |
+| Command Solid | 16 | 2.523 | 0.046 | 0.018 | Movement / Asymmetrical | A. R. S. (Angular Reaction System) / 500, 1500 Siaair Micro Pad | [자료](<https://columbia300.com/products/command-solid>) |
+| Command Solid | 15 | 2.513 | 0.053 | 0.021 | Movement / Asymmetrical | A. R. S. (Angular Reaction System) / 500, 1500 Siaair Micro Pad | [자료](<https://columbia300.com/products/command-solid>) |
+| Command Solid | 14 | 2.530 | 0.053 | 0.020 | Movement / Asymmetrical | A. R. S. (Angular Reaction System) / 500, 1500 Siaair Micro Pad | [자료](<https://columbia300.com/products/command-solid>) |
+| Command Solid | 13 | 2.597 | 0.041 | 0.014 | Movement / Asymmetrical | A. R. S. (Angular Reaction System) / 500, 1500 Siaair Micro Pad | [자료](<https://columbia300.com/products/command-solid>) |
+| Command Solid | 12 | 2.593 | 0.041 | 0.014 | Movement / Asymmetrical | A. R. S. (Angular Reaction System) / 500, 1500 Siaair Micro Pad | [자료](<https://columbia300.com/products/command-solid>) |
+| Complete Bedlam | 16 | 2.54 | 0.052 | — | Bedlam V2.0 | Full Tilt 5.0 Reactive™ | [자료](<https://columbia300.com/products/complete-bedlam>) |
+| Complete Bedlam | 15 | 2.53 | 0.055 | — | Bedlam V2.0 | Full Tilt 5.0 Reactive™ | [자료](<https://columbia300.com/products/complete-bedlam>) |
+| Complete Bedlam | 14 | 2.49 | 0.054 | — | Bedlam V2.0 | Full Tilt 5.0 Reactive™ | [자료](<https://columbia300.com/products/complete-bedlam>) |
 | Complete Bedlam (FZ) Blue/Orange/Black | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Complete Chaos | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Cool Noize | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Crazy Antics | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Cool Noize | 16 | 2.55 | 0.035 | — | TI Boss II | 300 Reactive Pearl / 2000 Abralon� | [자료](<https://columbia300.com/products/cool-noize>) |
+| Cool Noize | 15 | 2.56 | 0.040 | — | TI Boss II | 300 Reactive Pearl / 2000 Abralon� | [자료](<https://columbia300.com/products/cool-noize>) |
+| Cool Noize | 14 | 2.56 | 0.042 | — | TI Boss II | 300 Reactive Pearl / 2000 Abralon� | [자료](<https://columbia300.com/products/cool-noize>) |
+| Crazy Antics | 16 | 2.50 | 0.047 | 0.014 | Hi-Dynamix / Asymmetrical | AR300 Flip / 500, 500, 500 Abralon�, 1500 Abranet� Soft, Factory Polish 300 RPM | [자료](<https://columbia300.com/products/crazy-antics>) |
+| Crazy Antics | 15 | 2.50 | 0.054 | 0.016 | Hi-Dynamix / Asymmetrical | AR300 Flip / 500, 500, 500 Abralon�, 1500 Abranet� Soft, Factory Polish 300 RPM | [자료](<https://columbia300.com/products/crazy-antics>) |
+| Crazy Antics | 14 | 2.51 | 0.052 | 0.016 | Hi-Dynamix / Asymmetrical | AR300 Flip / 500, 500, 500 Abralon�, 1500 Abranet� Soft, Factory Polish 300 RPM | [자료](<https://columbia300.com/products/crazy-antics>) |
+| Crazy Antics | 13 | 2.53 | 0.055 | — | Hi-Dynamix | AR300 Flip / 500, 500, 500 Abralon�, 1500 Abranet� Soft, Factory Polish 300 RPM | [자료](<https://columbia300.com/products/crazy-antics>) |
+| Crazy Antics | 12 | 2.60 | 0.039 | — | Hi-Dynamix | AR300 Flip / 500, 500, 500 Abralon�, 1500 Abranet� Soft, Factory Polish 300 RPM | [자료](<https://columbia300.com/products/crazy-antics>) |
 | Creed | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Cuda 2000 | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Cuda Gold | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Cuda Magenta/Red/Black | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Cuda PowerCOR | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Cuda PowerCOR Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Cuda PowerCOR | 16 | 2.511 | 0.041 | — | Cuda PowerCOR | ERT Solid / 500, 1500 Siaair Micro Pad | [자료](<https://columbia300.com/products/cuda-powercor>) |
+| Cuda PowerCOR | 15 | 2.501 | 0.047 | — | Cuda PowerCOR | ERT Solid / 500, 1500 Siaair Micro Pad | [자료](<https://columbia300.com/products/cuda-powercor>) |
+| Cuda PowerCOR | 14 | 2.532 | 0.047 | — | Cuda PowerCOR | ERT Solid / 500, 1500 Siaair Micro Pad | [자료](<https://columbia300.com/products/cuda-powercor>) |
+| Cuda PowerCOR | 13 | 2.582 | 0.042 | — | Cuda PowerCOR | ERT Solid / 500, 1500 Siaair Micro Pad | [자료](<https://columbia300.com/products/cuda-powercor>) |
+| Cuda PowerCOR | 12 | 2.605 | 0.042 | — | Cuda PowerCOR | ERT Solid / 500, 1500 Siaair Micro Pad | [자료](<https://columbia300.com/products/cuda-powercor>) |
+| Cuda PowerCOR Pearl | 16 | 2.511 | 0.041 | — | Cuda PowerCOR | HK22 - ERT Pearl / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://columbia300.com/products/cuda-powercor-pearl>) |
+| Cuda PowerCOR Pearl | 15 | 2.501 | 0.047 | — | Cuda PowerCOR | HK22 - ERT Pearl / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://columbia300.com/products/cuda-powercor-pearl>) |
+| Cuda PowerCOR Pearl | 14 | 2.532 | 0.047 | — | Cuda PowerCOR | HK22 - ERT Pearl / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://columbia300.com/products/cuda-powercor-pearl>) |
+| Cuda PowerCOR Pearl | 13 | 2.582 | 0.042 | — | Cuda PowerCOR | HK22 - ERT Pearl / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://columbia300.com/products/cuda-powercor-pearl>) |
+| Cuda PowerCOR Pearl | 12 | 2.605 | 0.042 | — | Cuda PowerCOR | HK22 - ERT Pearl / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://columbia300.com/products/cuda-powercor-pearl>) |
 | Cuda Red/Blue/Smoke | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Cuda/C | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Cuda/C 2000 | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Cuda/C 2000 | 16 | 2.520 | 0.046 | — | 2-Piece | Particle / Polished | [자료](<https://columbia300.com/products/cuda-c-2000>) |
 | Cuda/C Burgundy | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Cuda/C Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | D-Ball | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Dark Encounter | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Dark Encounter | 16 | 2.51 | 0.047 | — | Encounter | Elastin 7.5 Solid / 500, 1000, 2000, 2000 Abralon � | [자료](<https://columbia300.com/products/dark-encounter>) |
+| Dark Encounter | 15 | 2.50 | 0.052 | — | Encounter | Elastin 7.5 Solid / 500, 1000, 2000, 2000 Abralon � | [자료](<https://columbia300.com/products/dark-encounter>) |
+| Dark Encounter | 14 | 2.52 | 0.050 | — | Encounter | Elastin 7.5 Solid / 500, 1000, 2000, 2000 Abralon � | [자료](<https://columbia300.com/products/dark-encounter>) |
+| Dark Encounter | 13 | 2.53 | 0.055 | — | Encounter | Elastin 7.5 Solid / 500, 1000, 2000, 2000 Abralon � | [자료](<https://columbia300.com/products/dark-encounter>) |
+| Dark Encounter | 12 | 2.60 | 0.039 | — | Encounter | Elastin 7.5 Solid / 500, 1000, 2000, 2000 Abralon � | [자료](<https://columbia300.com/products/dark-encounter>) |
 | Dazzle | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Deep Freeze | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Deep Freeze Coral Splash | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Deep Freeze Pink Frost | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Delirium | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Delirium Shock | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Deep Freeze | 16 | 2.59 | 0.029 | — | Modified Messenger 2 | New Era Reactive / 800, 1000, 2000, 4000 Abralon� With Power House Factory Finish | [자료](<https://columbia300.com/products/deep-freeze>) |
+| Deep Freeze | 15 | 2.59 | 0.035 | — | Modified Messenger 2 | New Era Reactive / 800, 1000, 2000, 4000 Abralon� With Power House Factory Finish | [자료](<https://columbia300.com/products/deep-freeze>) |
+| Deep Freeze | 14 | 2.59 | 0.040 | — | Modified Messenger 2 | New Era Reactive / 800, 1000, 2000, 4000 Abralon� With Power House Factory Finish | [자료](<https://columbia300.com/products/deep-freeze>) |
+| Deep Freeze | 13 | 2.53 | 0.055 | — | Modified Messenger 2 | New Era Reactive / 800, 1000, 2000, 4000 Abralon� With Power House Factory Finish | [자료](<https://columbia300.com/products/deep-freeze>) |
+| Deep Freeze | 12 | 2.60 | 0.039 | — | Modified Messenger 2 | New Era Reactive / 800, 1000, 2000, 4000 Abralon� With Power House Factory Finish | [자료](<https://columbia300.com/products/deep-freeze>) |
+| Deep Freeze | 11 | 2.62 | 0.039 | — | Modified Messenger 2 | New Era Reactive / 800, 1000, 2000, 4000 Abralon� With Power House Factory Finish | [자료](<https://columbia300.com/products/deep-freeze>) |
+| Deep Freeze | 10 | 2.72 | 0.031 | — | Modified Messenger 2 | New Era Reactive / 800, 1000, 2000, 4000 Abralon� With Power House Factory Finish | [자료](<https://columbia300.com/products/deep-freeze>) |
+| Deep Freeze Coral Splash | 16 | 2.59 | 0.029 | — | Modified Messenger 2 | New Era Reactive / 800, 1000, 2000, 4000 Abralon� Polished w/Powerhouse Factory Finish Polish | [자료](<https://columbia300.com/products/deep-freeze-coral-splash>) |
+| Deep Freeze Coral Splash | 15 | 2.59 | 0.035 | — | Modified Messenger 2 | New Era Reactive / 800, 1000, 2000, 4000 Abralon� Polished w/Powerhouse Factory Finish Polish | [자료](<https://columbia300.com/products/deep-freeze-coral-splash>) |
+| Deep Freeze Coral Splash | 14 | 2.59 | 0.040 | — | Modified Messenger 2 | New Era Reactive / 800, 1000, 2000, 4000 Abralon� Polished w/Powerhouse Factory Finish Polish | [자료](<https://columbia300.com/products/deep-freeze-coral-splash>) |
+| Deep Freeze Coral Splash | 13 | 2.53 | 0.055 | — | Modified Messenger 2 | New Era Reactive / 800, 1000, 2000, 4000 Abralon� Polished w/Powerhouse Factory Finish Polish | [자료](<https://columbia300.com/products/deep-freeze-coral-splash>) |
+| Deep Freeze Coral Splash | 12 | 2.60 | 0.039 | — | Modified Messenger 2 | New Era Reactive / 800, 1000, 2000, 4000 Abralon� Polished w/Powerhouse Factory Finish Polish | [자료](<https://columbia300.com/products/deep-freeze-coral-splash>) |
+| Deep Freeze Coral Splash | 11 | 2.62 | 0.039 | — | Modified Messenger 2 | New Era Reactive / 800, 1000, 2000, 4000 Abralon� Polished w/Powerhouse Factory Finish Polish | [자료](<https://columbia300.com/products/deep-freeze-coral-splash>) |
+| Deep Freeze Coral Splash | 10 | 2.72 | 0.031 | — | Modified Messenger 2 | New Era Reactive / 800, 1000, 2000, 4000 Abralon� Polished w/Powerhouse Factory Finish Polish | [자료](<https://columbia300.com/products/deep-freeze-coral-splash>) |
+| Deep Freeze Pink Frost | 16 | 2.59 | 0.029 | — | Modified Messenger 2 | New Era Reactive / 800, 1000, 2000, 4000 Abralon� Polished w/Powerhouse Factory Finish Polish | [자료](<https://columbia300.com/products/deep-freeze-pink-frost>) |
+| Deep Freeze Pink Frost | 15 | 2.59 | 0.035 | — | Modified Messenger 2 | New Era Reactive / 800, 1000, 2000, 4000 Abralon� Polished w/Powerhouse Factory Finish Polish | [자료](<https://columbia300.com/products/deep-freeze-pink-frost>) |
+| Deep Freeze Pink Frost | 14 | 2.59 | 0.040 | — | Modified Messenger 2 | New Era Reactive / 800, 1000, 2000, 4000 Abralon� Polished w/Powerhouse Factory Finish Polish | [자료](<https://columbia300.com/products/deep-freeze-pink-frost>) |
+| Deep Freeze Pink Frost | 13 | 2.53 | 0.055 | — | Modified Messenger 2 | New Era Reactive / 800, 1000, 2000, 4000 Abralon� Polished w/Powerhouse Factory Finish Polish | [자료](<https://columbia300.com/products/deep-freeze-pink-frost>) |
+| Deep Freeze Pink Frost | 12 | 2.60 | 0.039 | — | Modified Messenger 2 | New Era Reactive / 800, 1000, 2000, 4000 Abralon� Polished w/Powerhouse Factory Finish Polish | [자료](<https://columbia300.com/products/deep-freeze-pink-frost>) |
+| Deep Freeze Pink Frost | 11 | 2.62 | 0.039 | — | Modified Messenger 2 | New Era Reactive / 800, 1000, 2000, 4000 Abralon� Polished w/Powerhouse Factory Finish Polish | [자료](<https://columbia300.com/products/deep-freeze-pink-frost>) |
+| Deep Freeze Pink Frost | 10 | 2.72 | 0.031 | — | Modified Messenger 2 | New Era Reactive / 800, 1000, 2000, 4000 Abralon� Polished w/Powerhouse Factory Finish Polish | [자료](<https://columbia300.com/products/deep-freeze-pink-frost>) |
+| Delirium | 16 | 2.47 | 0.040 | — | Resurgence | Bend-It Pearl / 500/2000 Abralon� Polished w/Powerhouse Factory Finish Polish | [자료](<https://columbia300.com/products/delirium>) |
+| Delirium | 15 | 2.46 | 0.043 | — | Resurgence | Bend-It Pearl / 500/2000 Abralon� Polished w/Powerhouse Factory Finish Polish | [자료](<https://columbia300.com/products/delirium>) |
+| Delirium | 14 | 2.50 | 0.038 | — | Resurgence | Bend-It Pearl / 500/2000 Abralon� Polished w/Powerhouse Factory Finish Polish | [자료](<https://columbia300.com/products/delirium>) |
+| Delirium | 13 | 2.53 | 0.055 | — | Resurgence | Bend-It Pearl / 500/2000 Abralon� Polished w/Powerhouse Factory Finish Polish | [자료](<https://columbia300.com/products/delirium>) |
+| Delirium | 12 | 2.60 | 0.039 | — | Resurgence | Bend-It Pearl / 500/2000 Abralon� Polished w/Powerhouse Factory Finish Polish | [자료](<https://columbia300.com/products/delirium>) |
+| Delirium Shock | 16 | 2.47 | 0.040 | — | Resurgence | Bend-It Solid / 500 / 4000 Abralon® | [자료](<https://columbia300.com/products/delirium-shock>) |
+| Delirium Shock | 15 | 2.46 | 0.043 | — | Resurgence | Bend-It Solid / 500 / 4000 Abralon® | [자료](<https://columbia300.com/products/delirium-shock>) |
+| Delirium Shock | 14 | 2.50 | 0.038 | — | Resurgence | Bend-It Solid / 500 / 4000 Abralon® | [자료](<https://columbia300.com/products/delirium-shock>) |
+| Delirium Shock | 13 | 2.53 | 0.055 | — | Resurgence | Bend-It Solid / 500 / 4000 Abralon® | [자료](<https://columbia300.com/products/delirium-shock>) |
+| Delirium Shock | 12 | 2.60 | 0.039 | — | Resurgence | Bend-It Solid / 500 / 4000 Abralon® | [자료](<https://columbia300.com/products/delirium-shock>) |
 | Delirium Shock Black/Red | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Detour | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Disorder | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Disruption | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Dr. Jekyll | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Detour | 16 | 2.488 | 0.037 | — | 2-Piece | Reactive Solid / Polished | [자료](<https://columbia300.com/products/detour>) |
+| Disorder | 16 | 2.47 | 0.035 | — | Resurgence | Bend-It Hybrid / 500, 2000 Abralon� | [자료](<https://columbia300.com/products/disorder>) |
+| Disorder | 15 | 2.46 | 0.040 | — | Resurgence | Bend-It Hybrid / 500, 2000 Abralon� | [자료](<https://columbia300.com/products/disorder>) |
+| Disorder | 14 | 2.50 | 0.042 | — | Resurgence | Bend-It Hybrid / 500, 2000 Abralon� | [자료](<https://columbia300.com/products/disorder>) |
+| Disorder | 13 | 2.53 | 0.055 | — | Resurgence | Bend-It Hybrid / 500, 2000 Abralon� | [자료](<https://columbia300.com/products/disorder>) |
+| Disorder | 12 | 2.60 | 0.039 | — | Resurgence | Bend-It Hybrid / 500, 2000 Abralon� | [자료](<https://columbia300.com/products/disorder>) |
+| Disruption | 16 | 2.47 | 0.035 | — | Resurgence | New Era Solid / 800, 1000, 2000 Abralon® with Powerhouse™ Factory Finish Polish | [자료](<https://columbia300.com/products/disruption>) |
+| Disruption | 15 | 2.46 | 0.040 | — | Resurgence | New Era Solid / 800, 1000, 2000 Abralon® with Powerhouse™ Factory Finish Polish | [자료](<https://columbia300.com/products/disruption>) |
+| Disruption | 14 | 2.50 | 0.042 | — | Resurgence | New Era Solid / 800, 1000, 2000 Abralon® with Powerhouse™ Factory Finish Polish | [자료](<https://columbia300.com/products/disruption>) |
+| Disruption | 13 | 2.53 | 0.055 | — | Resurgence | New Era Solid / 800, 1000, 2000 Abralon® with Powerhouse™ Factory Finish Polish | [자료](<https://columbia300.com/products/disruption>) |
+| Disruption | 12 | 2.60 | 0.039 | — | Resurgence | New Era Solid / 800, 1000, 2000 Abralon® with Powerhouse™ Factory Finish Polish | [자료](<https://columbia300.com/products/disruption>) |
+| Dr. Jekyll | 16 | 2.484 | 0.040 | — | 2-Piece | Reactive / Polished | [자료](<https://columbia300.com/products/dr-jekyll>) |
 | Drastic P Swing | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Drastic Swing | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Drive | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Drive | 16 | 2.527 | 0.046 | — | 2-Piece Asymmetrical / Asymmetrical | Reactive Pearl / Polished | [자료](<https://columbia300.com/products/drive>) |
 | Dynamic Chaos | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Dynamic Swing | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Dynamic Swing Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Dynamic Swing | 16 | 2.494 | 0.045 | 0.012 | Modified Full Swing / Asymmetrical | ERT Hybrid / 500, 2000 Siaair Micro Pad | [자료](<https://columbia300.com/products/dynamic-swing>) |
+| Dynamic Swing | 15 | 2.482 | 0.047 | 0.012 | Modified Full Swing / Asymmetrical | ERT Hybrid / 500, 2000 Siaair Micro Pad | [자료](<https://columbia300.com/products/dynamic-swing>) |
+| Dynamic Swing | 14 | 2.498 | 0.047 | 0.012 | Modified Full Swing / Asymmetrical | ERT Hybrid / 500, 2000 Siaair Micro Pad | [자료](<https://columbia300.com/products/dynamic-swing>) |
+| Dynamic Swing | 13 | 2.597 | 0.041 | 0.014 | Modified Full Swing / Asymmetrical | ERT Hybrid / 500, 2000 Siaair Micro Pad | [자료](<https://columbia300.com/products/dynamic-swing>) |
+| Dynamic Swing | 12 | 2.593 | 0.041 | 0.014 | Modified Full Swing / Asymmetrical | ERT Hybrid / 500, 2000 Siaair Micro Pad | [자료](<https://columbia300.com/products/dynamic-swing>) |
+| Dynamic Swing Pearl | 16 | 2.494 | 0.045 | 0.012 | Modified Full Swing / Asymmetrical | ERT Pearl / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://columbia300.com/products/dynamic-swing-pearl>) |
+| Dynamic Swing Pearl | 15 | 2.482 | 0.047 | 0.012 | Modified Full Swing / Asymmetrical | ERT Pearl / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://columbia300.com/products/dynamic-swing-pearl>) |
+| Dynamic Swing Pearl | 14 | 2.498 | 0.047 | 0.012 | Modified Full Swing / Asymmetrical | ERT Pearl / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://columbia300.com/products/dynamic-swing-pearl>) |
+| Dynamic Swing Pearl | 13 | 2.597 | 0.041 | 0.014 | Modified Full Swing / Asymmetrical | ERT Pearl / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://columbia300.com/products/dynamic-swing-pearl>) |
+| Dynamic Swing Pearl | 12 | 2.593 | 0.041 | 0.014 | Modified Full Swing / Asymmetrical | ERT Pearl / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://columbia300.com/products/dynamic-swing-pearl>) |
 | E-Ball | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Encounter | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Enigma | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Ego | 16 | 2.503 | 0.049 | — | 2-Piece | Particle Pearl / Polished | [자료](<https://columbia300.com/products/ego>) |
+| Encounter | 16 | 2.51 | 0.047 | — | Encounter | Elastin 6.0 Pearl | [자료](<https://columbia300.com/products/encounter>) |
+| Encounter | 15 | 2.50 | 0.052 | — | Encounter | Elastin 6.0 Pearl | [자료](<https://columbia300.com/products/encounter>) |
+| Encounter | 14 | 2.52 | 0.050 | — | Encounter | Elastin 6.0 Pearl | [자료](<https://columbia300.com/products/encounter>) |
+| Enigma | 16 | 2.51 | 0.047 | 0.011 | Encounter / Asymmetrical | Total Friction Technology (TFT) / 800, 800 Abralon®, 1500, 1500 Abranet™ Soft | [자료](<https://columbia300.com/products/enigma>) |
+| Enigma | 15 | 2.50 | 0.052 | 0.013 | Encounter / Asymmetrical | Total Friction Technology (TFT) / 800, 800 Abralon®, 1500, 1500 Abranet™ Soft | [자료](<https://columbia300.com/products/enigma>) |
+| Enigma | 14 | 2.52 | 0.050 | 0.012 | Encounter / Asymmetrical | Total Friction Technology (TFT) / 800, 800 Abralon®, 1500, 1500 Abranet™ Soft | [자료](<https://columbia300.com/products/enigma>) |
+| Enigma | 13 | 2.53 | 0.055 | — | Encounter | Total Friction Technology (TFT) / 800, 800 Abralon®, 1500, 1500 Abranet™ Soft | [자료](<https://columbia300.com/products/enigma>) |
+| Enigma | 12 | 2.60 | 0.039 | — | Encounter | Total Friction Technology (TFT) / 800, 800 Abralon®, 1500, 1500 Abranet™ Soft | [자료](<https://columbia300.com/products/enigma>) |
 | Enigma Black/Blue/Light Blue | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Enigma Black/Pink/Gold | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Enigma Red/Gold/Purple | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Enigma Red/Orange/Yellow | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| EPX T1 | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| EPX T1 | 16 | 2.533 | 0.040 | — | 2-Piece | Epoxy / 500 Grit | [자료](<https://columbia300.com/products/epx-t1>) |
 | EPX-A1 Ricochet | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Eruption | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Eruption | 16 | 2.47 | 0.040 | — | Resurgence | New Era Skid Flip / 800, 1000, 2000, PowerHouse� Factory Finish | [자료](<https://columbia300.com/products/eruption>) |
+| Eruption | 15 | 2.46 | 0.043 | — | Resurgence | New Era Skid Flip / 800, 1000, 2000, PowerHouse� Factory Finish | [자료](<https://columbia300.com/products/eruption>) |
+| Eruption | 14 | 2.50 | 0.038 | — | Resurgence | New Era Skid Flip / 800, 1000, 2000, PowerHouse� Factory Finish | [자료](<https://columbia300.com/products/eruption>) |
 | Eruption II | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Eruption Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Eruption Pro | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Eruption Pearl | 16 | 2.479 | 0.040 | — | Resurgence | Reflex / 500, 1000, 1500 Siaair / Crown Factory Compound | [자료](<https://columbia300.com/products/eruption-pearl>) |
+| Eruption Pearl | 15 | 2.469 | 0.043 | — | Resurgence | Reflex / 500, 1000, 1500 Siaair / Crown Factory Compound | [자료](<https://columbia300.com/products/eruption-pearl>) |
+| Eruption Pearl | 14 | 2.499 | 0.038 | — | Resurgence | Reflex / 500, 1000, 1500 Siaair / Crown Factory Compound | [자료](<https://columbia300.com/products/eruption-pearl>) |
+| Eruption Pearl | 13 | 2.582 | 0.042 | — | Resurgence | Reflex / 500, 1000, 1500 Siaair / Crown Factory Compound | [자료](<https://columbia300.com/products/eruption-pearl>) |
+| Eruption Pearl | 12 | 2.605 | 0.042 | — | Resurgence | Reflex / 500, 1000, 1500 Siaair / Crown Factory Compound | [자료](<https://columbia300.com/products/eruption-pearl>) |
+| Eruption Pro | 16 | 2.51 | 0.031 | — | Modified Resurgence | CR300 / 500,500,500 Abralon®, 1500 Abranet™, Factory Polish, 300 RPM | [자료](<https://columbia300.com/products/eruption-pro>) |
+| Eruption Pro | 15 | 2.50 | 0.036 | — | Modified Resurgence | CR300 / 500,500,500 Abralon®, 1500 Abranet™, Factory Polish, 300 RPM | [자료](<https://columbia300.com/products/eruption-pro>) |
+| Eruption Pro | 14 | 2.53 | 0.035 | — | Modified Resurgence | CR300 / 500,500,500 Abralon®, 1500 Abranet™, Factory Polish, 300 RPM | [자료](<https://columbia300.com/products/eruption-pro>) |
+| Eruption Pro | 13 | 2.53 | 0.055 | — | Modified Resurgence | CR300 / 500,500,500 Abralon®, 1500 Abranet™, Factory Polish, 300 RPM | [자료](<https://columbia300.com/products/eruption-pro>) |
+| Eruption Pro | 12 | 2.60 | 0.039 | — | Modified Resurgence | CR300 / 500,500,500 Abralon®, 1500 Abranet™, Factory Polish, 300 RPM | [자료](<https://columbia300.com/products/eruption-pro>) |
 | Eruption Pro 50's Anniversary | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Eruption Pro Black | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Eruption Pro Blue | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Eruption Pro Hybrid | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Explosion | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Eruption Pro Blue | 16 | 2.51 | 0.031 | — | Modified Resurgence | Bend-It Solid / 500/1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://columbia300.com/products/eruption-pro-blue-1>) |
+| Eruption Pro Blue | 15 | 2.50 | 0.036 | — | Modified Resurgence | Bend-It Solid / 500/1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://columbia300.com/products/eruption-pro-blue-1>) |
+| Eruption Pro Blue | 14 | 2.53 | 0.035 | — | Modified Resurgence | Bend-It Solid / 500/1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://columbia300.com/products/eruption-pro-blue-1>) |
+| Eruption Pro Blue | 13 | 2.53 | 0.055 | — | Modified Resurgence | Bend-It Solid / 500/1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://columbia300.com/products/eruption-pro-blue-1>) |
+| Eruption Pro Blue | 12 | 2.60 | 0.039 | — | Modified Resurgence | Bend-It Solid / 500/1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://columbia300.com/products/eruption-pro-blue-1>) |
+| Eruption Pro Hybrid | 16 | 2.51 | 0.031 | — | Modified Resurgence | CR 300 Hybrid / 500, 500, 500, 1000 Abralon® with Factory Finish @ 300 RPM | [자료](<https://columbia300.com/products/eruption-pro-hybrid>) |
+| Eruption Pro Hybrid | 15 | 2.50 | 0.036 | — | Modified Resurgence | CR 300 Hybrid / 500, 500, 500, 1000 Abralon® with Factory Finish @ 300 RPM | [자료](<https://columbia300.com/products/eruption-pro-hybrid>) |
+| Eruption Pro Hybrid | 14 | 2.53 | 0.035 | — | Modified Resurgence | CR 300 Hybrid / 500, 500, 500, 1000 Abralon® with Factory Finish @ 300 RPM | [자료](<https://columbia300.com/products/eruption-pro-hybrid>) |
+| Eruption Pro Hybrid | 13 | 2.53 | 0.055 | — | Modified Resurgence | CR 300 Hybrid / 500, 500, 500, 1000 Abralon® with Factory Finish @ 300 RPM | [자료](<https://columbia300.com/products/eruption-pro-hybrid>) |
+| Eruption Pro Hybrid | 12 | 2.60 | 0.039 | — | Modified Resurgence | CR 300 Hybrid / 500, 500, 500, 1000 Abralon® with Factory Finish @ 300 RPM | [자료](<https://columbia300.com/products/eruption-pro-hybrid>) |
+| Explosion | 16 | 2.479 | 0.040 | — | Resurgence | Reflex Hybrid / 500, 2000 Siaair Micro Pad | [자료](<https://columbia300.com/products/explosion>) |
+| Explosion | 15 | 2.469 | 0.043 | — | Resurgence | Reflex Hybrid / 500, 2000 Siaair Micro Pad | [자료](<https://columbia300.com/products/explosion>) |
+| Explosion | 14 | 2.499 | 0.038 | — | Resurgence | Reflex Hybrid / 500, 2000 Siaair Micro Pad | [자료](<https://columbia300.com/products/explosion>) |
+| Explosion | 13 | 2.582 | 0.042 | — | Resurgence | Reflex Hybrid / 500, 2000 Siaair Micro Pad | [자료](<https://columbia300.com/products/explosion>) |
+| Explosion | 12 | 2.605 | 0.042 | — | Resurgence | Reflex Hybrid / 500, 2000 Siaair Micro Pad | [자료](<https://columbia300.com/products/explosion>) |
 | Extreme | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Extreme Chaos | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Extreme Chaos | 16 | 2.565 | 0.043 | — | 2-Piece | Particle / Matte | [자료](<https://columbia300.com/products/extreme-chaos>) |
 | Extreme Chaos 2 Navy/Orange/Smoke Gray | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Extreme Chaos Blue/Purple/Yellow | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Extreme Chaos Red/Black/Silver | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | F-Ball | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Falcon Talon | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Fear | 16 | 2.617 | 0.051 | — | 3-Piece Asymmetrical / Asymmetrical | Reactive / 2000 Grit Polished | [자료](<https://columbia300.com/products/fear>) |
+| Fever Blue | — | — | — | — | 3-Piece | Reactive / Polished | [자료](<https://columbia300.com/products/fever-blue>) |
+| Fever Red | — | — | — | — | 3-Piece | Reactive / Polished | [자료](<https://columbia300.com/products/fever-red>) |
 | Flipside Chariot | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Flipside Debut | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Flipside Ego | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
@@ -2267,90 +2478,214 @@
 | Flipside WOW | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Flipside WOW Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Flipside WOW Purple | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Formula | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Forest Green Shadow | — | — | — | — | 3-Piece | Reactive / Polished | [자료](<https://columbia300.com/products/forest-green-shadow>) |
+| Formula | 16 | 2.496 | 0.045 | — | 2-Piece | Particle / Polished | [자료](<https://columbia300.com/products/formula>) |
 | Freedom | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Freedom LE | — | — | — | — | 2-Piece | Reactive Pearl / Polished | [자료](<https://columbia300.com/products/freedom-le>) |
+| Freeze - Navy / Purple / Yellow | 16 | 2.56 | 0.045 | — | Symmetric / Symmetrical | NE2 / 4000 / PH Factory Finish Polish | [자료](<https://columbia300.com/products/freeze-navy-purple-yellow>) |
+| Freeze - Navy / Purple / Yellow | 15 | 2.56 | 0.047 | — | Symmetric / Symmetrical | NE2 / 4000 / PH Factory Finish Polish | [자료](<https://columbia300.com/products/freeze-navy-purple-yellow>) |
+| Freeze - Navy / Purple / Yellow | 14 | 2.56 | 0.049 | — | Symmetric / Symmetrical | NE2 / 4000 / PH Factory Finish Polish | [자료](<https://columbia300.com/products/freeze-navy-purple-yellow>) |
+| Freeze - Navy / Purple / Yellow | 13 | 2.53 | 0.055 | — | Symmetric / Symmetrical | NE2 / 4000 / PH Factory Finish Polish | [자료](<https://columbia300.com/products/freeze-navy-purple-yellow>) |
+| Freeze - Navy / Purple / Yellow | 12 | 2.60 | 0.039 | — | Symmetric / Symmetrical | NE2 / 4000 / PH Factory Finish Polish | [자료](<https://columbia300.com/products/freeze-navy-purple-yellow>) |
+| Freeze - Neon Orange / Green | 16 | 2.56 | 0.045 | — | Modified Messenger | NE2 / 4000 Polished | [자료](<https://columbia300.com/products/freeze-neon-orange-green>) |
+| Freeze - Neon Orange / Green | 15 | 2.56 | 0.047 | — | Modified Messenger | NE2 / 4000 Polished | [자료](<https://columbia300.com/products/freeze-neon-orange-green>) |
+| Freeze - Neon Orange / Green | 14 | 2.56 | 0.049 | — | Modified Messenger | NE2 / 4000 Polished | [자료](<https://columbia300.com/products/freeze-neon-orange-green>) |
+| Freeze - Orange / Purple | 16 | 2.56 | 0.045 | — | Modified Messenger | NE2 / 4000 Polished | [자료](<https://columbia300.com/products/freeze-orange-purple>) |
+| Freeze - Orange / Purple | 15 | 2.56 | 0.047 | — | Modified Messenger | NE2 / 4000 Polished | [자료](<https://columbia300.com/products/freeze-orange-purple>) |
+| Freeze - Orange / Purple | 14 | 2.56 | 0.049 | — | Modified Messenger | NE2 / 4000 Polished | [자료](<https://columbia300.com/products/freeze-orange-purple>) |
+| Freeze - Pink / Black | 16 | 2.56 | 0.045 | — | Modified Messenger | NE2 / 4000 Polished | [자료](<https://columbia300.com/products/freeze-pink-black>) |
+| Freeze - Pink / Black | 15 | 2.56 | 0.047 | — | Modified Messenger | NE2 / 4000 Polished | [자료](<https://columbia300.com/products/freeze-pink-black>) |
+| Freeze - Pink / Black | 14 | 2.56 | 0.049 | — | Modified Messenger | NE2 / 4000 Polished | [자료](<https://columbia300.com/products/freeze-pink-black>) |
 | Freeze Black/Pink | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Freeze Black/Silver | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Freeze Blue/Green | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Freeze Blue/Orange/Green | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Freeze Hybrid | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Freeze Black/Silver | 16 | 2.56 | 0.045 | — | Modified Messenger | NE2 / 4000 grit Abralon® w/Powerhouse Factory Finish Polish | [자료](<https://columbia300.com/products/freeze-black-silver>) |
+| Freeze Black/Silver | 15 | 2.56 | 0.047 | — | Modified Messenger | NE2 / 4000 grit Abralon® w/Powerhouse Factory Finish Polish | [자료](<https://columbia300.com/products/freeze-black-silver>) |
+| Freeze Black/Silver | 14 | 2.56 | 0.049 | — | Modified Messenger | NE2 / 4000 grit Abralon® w/Powerhouse Factory Finish Polish | [자료](<https://columbia300.com/products/freeze-black-silver>) |
+| Freeze Blue/Green | 16 | 2.56 | 0.045 | — | Modified Messenger | NE2 / 4000 Polished | [자료](<https://columbia300.com/products/freeze-blue-green>) |
+| Freeze Blue/Green | 15 | 2.56 | 0.047 | — | Modified Messenger | NE2 / 4000 Polished | [자료](<https://columbia300.com/products/freeze-blue-green>) |
+| Freeze Blue/Green | 14 | 2.56 | 0.049 | — | Modified Messenger | NE2 / 4000 Polished | [자료](<https://columbia300.com/products/freeze-blue-green>) |
+| Freeze Blue/Orange/Green | 16 | 2.56 | 0.045 | — | Symmetric / Symmetrical | NE2 / 4000 / PH Factory Finish Polish | [자료](<https://columbia300.com/products/freeze-blue-orange-green>) |
+| Freeze Blue/Orange/Green | 15 | 2.56 | 0.047 | — | Symmetric / Symmetrical | NE2 / 4000 / PH Factory Finish Polish | [자료](<https://columbia300.com/products/freeze-blue-orange-green>) |
+| Freeze Blue/Orange/Green | 14 | 2.56 | 0.049 | — | Symmetric / Symmetrical | NE2 / 4000 / PH Factory Finish Polish | [자료](<https://columbia300.com/products/freeze-blue-orange-green>) |
+| Freeze Blue/Orange/Green | 13 | 2.53 | 0.055 | — | Symmetric / Symmetrical | NE2 / 4000 / PH Factory Finish Polish | [자료](<https://columbia300.com/products/freeze-blue-orange-green>) |
+| Freeze Blue/Orange/Green | 12 | 2.60 | 0.039 | — | Symmetric / Symmetrical | NE2 / 4000 / PH Factory Finish Polish | [자료](<https://columbia300.com/products/freeze-blue-orange-green>) |
+| Freeze Blue/Orange/Green | 11 | 2.62 | 0.039 | — | Symmetric / Symmetrical | NE2 / 4000 / PH Factory Finish Polish | [자료](<https://columbia300.com/products/freeze-blue-orange-green>) |
+| Freeze Blue/Orange/Green | 10 | 2.72 | 0.031 | — | Symmetric / Symmetrical | NE2 / 4000 / PH Factory Finish Polish | [자료](<https://columbia300.com/products/freeze-blue-orange-green>) |
+| Freeze Hybrid | 16 | 2.56 | 0.045 | — | Symmetric / Symmetrical | New Era Hybrid / 2000 / PH Factory Finish Polish | [자료](<https://columbia300.com/products/freeze-hybrid>) |
+| Freeze Hybrid | 15 | 2.56 | 0.047 | — | Symmetric / Symmetrical | New Era Hybrid / 2000 / PH Factory Finish Polish | [자료](<https://columbia300.com/products/freeze-hybrid>) |
+| Freeze Hybrid | 14 | 2.56 | 0.049 | — | Symmetric / Symmetrical | New Era Hybrid / 2000 / PH Factory Finish Polish | [자료](<https://columbia300.com/products/freeze-hybrid>) |
+| Freeze Hybrid | 13 | 2.53 | 0.055 | — | Symmetric / Symmetrical | New Era Hybrid / 2000 / PH Factory Finish Polish | [자료](<https://columbia300.com/products/freeze-hybrid>) |
+| Freeze Hybrid | 12 | 2.60 | 0.039 | — | Symmetric / Symmetrical | New Era Hybrid / 2000 / PH Factory Finish Polish | [자료](<https://columbia300.com/products/freeze-hybrid>) |
+| Freeze Hybrid | 11 | 2.62 | 0.039 | — | Symmetric / Symmetrical | New Era Hybrid / 2000 / PH Factory Finish Polish | [자료](<https://columbia300.com/products/freeze-hybrid>) |
+| Freeze Hybrid | 10 | 2.72 | 0.031 | — | Symmetric / Symmetrical | New Era Hybrid / 2000 / PH Factory Finish Polish | [자료](<https://columbia300.com/products/freeze-hybrid>) |
 | Freeze Navy Blue/Purple/Yellow | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Freeze Orange/Green | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Freeze Purple/Orange | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Freeze Red/Blue | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Freeze Scarlet/Black | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Freeze Solid | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Full Swing | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Full Throttle | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Freeze Red/Blue | 16 | 2.56 | 0.045 | — | Modified Messenger | NE2 / 4000 grit Abralon® w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/freeze-red-blue>) |
+| Freeze Red/Blue | 15 | 2.56 | 0.047 | — | Modified Messenger | NE2 / 4000 grit Abralon® w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/freeze-red-blue>) |
+| Freeze Red/Blue | 14 | 2.56 | 0.049 | — | Modified Messenger | NE2 / 4000 grit Abralon® w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/freeze-red-blue>) |
+| Freeze Scarlet/Black | 16 | 2.56 | 0.045 | — | Modified Messenger | NE2 / 4000 grit Abralon® w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/freeze-scarlet-black>) |
+| Freeze Scarlet/Black | 15 | 2.56 | 0.047 | — | Modified Messenger | NE2 / 4000 grit Abralon® w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/freeze-scarlet-black>) |
+| Freeze Scarlet/Black | 14 | 2.56 | 0.049 | — | Modified Messenger | NE2 / 4000 grit Abralon® w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/freeze-scarlet-black>) |
+| Freeze Solid | 16 | 2.56 | 0.045 | — | Modified Messenger | New Era Solid / 2000 Polished | [자료](<https://columbia300.com/products/freeze-solid>) |
+| Freeze Solid | 15 | 2.56 | 0.047 | — | Modified Messenger | New Era Solid / 2000 Polished | [자료](<https://columbia300.com/products/freeze-solid>) |
+| Freeze Solid | 14 | 2.56 | 0.049 | — | Modified Messenger | New Era Solid / 2000 Polished | [자료](<https://columbia300.com/products/freeze-solid>) |
+| Freeze Solid | 13 | 2.53 | 0.055 | — | Modified Messenger | New Era Solid / 2000 Polished | [자료](<https://columbia300.com/products/freeze-solid>) |
+| Freeze Solid | 12 | 2.60 | 0.039 | — | Modified Messenger | New Era Solid / 2000 Polished | [자료](<https://columbia300.com/products/freeze-solid>) |
+| Full Swing | 16 | 2.51 | 0.049 | — | Mass Bias Full Swing Asymmetric / Asymmetrical | Full Tilt 5.0 / 4000 grit Abralon® | [자료](<https://columbia300.com/products/full-swing>) |
+| Full Swing | 15 | 2.50 | 0.056 | — | Mass Bias Full Swing Asymmetric / Asymmetrical | Full Tilt 5.0 / 4000 grit Abralon® | [자료](<https://columbia300.com/products/full-swing>) |
+| Full Swing | 14 | 2.49 | 0.057 | — | Mass Bias Full Swing Asymmetric / Asymmetrical | Full Tilt 5.0 / 4000 grit Abralon® | [자료](<https://columbia300.com/products/full-swing>) |
+| Full Throttle | 16 | 2.484 | 0.050 | — | 2-Piece | Reactive | [자료](<https://columbia300.com/products/full-throttle>) |
 | G-Ball | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Game | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Game Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Game | 16 | 2.519 | 0.047 | — | 2-Piece | TEC / 600 Grit Matte | [자료](<https://columbia300.com/products/game>) |
+| Game Pearl | 16 | 2.480 | 0.051 | — | 2-Piece | Particle Pearl / Polished | [자료](<https://columbia300.com/products/game-pearl>) |
 | Giga Bedlam | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Glow Dot | — | — | — | — | 2-Piece | Polyester / Polished | [자료](<https://columbia300.com/products/glow-dot>) |
+| Gold Dot | — | — | — | — | 3-Piece | Polyester / Polished | [자료](<https://columbia300.com/products/gold-dot>) |
+| Gold Dot Urethane | — | — | — | — | 3-Piece | Urethane / Polished | [자료](<https://columbia300.com/products/gold-dot-urethane>) |
+| Gold Quake | — | — | — | — | 2-Piece | Reactive Pearl / Polished | [자료](<https://columbia300.com/products/gold-quake>) |
+| Gumball | — | — | — | — | 3-Piece | Polyester / Polished | [자료](<https://columbia300.com/products/gumball>) |
 | H-Ball | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| High Speed | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Hyde | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Hyjinx | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Icon | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Icon 2 | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Icon 300 | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| High Speed | 16 | 2.480 | 0.049 | 0.015 | Shifter / Asymmetrical | HK22 - Formula 1 Hybrid / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://columbia300.com/products/high-speed>) |
+| High Speed | 15 | 2.478 | 0.050 | 0.015 | Shifter / Asymmetrical | HK22 - Formula 1 Hybrid / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://columbia300.com/products/high-speed>) |
+| High Speed | 14 | 2.494 | 0.050 | 0.015 | Shifter / Asymmetrical | HK22 - Formula 1 Hybrid / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://columbia300.com/products/high-speed>) |
+| High Speed | 13 | 2.597 | 0.041 | 0.014 | Shifter / Asymmetrical | HK22 - Formula 1 Hybrid / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://columbia300.com/products/high-speed>) |
+| High Speed | 12 | 2.593 | 0.041 | 0.014 | Shifter / Asymmetrical | HK22 - Formula 1 Hybrid / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://columbia300.com/products/high-speed>) |
+| Hyde | 16 | 2.484 | 0.040 | — | 2-Piece | Reactive / Sheen | [자료](<https://columbia300.com/products/hyde-1>) |
+| Hyjinx | 16 | 2.500 | 0.050 | — | 2-Piece | Reactive Pearl | [자료](<https://columbia300.com/products/hyjinx>) |
+| Icon | 16 | 2.544 | 0.038 | — | 2-Piece | Particle / Polished | [자료](<https://columbia300.com/products/icon>) |
+| Icon 2 | 16 | 2.530 | 0.036 | — | 2-Piece | Particle / Polished | [자료](<https://columbia300.com/products/icon-2>) |
+| Icon 300 | 16 | 2.528 | 0.040 | — | 2-Piece | Particle / Matte | [자료](<https://columbia300.com/products/icon-300>) |
 | Icon EQ | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Icon Navy/Purple/Yellow | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Icon Quad | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Icon Red/Black/Silver | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Icon Red/Navy/Gold | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | IGrind Survivor | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Impulse | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Impulse Solid | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Impulse | 16 | 2.51 | 0.042 | — | Impulse | Reflex Hybrid / 500 / 1000 Abralon® Polished W/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/impulse>) |
+| Impulse | 15 | 2.49 | 0.050 | — | Impulse | Reflex Hybrid / 500 / 1000 Abralon® Polished W/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/impulse>) |
+| Impulse | 14 | 2.50 | 0.051 | — | Impulse | Reflex Hybrid / 500 / 1000 Abralon® Polished W/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/impulse>) |
+| Impulse | 13 | 2.53 | 0.055 | — | Impulse | Reflex Hybrid / 500 / 1000 Abralon® Polished W/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/impulse>) |
+| Impulse | 12 | 2.60 | 0.039 | — | Impulse | Reflex Hybrid / 500 / 1000 Abralon® Polished W/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/impulse>) |
+| Impulse Solid | 16 | 2.51 | 0.042 | — | Impulse | Reflex Solid / 500 / 2000 Abralon® | [자료](<https://columbia300.com/products/impulse-solid>) |
+| Impulse Solid | 15 | 2.49 | 0.050 | — | Impulse | Reflex Solid / 500 / 2000 Abralon® | [자료](<https://columbia300.com/products/impulse-solid>) |
+| Impulse Solid | 14 | 2.50 | 0.051 | — | Impulse | Reflex Solid / 500 / 2000 Abralon® | [자료](<https://columbia300.com/products/impulse-solid>) |
+| Impulse Solid | 13 | 2.53 | 0.055 | — | Impulse | Reflex Solid / 500 / 2000 Abralon® | [자료](<https://columbia300.com/products/impulse-solid>) |
+| Impulse Solid | 12 | 2.60 | 0.039 | — | Impulse | Reflex Solid / 500 / 2000 Abralon® | [자료](<https://columbia300.com/products/impulse-solid>) |
 | J-Ball | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Jazz Black/Silver | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Jazz Blue/Green | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Jazz Orange/Yellow | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Jazz Purple/Pink | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Jazz Red/Blue | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Jekyll | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Jinx | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Juke | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Jazz Red/Blue | 16 | 2.64 | 0.035 | — | Jazz | Super-Flex / Polished | [자료](<https://columbia300.com/products/jazz-red-blue>) |
+| Jazz Red/Blue | 15 | 2.64 | 0.042 | — | Jazz | Super-Flex / Polished | [자료](<https://columbia300.com/products/jazz-red-blue>) |
+| Jazz Red/Blue | 14 | 2.66 | 0.045 | — | Jazz | Super-Flex / Polished | [자료](<https://columbia300.com/products/jazz-red-blue>) |
+| Jekyll | 16 | 2.490 | 0.045 | — | 2-Piece | Reactive Pearl / Polished | [자료](<https://columbia300.com/products/jekyll>) |
+| Jinx | 16 | 2.500 | 0.050 | — | 2-Piece | Reactive | [자료](<https://columbia300.com/products/jinx>) |
+| Juke | 16 | 2.52 | 0.048 | — | Modified SD | Bend-It Pearl / 500 / 1000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/juke>) |
+| Juke | 15 | 2.51 | 0.047 | — | Modified SD | Bend-It Pearl / 500 / 1000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/juke>) |
+| Juke | 14 | 2.52 | 0.048 | — | Modified SD | Bend-It Pearl / 500 / 1000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/juke>) |
+| Juke | 13 | 2.53 | 0.055 | — | Modified SD | Bend-It Pearl / 500 / 1000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/juke>) |
+| Juke | 12 | 2.60 | 0.039 | — | Modified SD | Bend-It Pearl / 500 / 1000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/juke>) |
 | K-Ball | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Kaboom | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Kaboom | 16 | 2.535 | 0.041 | — | Detonate | HK22 - Reflex Pearl / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://columbia300.com/products/kaboom>) |
+| Kaboom | 15 | 2.529 | 0.046 | — | Detonate | HK22 - Reflex Pearl / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://columbia300.com/products/kaboom>) |
+| Kaboom | 14 | 2.547 | 0.045 | — | Detonate | HK22 - Reflex Pearl / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://columbia300.com/products/kaboom>) |
+| Kaboom | 13 | 2.582 | 0.042 | — | Detonate | HK22 - Reflex Pearl / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://columbia300.com/products/kaboom>) |
+| Kaboom | 12 | 2.605 | 0.042 | — | Detonate | HK22 - Reflex Pearl / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://columbia300.com/products/kaboom>) |
 | Knock Down | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | L-Ball | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Lane Catcher EX Black | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Lane Catcher EX Navy | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Lane Catcher EX Purple | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Lit | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Limited Chaos | — | — | — | — | 2-Piece | Particle / Matte | [자료](<https://columbia300.com/products/limited-chaos>) |
+| Lit | 16 | 2.49 | 0.045 | — | Lit Asymmetric / Asymmetrical | Reflex XS / 500 / 2000 Abralon® | [자료](<https://columbia300.com/products/lit-1>) |
+| Lit | 15 | 2.47 | 0.052 | — | Lit Asymmetric / Asymmetrical | Reflex XS / 500 / 2000 Abralon® | [자료](<https://columbia300.com/products/lit-1>) |
+| Lit | 14 | 2.52 | 0.046 | — | Lit Asymmetric / Asymmetrical | Reflex XS / 500 / 2000 Abralon® | [자료](<https://columbia300.com/products/lit-1>) |
+| Lit | 13 | 2.53 | 0.055 | — | Lit Asymmetric / Asymmetrical | Reflex XS / 500 / 2000 Abralon® | [자료](<https://columbia300.com/products/lit-1>) |
+| Lit | 12 | 2.60 | 0.039 | — | Lit Asymmetric / Asymmetrical | Reflex XS / 500 / 2000 Abralon® | [자료](<https://columbia300.com/products/lit-1>) |
 | Lit Navy | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Lit Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Lit Pearl | 16 | 2.49 | 0.045 | — | Lit Asymmetric / Asymmetrical | Reflex XS Pearl / 500 / 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://columbia300.com/products/lit-pearl-1>) |
+| Lit Pearl | 15 | 2.47 | 0.052 | — | Lit Asymmetric / Asymmetrical | Reflex XS Pearl / 500 / 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://columbia300.com/products/lit-pearl-1>) |
+| Lit Pearl | 14 | 2.52 | 0.046 | — | Lit Asymmetric / Asymmetrical | Reflex XS Pearl / 500 / 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://columbia300.com/products/lit-pearl-1>) |
+| Lit Pearl | 13 | 2.53 | 0.055 | — | Lit Asymmetric / Asymmetrical | Reflex XS Pearl / 500 / 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://columbia300.com/products/lit-pearl-1>) |
+| Lit Pearl | 12 | 2.60 | 0.039 | — | Lit Asymmetric / Asymmetrical | Reflex XS Pearl / 500 / 1000 Abralon® Polished with Power House Factory Finish Polish | [자료](<https://columbia300.com/products/lit-pearl-1>) |
 | Lit Pearl (Surface Change) | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Lit Polished | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Lit Red/Black/Gold | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Loud Noize | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Mad Antics | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Madness | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Loud Noize | 16 | 2.55 | 0.035 | — | TI Boss II | Pearl New Era Reactive / 4000 Abralon® with Powerhouse Factory Finish | [자료](<https://columbia300.com/products/loud-noize>) |
+| Loud Noize | 15 | 2.56 | 0.040 | — | TI Boss II | Pearl New Era Reactive / 4000 Abralon® with Powerhouse Factory Finish | [자료](<https://columbia300.com/products/loud-noize>) |
+| Loud Noize | 14 | 2.56 | 0.042 | — | TI Boss II | Pearl New Era Reactive / 4000 Abralon® with Powerhouse Factory Finish | [자료](<https://columbia300.com/products/loud-noize>) |
+| Mad Antics | 16 | 2.50 | 0.047 | 0.014 | Hi-Dynamix / Asymmetrical | AR350 Hybrid / 500 / 4000 Abralon® Polished w/ Power House Clean n' Sheen | [자료](<https://columbia300.com/products/mad-antics>) |
+| Mad Antics | 15 | 2.50 | 0.054 | 0.016 | Hi-Dynamix / Asymmetrical | AR350 Hybrid / 500 / 4000 Abralon® Polished w/ Power House Clean n' Sheen | [자료](<https://columbia300.com/products/mad-antics>) |
+| Mad Antics | 14 | 2.51 | 0.052 | 0.016 | Hi-Dynamix / Asymmetrical | AR350 Hybrid / 500 / 4000 Abralon® Polished w/ Power House Clean n' Sheen | [자료](<https://columbia300.com/products/mad-antics>) |
+| Mad Antics | 13 | 2.53 | 0.055 | — | Hi-Dynamix | AR350 Hybrid / 500 / 4000 Abralon® Polished w/ Power House Clean n' Sheen | [자료](<https://columbia300.com/products/mad-antics>) |
+| Mad Antics | 12 | 2.49 | 0.039 | — | Hi-Dynamix | AR350 Hybrid / 500 / 4000 Abralon® Polished w/ Power House Clean n' Sheen | [자료](<https://columbia300.com/products/mad-antics>) |
+| Madness | 16 | 2.508 | 0.041 | 0.011 | Craze / Asymmetrical | HK22 - ERT Pearl / 500, 1000, 1500 Siaair / Crown Factory Compound | [자료](<https://columbia300.com/products/madness>) |
+| Madness | 15 | 2.495 | 0.048 | 0.012 | Craze / Asymmetrical | HK22 - ERT Pearl / 500, 1000, 1500 Siaair / Crown Factory Compound | [자료](<https://columbia300.com/products/madness>) |
+| Madness | 14 | 2.511 | 0.048 | 0.012 | Craze / Asymmetrical | HK22 - ERT Pearl / 500, 1000, 1500 Siaair / Crown Factory Compound | [자료](<https://columbia300.com/products/madness>) |
+| Madness | 13 | 2.597 | 0.041 | 0.014 | Craze / Asymmetrical | HK22 - ERT Pearl / 500, 1000, 1500 Siaair / Crown Factory Compound | [자료](<https://columbia300.com/products/madness>) |
+| Madness | 12 | 2.593 | 0.041 | 0.014 | Craze / Asymmetrical | HK22 - ERT Pearl / 500, 1000, 1500 Siaair / Crown Factory Compound | [자료](<https://columbia300.com/products/madness>) |
 | Mass Chaos | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Mass Eruption | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Mass Eruption | 16 | 2.47 | 0.035 | — | Resurgence Symmetric / Symmetrical | New Era Hybrid / 800 Abranet™, 1000, 2000, 4000 Abralon® | [자료](<https://columbia300.com/products/mass-eruption>) |
+| Mass Eruption | 15 | 2.46 | 0.040 | — | Resurgence Symmetric / Symmetrical | New Era Hybrid / 800 Abranet™, 1000, 2000, 4000 Abralon® | [자료](<https://columbia300.com/products/mass-eruption>) |
+| Mass Eruption | 14 | 2.50 | 0.042 | — | Resurgence Symmetric / Symmetrical | New Era Hybrid / 800 Abranet™, 1000, 2000, 4000 Abralon® | [자료](<https://columbia300.com/products/mass-eruption>) |
+| Mass Eruption | 13 | 2.53 | 0.055 | — | Resurgence Symmetric / Symmetrical | New Era Hybrid / 800 Abranet™, 1000, 2000, 4000 Abralon® | [자료](<https://columbia300.com/products/mass-eruption>) |
+| Mass Eruption | 12 | 2.49 | 0.039 | — | Resurgence Symmetric / Symmetrical | New Era Hybrid / 800 Abranet™, 1000, 2000, 4000 Abralon® | [자료](<https://columbia300.com/products/mass-eruption>) |
 | Max Antics | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Max Speed | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Maximum Chaos | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Melt Down | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Melt Down | 16 | 2.52 | 0.046 | 0.004 | SD Medium RG / Asymmetrical | Bring-It MAX / 500 / 2000 Abralon® | [자료](<https://columbia300.com/products/melt-down>) |
+| Melt Down | 15 | 2.51 | 0.053 | 0.004 | SD Medium RG / Asymmetrical | Bring-It MAX / 500 / 2000 Abralon® | [자료](<https://columbia300.com/products/melt-down>) |
+| Melt Down | 14 | 2.51 | 0.053 | 0.005 | SD Medium RG / Asymmetrical | Bring-It MAX / 500 / 2000 Abralon® | [자료](<https://columbia300.com/products/melt-down>) |
+| Melt Down | 13 | 2.53 | 0.055 | — | SD Medium RG | Bring-It MAX / 500 / 2000 Abralon® | [자료](<https://columbia300.com/products/melt-down>) |
+| Melt Down | 12 | 2.60 | 0.039 | — | SD Medium RG | Bring-It MAX / 500 / 2000 Abralon® | [자료](<https://columbia300.com/products/melt-down>) |
 | Messenger | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Messenger - Black | — | — | — | — | 2-Piece | Urethane / 600 Grit Matte | [자료](<https://columbia300.com/products/messenger-black>) |
+| Messenger - Blue | 16 | 2.577 | 0.047 | — | 2-Piece | Super Flex Reactive / 600 Grit Matte | [자료](<https://columbia300.com/products/messenger-blue>) |
+| Messenger - Cherry | 16 | 2.577 | 0.047 | — | 2-Piece | Reactive Holo-Flex / Polished | [자료](<https://columbia300.com/products/messenger-cherry>) |
+| Messenger - Green | — | — | — | — | 2-Piece | Reactive / 600 Grit Matte | [자료](<https://columbia300.com/products/messenger-green>) |
+| Messenger - Orange Flame | — | — | — | — | 2-Piece | Reactive Pearl / Polished | [자료](<https://columbia300.com/products/messenger-orange-flame>) |
 | Messenger Black Solid | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Messenger Black/Gold | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Messenger Cherry Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Messenger Nautical Blue | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Messenger Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Messenger Pink/Purple | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Messenger PowerCOR Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Messenger PowerCOR Pearl | 16 | 2.524 | 0.040 | — | Messenger PowerCOR | HK22 - Reflex Pearl / 500, 1000, 2000 Siaair / Factory Compound | [자료](<https://columbia300.com/products/messenger-powercor-pearl>) |
+| Messenger PowerCOR Pearl | 15 | 2.515 | 0.040 | — | Messenger PowerCOR | HK22 - Reflex Pearl / 500, 1000, 2000 Siaair / Factory Compound | [자료](<https://columbia300.com/products/messenger-powercor-pearl>) |
+| Messenger PowerCOR Pearl | 14 | 2.531 | 0.040 | — | Messenger PowerCOR | HK22 - Reflex Pearl / 500, 1000, 2000 Siaair / Factory Compound | [자료](<https://columbia300.com/products/messenger-powercor-pearl>) |
+| Messenger PowerCOR Pearl | 13 | 2.582 | 0.042 | — | Messenger PowerCOR | HK22 - Reflex Pearl / 500, 1000, 2000 Siaair / Factory Compound | [자료](<https://columbia300.com/products/messenger-powercor-pearl>) |
+| Messenger PowerCOR Pearl | 12 | 2.605 | 0.042 | — | Messenger PowerCOR | HK22 - Reflex Pearl / 500, 1000, 2000 Siaair / Factory Compound | [자료](<https://columbia300.com/products/messenger-powercor-pearl>) |
+| Messenger PowerCOR Pearl | 11 | 2.769 | 0.002 | — | Messenger PowerCOR | HK22 - Reflex Pearl / 500, 1000, 2000 Siaair / Factory Compound | [자료](<https://columbia300.com/products/messenger-powercor-pearl>) |
+| Messenger PowerCOR Pearl | 10 | 2.800 | 0.002 | — | Messenger PowerCOR | HK22 - Reflex Pearl / 500, 1000, 2000 Siaair / Factory Compound | [자료](<https://columbia300.com/products/messenger-powercor-pearl>) |
 | Messenger PowerCOR Pearl Black-Gold | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Messenger PowerCOR Solid | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| MESSENGER POWERCOR PEARL Original | 16 | 2.524 | 0.040 | — | Messenger PowerCOR | Reflex Pearl / 500, 1000, 2000 Siaair / Crown Factory Compound | [자료](<https://columbia300.com/products/messenger-powercor-pearl-original>) |
+| MESSENGER POWERCOR PEARL Original | 15 | 2.515 | 0.040 | — | Messenger PowerCOR | Reflex Pearl / 500, 1000, 2000 Siaair / Crown Factory Compound | [자료](<https://columbia300.com/products/messenger-powercor-pearl-original>) |
+| MESSENGER POWERCOR PEARL Original | 14 | 2.531 | 0.040 | — | Messenger PowerCOR | Reflex Pearl / 500, 1000, 2000 Siaair / Crown Factory Compound | [자료](<https://columbia300.com/products/messenger-powercor-pearl-original>) |
+| MESSENGER POWERCOR PEARL Original | 13 | 2.582 | 0.042 | — | Messenger PowerCOR | Reflex Pearl / 500, 1000, 2000 Siaair / Crown Factory Compound | [자료](<https://columbia300.com/products/messenger-powercor-pearl-original>) |
+| MESSENGER POWERCOR PEARL Original | 12 | 2.605 | 0.042 | — | Messenger PowerCOR | Reflex Pearl / 500, 1000, 2000 Siaair / Crown Factory Compound | [자료](<https://columbia300.com/products/messenger-powercor-pearl-original>) |
+| MESSENGER POWERCOR PEARL Original | 11 | 2.769 | 0.002 | — | Messenger PowerCOR | Reflex Pearl / 500, 1000, 2000 Siaair / Crown Factory Compound | [자료](<https://columbia300.com/products/messenger-powercor-pearl-original>) |
+| MESSENGER POWERCOR PEARL Original | 10 | 2.800 | 0.002 | — | Messenger PowerCOR | Reflex Pearl / 500, 1000, 2000 Siaair / Crown Factory Compound | [자료](<https://columbia300.com/products/messenger-powercor-pearl-original>) |
+| Messenger PowerCOR Solid | 16 | 2.524 | 0.040 | — | Messenger PowerCOR | Reflex Solid / 500, 1500, 3000 Siaair Micro Pad | [자료](<https://columbia300.com/products/messenger-powercor-solid>) |
+| Messenger PowerCOR Solid | 15 | 2.515 | 0.040 | — | Messenger PowerCOR | Reflex Solid / 500, 1500, 3000 Siaair Micro Pad | [자료](<https://columbia300.com/products/messenger-powercor-solid>) |
+| Messenger PowerCOR Solid | 14 | 2.531 | 0.040 | — | Messenger PowerCOR | Reflex Solid / 500, 1500, 3000 Siaair Micro Pad | [자료](<https://columbia300.com/products/messenger-powercor-solid>) |
+| Messenger PowerCOR Solid | 13 | 2.582 | 0.042 | — | Messenger PowerCOR | Reflex Solid / 500, 1500, 3000 Siaair Micro Pad | [자료](<https://columbia300.com/products/messenger-powercor-solid>) |
+| Messenger PowerCOR Solid | 12 | 2.605 | 0.042 | — | Messenger PowerCOR | Reflex Solid / 500, 1500, 3000 Siaair Micro Pad | [자료](<https://columbia300.com/products/messenger-powercor-solid>) |
+| Messenger PowerCOR Solid | 11 | 2.769 | 0.002 | — | Messenger PowerCOR | Reflex Solid / 500, 1500, 3000 Siaair Micro Pad | [자료](<https://columbia300.com/products/messenger-powercor-solid>) |
+| Messenger PowerCOR Solid | 10 | 2.800 | 0.002 | — | Messenger PowerCOR | Reflex Solid / 500, 1500, 3000 Siaair Micro Pad | [자료](<https://columbia300.com/products/messenger-powercor-solid>) |
 | Messenger Red/Black | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Messenger TEC | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Messenger Ti Low RG | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Messenger Ti Traction | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Messenger TEC | 16 | 2.547 | 0.042 | — | 2-Piece | TEC Particle / 600 Grit Matte | [자료](<https://columbia300.com/products/messenger-tec>) |
+| Messenger Ti Low RG | 16 | 2.479 | 0.049 | — | 2-Piece | Reactive / Polished | [자료](<https://columbia300.com/products/messenger-ti-low-rg>) |
+| Messenger Ti Traction | 16 | 2.509 | 0.050 | — | 2-Piece | Reactive / Matte | [자료](<https://columbia300.com/products/messenger-ti-traction>) |
 | Messenger Ti Tungsten/C | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Messenger Titanium | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Messenger Titanium Blue/Silver/Purple | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Messenger Titanium Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Momentum | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Mica Beast | — | — | — | — | 2-Piece | Reactive / Matte | [자료](<https://columbia300.com/products/mica-beast>) |
+| Mica Beast Pearl | — | — | — | — | 2-Piece | Reactive Pearl / Polished | [자료](<https://columbia300.com/products/mica-beast-pearl>) |
+| Momentum | 16 | 2.47 | 0.040 | — | Resurgence Asymmetric / Asymmetrical | NE2MaXX / 2000 Abralon® | [자료](<https://columbia300.com/products/momentum>) |
+| Momentum | 15 | 2.46 | 0.043 | — | Resurgence Asymmetric / Asymmetrical | NE2MaXX / 2000 Abralon® | [자료](<https://columbia300.com/products/momentum>) |
+| Momentum | 14 | 2.50 | 0.038 | — | Resurgence Asymmetric / Asymmetrical | NE2MaXX / 2000 Abralon® | [자료](<https://columbia300.com/products/momentum>) |
 | Momentum Black/Orange | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Momentum Black/Orange/Green | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Momentum Black/Red/Gold | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
@@ -2364,39 +2699,116 @@
 | Momentum HyperShock Red | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Momentum Multi | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Momentum Red | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Momentum Swing | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Momentum Swing | 16 | 2.47 | 0.040 | — | Resurgence Asymmetric / Asymmetrical | NE2MaXX / 2000 Abralon® | [자료](<https://columbia300.com/products/momentum-swing>) |
+| Momentum Swing | 15 | 2.46 | 0.043 | — | Resurgence Asymmetric / Asymmetrical | NE2MaXX / 2000 Abralon® | [자료](<https://columbia300.com/products/momentum-swing>) |
+| Momentum Swing | 14 | 2.50 | 0.038 | — | Resurgence Asymmetric / Asymmetrical | NE2MaXX / 2000 Abralon® | [자료](<https://columbia300.com/products/momentum-swing>) |
 | Momentum Swing 300 | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Momentum Swing SE | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Momentum Tour | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Momentum Unstoppable | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Movement Mugen | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Movement Mugen Black | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| N'S@ne Antics | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| N'S@ne Antics | 16 | 2.51 | 0.039 | 0.014 | Hi-Dynamix II / Asymmetrical | AR300 Solid / 500, 1000, 2000, 4000 Abralon® with Clean N' Sheen | [자료](<https://columbia300.com/products/ns-ne-antics>) |
+| N'S@ne Antics | 15 | 2.50 | 0.042 | 0.016 | Hi-Dynamix II / Asymmetrical | AR300 Solid / 500, 1000, 2000, 4000 Abralon® with Clean N' Sheen | [자료](<https://columbia300.com/products/ns-ne-antics>) |
+| N'S@ne Antics | 14 | 2.51 | 0.042 | 0.017 | Hi-Dynamix II / Asymmetrical | AR300 Solid / 500, 1000, 2000, 4000 Abralon® with Clean N' Sheen | [자료](<https://columbia300.com/products/ns-ne-antics>) |
+| N'S@ne Antics | 13 | 2.53 | 0.055 | — | Hi-Dynamix II | AR300 Solid / 500, 1000, 2000, 4000 Abralon® with Clean N' Sheen | [자료](<https://columbia300.com/products/ns-ne-antics>) |
+| N'S@ne Antics | 12 | 2.60 | 0.039 | — | Hi-Dynamix II | AR300 Solid / 500, 1000, 2000, 4000 Abralon® with Clean N' Sheen | [자료](<https://columbia300.com/products/ns-ne-antics>) |
 | Natural Swing | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Natural Swing 600 | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Nebraska | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | New Gen Purple/Red/White | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | New Gen Red | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Next Gen | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Nitrous Black Cherry/Yellow/Blue | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Nitrous Black/Blue/Bronze | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Nitrous Purple/Blue/Silver | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Nitrous Purple/Pink | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Nitrous Red/Gold | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Nitrous Red/Silver | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Nitrous Red/Smoke/White | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Nitrous Silver/Black | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Nitrous Black Cherry/Yellow/Blue | 16 | 2.55 | 0.030 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-black-cherry-yellow-blue>) |
+| Nitrous Black Cherry/Yellow/Blue | 15 | 2.55 | 0.033 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-black-cherry-yellow-blue>) |
+| Nitrous Black Cherry/Yellow/Blue | 14 | 2.58 | 0.031 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-black-cherry-yellow-blue>) |
+| Nitrous Black Cherry/Yellow/Blue | 13 | 2.60 | 0.030 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-black-cherry-yellow-blue>) |
+| Nitrous Black Cherry/Yellow/Blue | 12 | 2.63 | 0.030 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-black-cherry-yellow-blue>) |
+| Nitrous Black Cherry/Yellow/Blue | 11 | 2.69 | 0.020 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-black-cherry-yellow-blue>) |
+| Nitrous Black Cherry/Yellow/Blue | 10 | 2.75 | 0.017 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-black-cherry-yellow-blue>) |
+| Nitrous Black/Blue/Bronze | 16 | 2.55 | 0.030 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/Powerhouse Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-black-blue-bronze>) |
+| Nitrous Black/Blue/Bronze | 15 | 2.55 | 0.033 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/Powerhouse Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-black-blue-bronze>) |
+| Nitrous Black/Blue/Bronze | 14 | 2.58 | 0.031 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/Powerhouse Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-black-blue-bronze>) |
+| Nitrous Black/Blue/Bronze | 13 | 2.60 | 0.030 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/Powerhouse Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-black-blue-bronze>) |
+| Nitrous Black/Blue/Bronze | 12 | 2.63 | 0.030 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/Powerhouse Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-black-blue-bronze>) |
+| Nitrous Black/Blue/Bronze | 11 | 2.69 | 0.020 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/Powerhouse Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-black-blue-bronze>) |
+| Nitrous Black/Blue/Bronze | 10 | 2.75 | 0.017 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/Powerhouse Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-black-blue-bronze>) |
+| Nitrous Purple/Blue/Silver | 16 | 2.55 | 0.030 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-purple-blue-silver>) |
+| Nitrous Purple/Blue/Silver | 15 | 2.55 | 0.030 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-purple-blue-silver>) |
+| Nitrous Purple/Blue/Silver | 14 | 2.58 | 0.031 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-purple-blue-silver>) |
+| Nitrous Purple/Blue/Silver | 13 | 2.60 | 0.030 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-purple-blue-silver>) |
+| Nitrous Purple/Blue/Silver | 12 | 2.63 | 0.030 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-purple-blue-silver>) |
+| Nitrous Purple/Blue/Silver | 11 | 2.69 | 0.020 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-purple-blue-silver>) |
+| Nitrous Purple/Blue/Silver | 10 | 2.75 | 0.017 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-purple-blue-silver>) |
+| Nitrous Purple/Pink | 16 | 2.55 | 0.030 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-purple-pink>) |
+| Nitrous Purple/Pink | 15 | 2.55 | 0.033 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-purple-pink>) |
+| Nitrous Purple/Pink | 14 | 2.58 | 0.031 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-purple-pink>) |
+| Nitrous Purple/Pink | 13 | 2.60 | 0.030 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-purple-pink>) |
+| Nitrous Purple/Pink | 12 | 2.63 | 0.030 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-purple-pink>) |
+| Nitrous Purple/Pink | 11 | 2.69 | 0.020 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-purple-pink>) |
+| Nitrous Purple/Pink | 10 | 2.75 | 0.017 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-purple-pink>) |
+| Nitrous Red/Gold | 16 | 2.55 | 0.030 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-red-gold>) |
+| Nitrous Red/Gold | 15 | 2.55 | 0.033 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-red-gold>) |
+| Nitrous Red/Gold | 14 | 2.58 | 0.031 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-red-gold>) |
+| Nitrous Red/Gold | 13 | 2.60 | 0.030 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-red-gold>) |
+| Nitrous Red/Gold | 12 | 2.63 | 0.030 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-red-gold>) |
+| Nitrous Red/Gold | 11 | 2.69 | 0.020 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-red-gold>) |
+| Nitrous Red/Gold | 10 | 2.75 | 0.017 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-red-gold>) |
+| Nitrous Red/Silver | 16 | 2.55 | 0.030 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-red-silver>) |
+| Nitrous Red/Silver | 15 | 2.55 | 0.033 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-red-silver>) |
+| Nitrous Red/Silver | 14 | 2.58 | 0.031 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-red-silver>) |
+| Nitrous Red/Silver | 13 | 2.60 | 0.030 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-red-silver>) |
+| Nitrous Red/Silver | 12 | 2.63 | 0.030 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-red-silver>) |
+| Nitrous Red/Silver | 11 | 2.69 | 0.020 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-red-silver>) |
+| Nitrous Red/Silver | 10 | 2.75 | 0.017 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-red-silver>) |
+| Nitrous Red/Smoke/White | 16 | 2.55 | 0.030 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-red-smoke-white>) |
+| Nitrous Red/Smoke/White | 15 | 2.55 | 0.033 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-red-smoke-white>) |
+| Nitrous Red/Smoke/White | 14 | 2.58 | 0.031 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-red-smoke-white>) |
+| Nitrous Red/Smoke/White | 13 | 2.60 | 0.030 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-red-smoke-white>) |
+| Nitrous Red/Smoke/White | 12 | 2.63 | 0.030 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-red-smoke-white>) |
+| Nitrous Red/Smoke/White | 11 | 2.69 | 0.020 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-red-smoke-white>) |
+| Nitrous Silver/Black | 16 | 2.55 | 0.030 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-silver-black>) |
+| Nitrous Silver/Black | 15 | 2.55 | 0.033 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-silver-black>) |
+| Nitrous Silver/Black | 14 | 2.58 | 0.031 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-silver-black>) |
+| Nitrous Silver/Black | 13 | 2.60 | 0.030 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-silver-black>) |
+| Nitrous Silver/Black | 12 | 2.63 | 0.030 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-silver-black>) |
+| Nitrous Silver/Black | 11 | 2.69 | 0.020 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-silver-black>) |
+| Nitrous Silver/Black | 10 | 2.75 | 0.017 | — | Nitrous | Boost/R / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/nitrous-silver-black>) |
 | No Rival | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Noize | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Oath | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Omen | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Outburst | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Outlook | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Outlook Solid | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Noize | 16 | 2.55 | 0.035 | — | Ti Boss | New Era / 1000 Abralon® | [자료](<https://columbia300.com/products/noize>) |
+| Noize | 15 | 2.56 | 0.040 | — | Ti Boss | New Era / 1000 Abralon® | [자료](<https://columbia300.com/products/noize>) |
+| Noize | 14 | 2.56 | 0.042 | — | Ti Boss | New Era / 1000 Abralon® | [자료](<https://columbia300.com/products/noize>) |
+| Oath | 16 | 2.48 | 0.047 | — | Capsule core with Magnetite | Bend It Pearl / 500, 500, 4000, 4000 Abralon® | [자료](<https://columbia300.com/products/oath>) |
+| Oath | 15 | 2.47 | 0.054 | — | Capsule core with Magnetite | Bend It Pearl / 500, 500, 4000, 4000 Abralon® | [자료](<https://columbia300.com/products/oath>) |
+| Oath | 14 | 2.49 | 0.056 | — | Capsule core with Magnetite | Bend It Pearl / 500, 500, 4000, 4000 Abralon® | [자료](<https://columbia300.com/products/oath>) |
+| Oath | 13 | 2.53 | 0.055 | — | Capsule core with Magnetite | Bend It Pearl / 500, 500, 4000, 4000 Abralon® | [자료](<https://columbia300.com/products/oath>) |
+| Oath | 12 | 2.49 | 0.039 | — | Capsule core with Magnetite | Bend It Pearl / 500, 500, 4000, 4000 Abralon® | [자료](<https://columbia300.com/products/oath>) |
+| Omen | 16 | 2.48 | 0.047 | — | Capsule core with Magnetite | Bend It Pearl / 500, 500, 4000, 4000 Abralon® | [자료](<https://columbia300.com/products/omen>) |
+| Omen | 15 | 2.47 | 0.054 | — | Capsule core with Magnetite | Bend It Pearl / 500, 500, 4000, 4000 Abralon® | [자료](<https://columbia300.com/products/omen>) |
+| Omen | 14 | 2.49 | 0.056 | — | Capsule core with Magnetite | Bend It Pearl / 500, 500, 4000, 4000 Abralon® | [자료](<https://columbia300.com/products/omen>) |
+| Omen | 13 | 2.53 | 0.055 | — | Capsule core with Magnetite | Bend It Pearl / 500, 500, 4000, 4000 Abralon® | [자료](<https://columbia300.com/products/omen>) |
+| Omen | 12 | 2.49 | 0.039 | — | Capsule core with Magnetite | Bend It Pearl / 500, 500, 4000, 4000 Abralon® | [자료](<https://columbia300.com/products/omen>) |
+| Outburst | 16 | 2.47 | 0.040 | — | Resurgence Symmetric / Symmetrical | New Era Reactive Plus™ / 800, 800, 1000, 1000 ABRALON® | [자료](<https://columbia300.com/products/outburst>) |
+| Outburst | 15 | 2.46 | 0.043 | — | Resurgence Symmetric / Symmetrical | New Era Reactive Plus™ / 800, 800, 1000, 1000 ABRALON® | [자료](<https://columbia300.com/products/outburst>) |
+| Outburst | 14 | 2.50 | 0.038 | — | Resurgence Symmetric / Symmetrical | New Era Reactive Plus™ / 800, 800, 1000, 1000 ABRALON® | [자료](<https://columbia300.com/products/outburst>) |
+| Outlook | 16 | 2.541 | 0.043 | — | Outlook | Exciter Max / 500, 1000, 3000 Siaair / Factory Compound | [자료](<https://columbia300.com/products/outlook™>) |
+| Outlook | 15 | 2.533 | 0.047 | — | Outlook | Exciter Max / 500, 1000, 3000 Siaair / Factory Compound | [자료](<https://columbia300.com/products/outlook™>) |
+| Outlook | 14 | 2.550 | 0.047 | — | Outlook | Exciter Max / 500, 1000, 3000 Siaair / Factory Compound | [자료](<https://columbia300.com/products/outlook™>) |
+| Outlook | 13 | 2.582 | 0.042 | — | Outlook | Exciter Max / 500, 1000, 3000 Siaair / Factory Compound | [자료](<https://columbia300.com/products/outlook™>) |
+| Outlook | 12 | 2.605 | 0.042 | — | Outlook | Exciter Max / 500, 1000, 3000 Siaair / Factory Compound | [자료](<https://columbia300.com/products/outlook™>) |
+| Outlook Solid | 16 | 2.541 | 0.043 | — | Outlook | Exciter Max Solid / 500, 1000, 2000 Siaair Micro Pad | [자료](<https://columbia300.com/products/outlook-solid>) |
+| Outlook Solid | 15 | 2.533 | 0.047 | — | Outlook | Exciter Max Solid / 500, 1000, 2000 Siaair Micro Pad | [자료](<https://columbia300.com/products/outlook-solid>) |
+| Outlook Solid | 14 | 2.550 | 0.047 | — | Outlook | Exciter Max Solid / 500, 1000, 2000 Siaair Micro Pad | [자료](<https://columbia300.com/products/outlook-solid>) |
+| Outlook Solid | 13 | 2.582 | 0.042 | — | Outlook | Exciter Max Solid / 500, 1000, 2000 Siaair Micro Pad | [자료](<https://columbia300.com/products/outlook-solid>) |
+| Outlook Solid | 12 | 2.605 | 0.042 | — | Outlook | Exciter Max Solid / 500, 1000, 2000 Siaair Micro Pad | [자료](<https://columbia300.com/products/outlook-solid>) |
 | Outrage | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Overdrive | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Perfect Rival | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Overdrive | 16 | 2.540 | 0.035 | — | 2-Piece Asymmetrical / Asymmetrical | Ultra Smooth | [자료](<https://columbia300.com/products/over-drive>) |
+| Panic | 16 | 2.534 | 0.025 | — | 2-Piece | Reactive Pearl / 600 Grit Matte | [자료](<https://columbia300.com/products/panic>) |
+| Perfect Rival | 16 | 2.49 | 0.040 | — | Spinner | Perfect 300 / 4000 Abralon® | [자료](<https://columbia300.com/products/perfect-rival>) |
+| Perfect Rival | 15 | 2.47 | 0.045 | — | Spinner | Perfect 300 / 4000 Abralon® | [자료](<https://columbia300.com/products/perfect-rival>) |
+| Perfect Rival | 14 | 2.52 | 0.047 | — | Spinner | Perfect 300 / 4000 Abralon® | [자료](<https://columbia300.com/products/perfect-rival>) |
 | Perfect Swing | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Pink Beast Special Edition | — | — | — | — | 2-Piece | Reactive / Sanded | [자료](<https://columbia300.com/products/pink-beast-se>) |
 | Piranha | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Piranha Black/Violet/Turquoise | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Piranha Blue/Purple/Black | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
@@ -2409,24 +2821,46 @@
 | Piranha PowerCOR | 14 | 2.533 | 0.055 | — | Piranha PowerCOR / Symmetrical | HK22 - ERT+ Solid / 500, 2000 Siaair Micro Pad | [자료](<https://brunswickbowling.de/media/pdf/f0/eb/72/Piranha_PowerCOR_Ball_Talker_0923-31_INT.pdf>) |
 | Piranha PowerCOR | 13 | 2.582 | 0.042 | — | Piranha PowerCOR / Symmetrical | HK22 - ERT+ Solid / 500, 2000 Siaair Micro Pad | [자료](<https://brunswickbowling.de/media/pdf/f0/eb/72/Piranha_PowerCOR_Ball_Talker_0923-31_INT.pdf>) |
 | Piranha PowerCOR | 12 | 2.605 | 0.042 | — | Piranha PowerCOR / Symmetrical | HK22 - ERT+ Solid / 500, 2000 Siaair Micro Pad | [자료](<https://brunswickbowling.de/media/pdf/f0/eb/72/Piranha_PowerCOR_Ball_Talker_0923-31_INT.pdf>) |
-| Piranha PowerCOR Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Piranha PowerCOR Pearl | 16 | 2.527 | 0.048 | — | Piranha PowerCOR | HK22 - ERT+ Pearl / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://columbia300.com/products/piranha-powercor-pearl>) |
+| Piranha PowerCOR Pearl | 15 | 2.518 | 0.055 | — | Piranha PowerCOR | HK22 - ERT+ Pearl / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://columbia300.com/products/piranha-powercor-pearl>) |
+| Piranha PowerCOR Pearl | 14 | 2.533 | 0.055 | — | Piranha PowerCOR | HK22 - ERT+ Pearl / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://columbia300.com/products/piranha-powercor-pearl>) |
+| Piranha PowerCOR Pearl | 13 | 2.582 | 0.042 | — | Piranha PowerCOR | HK22 - ERT+ Pearl / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://columbia300.com/products/piranha-powercor-pearl>) |
+| Piranha PowerCOR Pearl | 12 | 2.605 | 0.042 | — | Piranha PowerCOR | HK22 - ERT+ Pearl / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://columbia300.com/products/piranha-powercor-pearl>) |
 | Piranha Red/Smoke/White | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Piranha Retro | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Piranha Solid | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Piranha Retro | 16 | 2.525 | 0.024 | — | 2-Piece | Reactive / Matte | [자료](<https://columbia300.com/products/piranha-c>) |
+| Piranha Solid | 16 | 2.562 | 0.036 | — | Piranha | Hyperflex Solid / 500, 1500 Siaair Micro Pad | [자료](<https://columbia300.com/products/piranha-solid>) |
+| Piranha Solid | 15 | 2.554 | 0.043 | — | Piranha | Hyperflex Solid / 500, 1500 Siaair Micro Pad | [자료](<https://columbia300.com/products/piranha-solid>) |
+| Piranha Solid | 14 | 2.570 | 0.043 | — | Piranha | Hyperflex Solid / 500, 1500 Siaair Micro Pad | [자료](<https://columbia300.com/products/piranha-solid>) |
+| Piranha Solid | 13 | 2.582 | 0.042 | — | Piranha | Hyperflex Solid / 500, 1500 Siaair Micro Pad | [자료](<https://columbia300.com/products/piranha-solid>) |
+| Piranha Solid | 12 | 2.605 | 0.042 | — | Piranha | Hyperflex Solid / 500, 1500 Siaair Micro Pad | [자료](<https://columbia300.com/products/piranha-solid>) |
+| Piranha/C | — | — | — | — | 2-Piece | Reactive / Matte | [자료](<https://columbia300.com/products/piranha-c-1>) |
 | Piranha/C Blue | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Piranha/C Jade Green Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Pit Boss | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Piranha/C Pearl | — | — | — | — | 2-Piece | Reactive / Polished | [자료](<https://columbia300.com/products/piranha-c-pearl>) |
+| Pit Boss | 16 | 2.499 | 0.047 | — | 2-Piece | Reactive / Polished | [자료](<https://columbia300.com/products/pit-boss>) |
 | Planet Side | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Play Antics | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Plus Antics | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Plus Swing | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Power Drive | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Power Drive Sanded | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Power Surge | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Power Swing | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Power Torq | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Polyester Beast | — | — | — | — | 3-Piece | Polyester / Polished | [자료](<https://columbia300.com/products/polyester-beast>) |
+| Power Drive | 16 | 2.500 | 0.054 | — | 2-Piece | Vaccine / Polished | [자료](<https://columbia300.com/products/power-drive>) |
+| Power Drive Sanded | 16 | 2.482 | 0.053 | — | 2-Piece Asymmetrical / Asymmetrical | Particle / 1200 Grit | [자료](<https://columbia300.com/products/power-drive-sanded>) |
+| Power Surge | 16 | 2.525 | 0.045 | — | 2-Piece | Reactive / Matte | [자료](<https://columbia300.com/products/power-surge-1>) |
+| Power Swing | 16 | 2.51 | 0.049 | — | TriRib | NE2MAXX / 4000 Abralon® | [자료](<https://columbia300.com/products/power-surge>) |
+| Power Swing | 15 | 2.51 | 0.051 | — | TriRib | NE2MAXX / 4000 Abralon® | [자료](<https://columbia300.com/products/power-surge>) |
+| Power Swing | 14 | 2.52 | 0.053 | — | TriRib | NE2MAXX / 4000 Abralon® | [자료](<https://columbia300.com/products/power-surge>) |
+| Power Torq | 16 | 2.503 | 0.046 | — | Torq | ERT Solid / 500, 2000 Siaair Micro Pad | [자료](<https://columbia300.com/products/power-torq>) |
+| Power Torq | 15 | 2.489 | 0.054 | — | Torq | ERT Solid / 500, 2000 Siaair Micro Pad | [자료](<https://columbia300.com/products/power-torq>) |
+| Power Torq | 14 | 2.514 | 0.054 | — | Torq | ERT Solid / 500, 2000 Siaair Micro Pad | [자료](<https://columbia300.com/products/power-torq>) |
+| Power Torq | 13 | 2.582 | 0.042 | — | Torq | ERT Solid / 500, 2000 Siaair Micro Pad | [자료](<https://columbia300.com/products/power-torq>) |
+| Power Torq | 12 | 2.605 | 0.042 | — | Torq | ERT Solid / 500, 2000 Siaair Micro Pad | [자료](<https://columbia300.com/products/power-torq>) |
 | Power Torq Jet Black | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Power Torq Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Power Torq Original | — | — | — | — | 2-Piece | Reactive / Matte | [자료](<https://columbia300.com/products/power-torq-original>) |
+| Power Torq Pearl | 16 | 2.503 | 0.046 | — | Torq | ERT Pearl / 500, 1000, 1500 Siaair / Crown Factory Compound | [자료](<https://columbia300.com/products/power-torq-pearl>) |
+| Power Torq Pearl | 15 | 2.489 | 0.054 | — | Torq | ERT Pearl / 500, 1000, 1500 Siaair / Crown Factory Compound | [자료](<https://columbia300.com/products/power-torq-pearl>) |
+| Power Torq Pearl | 14 | 2.514 | 0.054 | — | Torq | ERT Pearl / 500, 1000, 1500 Siaair / Crown Factory Compound | [자료](<https://columbia300.com/products/power-torq-pearl>) |
+| Power Torq Pearl | 13 | 2.582 | 0.042 | — | Torq | ERT Pearl / 500, 1000, 1500 Siaair / Crown Factory Compound | [자료](<https://columbia300.com/products/power-torq-pearl>) |
+| Power Torq Pearl | 12 | 2.605 | 0.042 | — | Torq | ERT Pearl / 500, 1000, 1500 Siaair / Crown Factory Compound | [자료](<https://columbia300.com/products/power-torq-pearl>) |
 | Premium Swing | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Pride | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Pride Black/Silver/Red | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
@@ -2434,38 +2868,71 @@
 | Primal Rage | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Pro Hook | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Pro Hook Extreme | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Pulse | 16 | 2.481 | 0.039 | — | Pulse PowerCOR | HK22 - Hyperflex / 500, 1500 Siaair Micro Pad | [자료](<https://columbia300.com/products/pulse>) |
+| Pulse | 15 | 2.468 | 0.045 | — | Pulse PowerCOR | HK22 - Hyperflex / 500, 1500 Siaair Micro Pad | [자료](<https://columbia300.com/products/pulse>) |
+| Pulse | 14 | 2.481 | 0.045 | — | Pulse PowerCOR | HK22 - Hyperflex / 500, 1500 Siaair Micro Pad | [자료](<https://columbia300.com/products/pulse>) |
+| Pulse | 13 | 2.582 | 0.042 | — | Pulse PowerCOR | HK22 - Hyperflex / 500, 1500 Siaair Micro Pad | [자료](<https://columbia300.com/products/pulse>) |
+| Pulse | 12 | 2.605 | 0.042 | — | Pulse PowerCOR | HK22 - Hyperflex / 500, 1500 Siaair Micro Pad | [자료](<https://columbia300.com/products/pulse>) |
 | Pulse (2025) | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Pulse - Clear Pin | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Pulse - Original | — | — | — | — | 2-Piece | Reactive / Matte | [자료](<https://columbia300.com/products/pulse-original>) |
+| Pulse - Remake | — | — | — | — | 2-Piece | Super Flex Reactive / 600 Grit Matte | [자료](<https://columbia300.com/products/pulse-remake>) |
 | Pulse - White Pin | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Pulse Blue Black Gold | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Pulse Hybrid | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Pulse Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Pulse Scarlet (Red)/Black | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Pure Madness | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Pure Physics | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Pure Swing | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Pure Madness | 16 | 2.508 | 0.041 | 0.011 | Craze / Asymmetrical | HK22 - ERT Solid / 500, 2000 Siaair Micro Pad | [자료](<https://columbia300.com/products/pure-madness>) |
+| Pure Madness | 15 | 2.495 | 0.048 | 0.012 | Craze / Asymmetrical | HK22 - ERT Solid / 500, 2000 Siaair Micro Pad | [자료](<https://columbia300.com/products/pure-madness>) |
+| Pure Madness | 14 | 2.511 | 0.048 | 0.012 | Craze / Asymmetrical | HK22 - ERT Solid / 500, 2000 Siaair Micro Pad | [자료](<https://columbia300.com/products/pure-madness>) |
+| Pure Madness | 13 | 2.597 | 0.041 | 0.014 | Craze / Asymmetrical | HK22 - ERT Solid / 500, 2000 Siaair Micro Pad | [자료](<https://columbia300.com/products/pure-madness>) |
+| Pure Madness | 12 | 2.593 | 0.041 | 0.014 | Craze / Asymmetrical | HK22 - ERT Solid / 500, 2000 Siaair Micro Pad | [자료](<https://columbia300.com/products/pure-madness>) |
+| Pure Physics | 16 | 2.52 | 0.050 | — | Full Swing | Full Tilt 7.5 / 500, 1000, 2000 Abralon® | [자료](<https://columbia300.com/products/pure-physics>) |
+| Pure Physics | 15 | 2.51 | 0.056 | — | Full Swing | Full Tilt 7.5 / 500, 1000, 2000 Abralon® | [자료](<https://columbia300.com/products/pure-physics>) |
+| Pure Physics | 14 | 2.53 | 0.056 | — | Full Swing | Full Tilt 7.5 / 500, 1000, 2000 Abralon® | [자료](<https://columbia300.com/products/pure-physics>) |
+| Pure Swing | 16 | 2.52 | 0.050 | — | Full Swing | Full Tilt 5.0 Pearl / 800, 1000 Abralon® w/ Power House Factory Finish | [자료](<https://columbia300.com/products/pure-swing>) |
+| Pure Swing | 15 | 2.52 | 0.056 | — | Full Swing | Full Tilt 5.0 Pearl / 800, 1000 Abralon® w/ Power House Factory Finish | [자료](<https://columbia300.com/products/pure-swing>) |
+| Pure Swing | 14 | 2.53 | 0.056 | — | Full Swing | Full Tilt 5.0 Pearl / 800, 1000 Abralon® w/ Power House Factory Finish | [자료](<https://columbia300.com/products/pure-swing>) |
+| Purple Quake | — | — | — | — | 2-Piece | Reactive / Matte | [자료](<https://columbia300.com/products/purple-quake>) |
 | Quake Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Quake Purple | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Quaker State 1988 Pro-Am | — | — | — | — | 3-Piece | Polyester / Polished | [자료](<https://columbia300.com/products/quaker-state-1988-pro-am-ball>) |
 | Race C300 | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Race C300 Hybrid | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Rage | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Rally | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Ransom | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Rally | 16 | 2.480 | 0.049 | 0.015 | Shifter / Asymmetrical | HK22C - Formula 1 Hybrid / 500, 2000 Siaair Micro Pad | [자료](<https://columbia300.com/products/rally>) |
+| Rally | 15 | 2.478 | 0.050 | 0.015 | Shifter / Asymmetrical | HK22C - Formula 1 Hybrid / 500, 2000 Siaair Micro Pad | [자료](<https://columbia300.com/products/rally>) |
+| Rally | 14 | 2.494 | 0.050 | 0.015 | Shifter / Asymmetrical | HK22C - Formula 1 Hybrid / 500, 2000 Siaair Micro Pad | [자료](<https://columbia300.com/products/rally>) |
+| Rally | 13 | 2.597 | 0.041 | 0.014 | Shifter / Asymmetrical | HK22C - Formula 1 Hybrid / 500, 2000 Siaair Micro Pad | [자료](<https://columbia300.com/products/rally>) |
+| Rally | 12 | 2.593 | 0.041 | 0.014 | Shifter / Asymmetrical | HK22C - Formula 1 Hybrid / 500, 2000 Siaair Micro Pad | [자료](<https://columbia300.com/products/rally>) |
+| Ram Special Edition | — | — | — | — | 3-Piece | Polyester / Polished | [자료](<https://columbia300.com/products/ram-se>) |
+| Ransom | 16 | 2.53 | 0.046 | — | Full Swing V2 | Super Tilt Pearl / 800, 1000, 2000, 4000, Polish | [자료](<https://columbia300.com/products/ransom>) |
+| Ransom | 15 | 2.53 | 0.055 | — | Full Swing V2 | Super Tilt Pearl / 800, 1000, 2000, 4000, Polish | [자료](<https://columbia300.com/products/ransom>) |
+| Ransom | 14 | 2.53 | 0.053 | — | Full Swing V2 | Super Tilt Pearl / 800, 1000, 2000, 4000, Polish | [자료](<https://columbia300.com/products/ransom>) |
 | Ransom (FZ) Blue/Purple/Red | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Ransom (Orange Pin) | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Ransom Demand | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Raw Urge | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Ransom Demand | 16 | 2.540 | 0.045 | — | 2-Piece | MegaTrac / Matte | [자료](<https://columbia300.com/products/ransom-demand>) |
+| Raw Urge | 16 | 2.52 | 0.046 | — | Ironman | AR350 Solid / 500 / 2000 Abralon® | [자료](<https://columbia300.com/products/sideswipe-solid-1>) |
+| Raw Urge | 15 | 2.50 | 0.056 | — | Ironman | AR350 Solid / 500 / 2000 Abralon® | [자료](<https://columbia300.com/products/sideswipe-solid-1>) |
+| Raw Urge | 14 | 2.52 | 0.056 | — | Ironman | AR350 Solid / 500 / 2000 Abralon® | [자료](<https://columbia300.com/products/sideswipe-solid-1>) |
+| Raw Urge | 13 | 2.53 | 0.055 | — | Ironman | AR350 Solid / 500 / 2000 Abralon® | [자료](<https://columbia300.com/products/sideswipe-solid-1>) |
+| Raw Urge | 12 | 2.60 | 0.039 | — | Ironman | AR350 Solid / 500 / 2000 Abralon® | [자료](<https://columbia300.com/products/sideswipe-solid-1>) |
 | Razzle | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Reaction Arc | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Reaction Rev | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Reaction Ricochet | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Reaction Arc | 16 | 2.540 | 0.045 | — | 2-Piece | MegaTrac / Matte | [자료](<https://columbia300.com/products/reaction-arc>) |
+| Reaction Rev | 16 | 2.480 | 0.053 | — | 2-Piece | Particle / Polished | [자료](<https://columbia300.com/products/reaction-rev>) |
+| Reaction Ricochet | 16 | 2.547 | 0.045 | — | 2-Piece | TEC2 Holo-Flex / Polished | [자료](<https://columbia300.com/products/reaction-ricochet>) |
 | Reaction Ricochet 2 | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Reaction Ricochet C | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Reaction Rip | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Reaction Roll | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Reaction Ricochet Rebound | 16 | 2.498 | 0.041 | — | 2-Piece | Particle / Polished | [자료](<https://columbia300.com/products/reaction-ricochet-rebound>) |
+| Reaction Rip | 16 | 2.514 | 0.058 | — | 2-Piece | Reactive / Polished | [자료](<https://columbia300.com/products/reaction-rip>) |
+| Reaction Roll | 16 | 2.490 | 0.043 | — | 2-Piece | Mega TEC Particle / 600 Grit Matte | [자료](<https://columbia300.com/products/reaction-roll>) |
 | Reaction Roll 2 Gunsmoke | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Red Dot - Bronze | — | — | — | — | 3-Piece | Polyester / Polished | [자료](<https://columbia300.com/products/red-dot-bronze>) |
+| Red Dot - Green | — | — | — | — | 3-Piece | Polyester / Polished | [자료](<https://columbia300.com/products/red-dot-green>) |
 | Red Momentum HST | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Red Pearl Shadow | — | — | — | — | 3-Piece | Urethane Pearl / Polished | [자료](<https://columbia300.com/products/red-pearl-shadow>) |
 | Renegade Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Renegade Titanium | — | — | — | — | 2-Piece | Reactive Pearl / Polished | [자료](<https://columbia300.com/products/renegade-titanium>) |
 | Resurgence | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Resurgence Black/Gold/Silver | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Resurgence Empire | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
@@ -2490,16 +2957,26 @@
 | Ricochet Newbrid Alpha | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Ricochet Newbrid Beta | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Ricochet Newline | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Ricochet Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Ricochet Pearl | 16 | 2.502 | 0.047 | — | Ricochet | HK22C - Micro Flex / 500 Siaair / Factory Compound / Factory Polish | [자료](<https://columbia300.com/products/ricochet-pearl>) |
+| Ricochet Pearl | 15 | 2.488 | 0.054 | — | Ricochet | HK22C - Micro Flex / 500 Siaair / Factory Compound / Factory Polish | [자료](<https://columbia300.com/products/ricochet-pearl>) |
+| Ricochet Pearl | 14 | 2.535 | 0.054 | — | Ricochet | HK22C - Micro Flex / 500 Siaair / Factory Compound / Factory Polish | [자료](<https://columbia300.com/products/ricochet-pearl>) |
+| Ricochet Pearl | 13 | 2.582 | 0.042 | — | Ricochet | HK22C - Micro Flex / 500 Siaair / Factory Compound / Factory Polish | [자료](<https://columbia300.com/products/ricochet-pearl>) |
+| Ricochet Pearl | 12 | 2.605 | 0.042 | — | Ricochet | HK22C - Micro Flex / 500 Siaair / Factory Compound / Factory Polish | [자료](<https://columbia300.com/products/ricochet-pearl>) |
 | Ricochet Rebound | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Ricochet Return | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Ricochet Return | 16 | 2.502 | 0.047 | — | Ricochet | HK22C - Micro Flex Hybrid / 500 Siaair / Factory Compound / Factory Polish | [자료](<https://columbia300.com/products/ricochet-return>) |
+| Ricochet Return | 15 | 2.488 | 0.054 | — | Ricochet | HK22C - Micro Flex Hybrid / 500 Siaair / Factory Compound / Factory Polish | [자료](<https://columbia300.com/products/ricochet-return>) |
+| Ricochet Return | 14 | 2.535 | 0.054 | — | Ricochet | HK22C - Micro Flex Hybrid / 500 Siaair / Factory Compound / Factory Polish | [자료](<https://columbia300.com/products/ricochet-return>) |
+| Ricochet Return | 13 | 2.582 | 0.042 | — | Ricochet | HK22C - Micro Flex Hybrid / 500 Siaair / Factory Compound / Factory Polish | [자료](<https://columbia300.com/products/ricochet-return>) |
+| Ricochet Return | 12 | 2.605 | 0.042 | — | Ricochet | HK22C - Micro Flex Hybrid / 500 Siaair / Factory Compound / Factory Polish | [자료](<https://columbia300.com/products/ricochet-return>) |
 | Ricochet Revenge | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Ricochet Rush | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Ricochet Ultimate | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Rival | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Rival | 16 | 2.490 | 0.040 | — | Spinner Symmetric / Symmetrical | "300" Reactive / 4000 grit Abralon | [자료](<https://columbia300.com/products/rival-1>) |
+| Rival | 15 | 2.470 | 0.045 | — | Spinner Symmetric / Symmetrical | "300" Reactive / 4000 grit Abralon | [자료](<https://columbia300.com/products/rival-1>) |
+| Rival | 14 | 2.520 | 0.047 | — | Spinner Symmetric / Symmetrical | "300" Reactive / 4000 grit Abralon | [자료](<https://columbia300.com/products/rival-1>) |
 | Rock & Ricochet | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Rock Black | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Rock On | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Rock On | 16 | 2.518 | 0.052 | — | 2-Piece | TEC 2 Particle / Matte | [자료](<https://columbia300.com/products/rock-on>) |
 | Rock On 2 | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Rock On 3 | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Rock On Begins | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
@@ -2509,27 +2986,51 @@
 | Rock On Forever | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Rock On Limited Edition | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Rock On Tungsten/C | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Rock Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Rock Pearl | 16 | 2.506 | 0.047 | — | 2-Piece | TEC 2 Particle Pearl / Polished | [자료](<https://columbia300.com/products/rock-pearl>) |
+| Rock Solid | — | — | — | — | 2-Piece | TEC 2 Particle / 600 Grit Matte | [자료](<https://columbia300.com/products/rock-solid>) |
 | Rock Star | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Rock-On Purple Pearl Urethane | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Saber | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Saber Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Saber Pearl | 16 | 2.50 | 0.047 | — | New-Dynamix | Reflex Pearl / 500, 1000 Abralon® Polished W/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/saber-pearl-1>) |
+| Saber Pearl | 15 | 2.50 | 0.054 | — | New-Dynamix | Reflex Pearl / 500, 1000 Abralon® Polished W/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/saber-pearl-1>) |
+| Saber Pearl | 14 | 2.51 | 0.052 | — | New-Dynamix | Reflex Pearl / 500, 1000 Abralon® Polished W/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/saber-pearl-1>) |
+| Saber Pearl | 13 | 2.53 | 0.055 | — | New-Dynamix | Reflex Pearl / 500, 1000 Abralon® Polished W/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/saber-pearl-1>) |
+| Saber Pearl | 12 | 2.60 | 0.039 | — | New-Dynamix | Reflex Pearl / 500, 1000 Abralon® Polished W/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/saber-pearl-1>) |
 | Savage | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Savage Black Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Savage Hybrid | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Savage Life | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Savage Midnight | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Savage Pearl Copper/Gold/Smoke | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Scout | — | — | — | — | 3-Piece | Reactive Pearl / Polished | [자료](<https://columbia300.com/products/scout>) |
+| Scout - Blue / Gold Pearl | 16 | 2.631 | 0.028 | — | 3-Piece Asymmetrical / Asymmetrical | Reactive Pearl / Polished | [자료](<https://columbia300.com/products/scout-blue-gold-pearl>) |
+| Scout - Blue / White | 16 | 2.64 | 0.020 | — | Pancake | Super-Flex / Powerhouse Factory Finish Polish™ | [자료](<https://columbia300.com/products/scout-blue-white>) |
+| Scout - Blue / White | 15 | 2.65 | 0.020 | — | Pancake | Super-Flex / Powerhouse Factory Finish Polish™ | [자료](<https://columbia300.com/products/scout-blue-white>) |
+| Scout - Blue / White | 14 | 2.69 | 0.020 | — | Pancake | Super-Flex / Powerhouse Factory Finish Polish™ | [자료](<https://columbia300.com/products/scout-blue-white>) |
+| Scout - Burgundy / Emerald / Blue | — | — | — | — | 3-Piece Asymmetrical / Asymmetrical | Reactive Pearl / Polished | [자료](<https://columbia300.com/products/scout-burgundy-emerald-blue>) |
+| Scout - Cherry / Silver Pearl | 16 | 2.631 | 0.028 | — | 3-Piece Asymmetrical / Asymmetrical | Reactive Pearl / Polished | [자료](<https://columbia300.com/products/scout-cherry-silver-pearl>) |
+| Scout - Green Pearl | — | — | — | — | 3-Piece | Reactive Pearl / Polished | [자료](<https://columbia300.com/products/scout-green-pearl>) |
+| Scout - Pink / Orange | 16 | 2.64 | 0.020 | — | Pancake | Super-Flex / Power House Factory Finish Polish™ | [자료](<https://columbia300.com/products/scout-pink-orange>) |
+| Scout - Pink / Orange | 15 | 2.65 | 0.020 | — | Pancake | Super-Flex / Power House Factory Finish Polish™ | [자료](<https://columbia300.com/products/scout-pink-orange>) |
+| Scout - Pink / Orange | 14 | 2.69 | 0.020 | — | Pancake | Super-Flex / Power House Factory Finish Polish™ | [자료](<https://columbia300.com/products/scout-pink-orange>) |
 | Scout Black | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Scout Black/Red | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Scout Pearl Jade | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Scout Purple | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Scout Reactive - Black / Red | 16 | 2.64 | 0.020 | — | Pancake | Super-Flex / Polished | [자료](<https://columbia300.com/products/scout-reactive-black-red>) |
+| Scout Reactive - Black / Red | 15 | 2.65 | 0.020 | — | Pancake | Super-Flex / Polished | [자료](<https://columbia300.com/products/scout-reactive-black-red>) |
+| Scout Reactive - Black / Red | 14 | 2.69 | 0.020 | — | Pancake | Super-Flex / Polished | [자료](<https://columbia300.com/products/scout-reactive-black-red>) |
+| Scout Reactive - Red / Gold | — | — | — | — | Pancake | Super-Flex / Polished | [자료](<https://columbia300.com/products/scout-reactive-red-gold>) |
 | Scout Reactive Black | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Scout Reactive Black/Red Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Scout Reactive Blue/Gold | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Scout Reactive Blue/Gold | 16 | 2.64 | 0.020 | — | Pancake | Super-Flex / Polished | [자료](<https://columbia300.com/products/scout-reactive-blue-gold>) |
+| Scout Reactive Blue/Gold | 15 | 2.65 | 0.020 | — | Pancake | Super-Flex / Polished | [자료](<https://columbia300.com/products/scout-reactive-blue-gold>) |
+| Scout Reactive Blue/Gold | 14 | 2.69 | 0.020 | — | Pancake | Super-Flex / Polished | [자료](<https://columbia300.com/products/scout-reactive-blue-gold>) |
 | Scout Reactive Blue/White | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Scout Reactive Green/Blue | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Scout Reactive Green/Silver | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Scout Reactive Green/Silver | 16 | 2.64 | 0.020 | — | Pancake | Super-Flex / Polished | [자료](<https://columbia300.com/products/scout-reactive-green-silver>) |
+| Scout Reactive Green/Silver | 15 | 2.65 | 0.020 | — | Pancake | Super-Flex / Polished | [자료](<https://columbia300.com/products/scout-reactive-green-silver>) |
+| Scout Reactive Green/Silver | 14 | 2.69 | 0.020 | — | Pancake | Super-Flex / Polished | [자료](<https://columbia300.com/products/scout-reactive-green-silver>) |
 | Scout Reactive Magenta/Yellow | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Scout Reactive Purple/Silver | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Scout Reactive Purple/White | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
@@ -2539,36 +3040,75 @@
 | Scout Reactive Red/White/Blue | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Scout Reactive Teal/Silver | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Scout Reactive Tiger's Eye | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Scout Red Pearl Urethane | — | — | — | — | 3-Piece | Urethane / Polished | [자료](<https://columbia300.com/products/scout-red-pearl-urethane>) |
 | Scout Red/Gold | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Scout Ruby Red Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Scout Urethane Hi-Flare | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Scout Urethane Hi-Flare | 16 | 2.630 | 0.051 | — | 3-Piece Asymmetrical / Asymmetrical | Urethane / Polished | [자료](<https://columbia300.com/products/scout-urethane-hi-flare>) |
+| Scout/R - Black | — | — | — | — | Pancake | Super Flex Reactive / 2000 Abralon® | [자료](<https://columbia300.com/products/scout-r-black>) |
+| Scout/R - Magenta / Yellow | — | — | — | — | Pancake | Super-Flex Reactive | [자료](<https://columbia300.com/products/scout-r-magenta-yellow>) |
+| Scout/R - Purple / Silver | 16 | 2.64 | 0.020 | — | 3 Piece | Super Flex / 4000 Polished | [자료](<https://columbia300.com/products/scout-r-purple-silver>) |
+| Scout/R - Purple / Silver | 15 | 2.65 | 0.020 | — | 3 Piece | Super Flex / 4000 Polished | [자료](<https://columbia300.com/products/scout-r-purple-silver>) |
+| Scout/R - Purple / Silver | 14 | 2.69 | 0.020 | — | 3 Piece | Super Flex / 4000 Polished | [자료](<https://columbia300.com/products/scout-r-purple-silver>) |
+| Scout/R - Purple / White | — | — | — | — | Pancake | Super-Flex / Powerhouse Factory Finish Polish� | [자료](<https://columbia300.com/products/scout-purple-white>) |
+| Scout/R - Raspberry / Blue | — | — | — | — | Pancake | Super-Flex Reactive / 800, 1000, 2000. 4000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/scout-r-raspberry-blue>) |
+| Scout/R - Red / Purple / Gold | — | — | — | — | Pancake | Super-Flex Reactive / 800, 1000, 2000, 4000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/scout-r-red-purple-gold>) |
+| Scout/R - Red / White / Blue | — | — | — | — | Pancake | Super-Flex Reactive / 800, 1000, 2000, 4000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/scout-r-red-white-blue>) |
+| Scout/R - Teal / Silver | — | — | — | — | Pancake | Super-Flex Reactive | [자료](<https://columbia300.com/products/scout-r-teal-silver>) |
 | Scout/R Black Solid | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Scout/R Blue/Green/Bronze | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Scout/R Burgundy/Emerald/Blue | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Scout/R Hi-Flare | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Scout/R Hi-Flare | 16 | 2.610 | 0.051 | — | 3-Piece Asymmetrical / Asymmetrical | Reactive / Polished | [자료](<https://columbia300.com/products/scout-r-hi-flare>) |
 | Scout/R High Flare Pink/Blue/White | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Scout/R High Flare Silver/Purple/Red | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Scout/R Particle | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Scout/R Particle Hi-Flare | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Scout/R Particle Hi-Flare | 16 | 2.610 | 0.051 | — | 3-Piece Asymmetrical / Asymmetrical | Particle / Ultra Smooth | [자료](<https://columbia300.com/products/scout-r-particle-hi-flare>) |
 | Scout/R Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Scout/R Red-Violet Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Severe Delirium | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Severe Delirium | 16 | 2.47 | 0.040 | — | Resurgence | Bend-It Hybrid / 500 / 2000 Abralon® | [자료](<https://columbia300.com/products/severe-delirium>) |
+| Severe Delirium | 15 | 2.46 | 0.043 | — | Resurgence | Bend-It Hybrid / 500 / 2000 Abralon® | [자료](<https://columbia300.com/products/severe-delirium>) |
+| Severe Delirium | 14 | 2.50 | 0.038 | — | Resurgence | Bend-It Hybrid / 500 / 2000 Abralon® | [자료](<https://columbia300.com/products/severe-delirium>) |
+| Severe Delirium | 13 | 2.53 | 0.055 | — | Resurgence | Bend-It Hybrid / 500 / 2000 Abralon® | [자료](<https://columbia300.com/products/severe-delirium>) |
 | Shadow | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Shadow /C Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Shadow/C | — | — | — | — | 3-Piece | Reactive / Polished | [자료](<https://columbia300.com/products/shadow-c>) |
 | Shadow/R | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Shadow/R - Red Pearl | — | — | — | — | 3-Piece | Reactive Pearl / Polished | [자료](<https://columbia300.com/products/shadow-r-red-pearl>) |
 | Shark Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Shark Solid | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Sharp Noize | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Sideswipe | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Sharp Noize | 16 | 2.55 | 0.035 | — | TI Boss II | 300 Plus Reactive / 2000 Abralon® w/ Factory Finish | [자료](<https://columbia300.com/products/sharp-noize>) |
+| Sharp Noize | 15 | 2.56 | 0.040 | — | TI Boss II | 300 Plus Reactive / 2000 Abralon® w/ Factory Finish | [자료](<https://columbia300.com/products/sharp-noize>) |
+| Sharp Noize | 14 | 2.56 | 0.042 | — | TI Boss II | 300 Plus Reactive / 2000 Abralon® w/ Factory Finish | [자료](<https://columbia300.com/products/sharp-noize>) |
+| Shock | 16 | 2.498 | 0.052 | — | 2-Piece | Reactive / 1200 Grit | [자료](<https://columbia300.com/products/shock>) |
+| Sideswipe | 16 | 2.51 | 0.036 | — | Sideswipe | Bend-It Pearl / 500, 1000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/sideswipe>) |
+| Sideswipe | 15 | 2.50 | 0.041 | — | Sideswipe | Bend-It Pearl / 500, 1000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/sideswipe>) |
+| Sideswipe | 14 | 2.52 | 0.042 | — | Sideswipe | Bend-It Pearl / 500, 1000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/sideswipe>) |
+| Sideswipe | 13 | 2.53 | 0.055 | — | Sideswipe | Bend-It Pearl / 500, 1000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/sideswipe>) |
+| Sideswipe | 12 | 2.60 | 0.039 | — | Sideswipe | Bend-It Pearl / 500, 1000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/sideswipe>) |
 | Sideswipe Copper/Black | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Sideswipe Solid | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Smack Down | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Sideswipe Solid | 16 | 2.51 | 0.036 | — | Sideswipe | Bend-It Pearl / 500, 1000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/sideswipe-solid>) |
+| Sideswipe Solid | 15 | 2.50 | 0.041 | — | Sideswipe | Bend-It Pearl / 500, 1000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/sideswipe-solid>) |
+| Sideswipe Solid | 14 | 2.52 | 0.042 | — | Sideswipe | Bend-It Pearl / 500, 1000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/sideswipe-solid>) |
+| Sideswipe Solid | 13 | 2.53 | 0.055 | — | Sideswipe | Bend-It Pearl / 500, 1000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/sideswipe-solid>) |
+| Sideswipe Solid | 12 | 2.60 | 0.039 | — | Sideswipe | Bend-It Pearl / 500, 1000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/sideswipe-solid>) |
+| Smack Down | 16 | 2.52 | 0.046 | 0.004 | SD Medium RG Core / Asymmetrical | Bring-It Hybrid / 500, 500, 2000, 2000 Abralon® | [자료](<https://columbia300.com/products/smack-down>) |
+| Smack Down | 15 | 2.51 | 0.053 | 0.004 | SD Medium RG Core / Asymmetrical | Bring-It Hybrid / 500, 500, 2000, 2000 Abralon® | [자료](<https://columbia300.com/products/smack-down>) |
+| Smack Down | 14 | 2.51 | 0.053 | 0.005 | SD Medium RG Core / Asymmetrical | Bring-It Hybrid / 500, 500, 2000, 2000 Abralon® | [자료](<https://columbia300.com/products/smack-down>) |
+| Smack Down | 13 | 2.53 | 0.055 | — | SD Medium RG Core | Bring-It Hybrid / 500, 500, 2000, 2000 Abralon® | [자료](<https://columbia300.com/products/smack-down>) |
+| Smack Down | 12 | 2.60 | 0.039 | — | SD Medium RG Core | Bring-It Hybrid / 500, 500, 2000, 2000 Abralon® | [자료](<https://columbia300.com/products/smack-down>) |
 | Smack Down (Yellow Pin) | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Speed | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Special | — | — | — | — | 2-Piece | Particle / Polished | [자료](<https://columbia300.com/products/special>) |
+| Spectrum/R - Blue | — | — | — | — | 3-Piece | Reactive / Polished | [자료](<https://columbia300.com/products/spectrum-r-blue>) |
+| Spectrum/R - Green | — | — | — | — | 3-Piece | Reactive / Matte | [자료](<https://columbia300.com/products/spectrum-r-green>) |
+| Spectrum/R - Red | — | — | — | — | 3-Piece | Reactive / Matte | [자료](<https://columbia300.com/products/spectrum-r-red>) |
+| Speed | 16 | 2.480 | 0.049 | 0.015 | Shifter / Asymmetrical | Formula 1 / 500, 1500 Siaair Micro Pad | [자료](<https://columbia300.com/products/speed>) |
+| Speed | 15 | 2.478 | 0.050 | 0.015 | Shifter / Asymmetrical | Formula 1 / 500, 1500 Siaair Micro Pad | [자료](<https://columbia300.com/products/speed>) |
+| Speed | 14 | 2.494 | 0.050 | 0.015 | Shifter / Asymmetrical | Formula 1 / 500, 1500 Siaair Micro Pad | [자료](<https://columbia300.com/products/speed>) |
+| Speed | 13 | 2.597 | 0.041 | 0.014 | Shifter / Asymmetrical | Formula 1 / 500, 1500 Siaair Micro Pad | [자료](<https://columbia300.com/products/speed>) |
+| Speed | 12 | 2.593 | 0.041 | 0.014 | Shifter / Asymmetrical | Formula 1 / 500, 1500 Siaair Micro Pad | [자료](<https://columbia300.com/products/speed>) |
 | Speed Deep Bruise | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Speed Ricochet | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Spirit | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Spirit II | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Spirit II | 16 | 2.514 | 0.043 | — | 2-Piece | Reactive / Polished | [자료](<https://columbia300.com/products/spirit-ii>) |
 | Splash | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Spoiler | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Spoiler (ABS) | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
@@ -2576,26 +3116,58 @@
 | Sport Ball | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Stingray | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Stingray/C | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Street Rally | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Street Rally | 16 | 2.480 | 0.049 | 0.015 | Shifter / Asymmetrical | HK22C ² - Formula 1 Pearl / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://columbia300.com/products/street-rally>) |
+| Street Rally | 15 | 2.478 | 0.050 | 0.015 | Shifter / Asymmetrical | HK22C ² - Formula 1 Pearl / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://columbia300.com/products/street-rally>) |
+| Street Rally | 14 | 2.494 | 0.050 | 0.015 | Shifter / Asymmetrical | HK22C ² - Formula 1 Pearl / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://columbia300.com/products/street-rally>) |
+| Street Rally | 13 | 2.597 | 0.041 | 0.014 | Shifter / Asymmetrical | HK22C ² - Formula 1 Pearl / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://columbia300.com/products/street-rally>) |
+| Street Rally | 12 | 2.593 | 0.041 | 0.014 | Shifter / Asymmetrical | HK22C ² - Formula 1 Pearl / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://columbia300.com/products/street-rally>) |
 | Super Beast | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Super Beast TI | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Super Cuda | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Super Cuda PowerCOR | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Super Cuda PowerCOR Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Super Cuda PowerCOR | 16 | 2.511 | 0.041 | — | Cuda PowerCOR | Formula 1 Hybrid / 500, 2000 Siaair Micro Pad | [자료](<https://columbia300.com/products/super-cuda-powercor>) |
+| Super Cuda PowerCOR | 15 | 2.501 | 0.047 | — | Cuda PowerCOR | Formula 1 Hybrid / 500, 2000 Siaair Micro Pad | [자료](<https://columbia300.com/products/super-cuda-powercor>) |
+| Super Cuda PowerCOR | 14 | 2.532 | 0.047 | — | Cuda PowerCOR | Formula 1 Hybrid / 500, 2000 Siaair Micro Pad | [자료](<https://columbia300.com/products/super-cuda-powercor>) |
+| Super Cuda PowerCOR | 13 | 2.582 | 0.042 | — | Cuda PowerCOR | Formula 1 Hybrid / 500, 2000 Siaair Micro Pad | [자료](<https://columbia300.com/products/super-cuda-powercor>) |
+| Super Cuda PowerCOR | 12 | 2.605 | 0.042 | — | Cuda PowerCOR | Formula 1 Hybrid / 500, 2000 Siaair Micro Pad | [자료](<https://columbia300.com/products/super-cuda-powercor>) |
+| Super Cuda PowerCOR Pearl | 16 | 2.511 | 0.041 | — | Cuda PowerCOR | HK22C - Formula 1 Pearl / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://columbia300.com/products/super-cuda-powercor-pearl>) |
+| Super Cuda PowerCOR Pearl | 15 | 2.501 | 0.047 | — | Cuda PowerCOR | HK22C - Formula 1 Pearl / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://columbia300.com/products/super-cuda-powercor-pearl>) |
+| Super Cuda PowerCOR Pearl | 14 | 2.532 | 0.047 | — | Cuda PowerCOR | HK22C - Formula 1 Pearl / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://columbia300.com/products/super-cuda-powercor-pearl>) |
+| Super Cuda PowerCOR Pearl | 13 | 2.582 | 0.042 | — | Cuda PowerCOR | HK22C - Formula 1 Pearl / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://columbia300.com/products/super-cuda-powercor-pearl>) |
+| Super Cuda PowerCOR Pearl | 12 | 2.605 | 0.042 | — | Cuda PowerCOR | HK22C - Formula 1 Pearl / 500, 1000, 1500 Siaair / Factory Compound | [자료](<https://columbia300.com/products/super-cuda-powercor-pearl>) |
+| Super Cuda/C | — | — | — | — | 2-Piece | Reactive / Matte | [자료](<https://columbia300.com/products/super-cuda-c>) |
+| Super Cuda/C Pearl | — | — | — | — | 2-Piece | Reactive Pearl / Polished | [자료](<https://columbia300.com/products/super-cuda-c-pearl>) |
 | Super Ransom | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Super Ricochet | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Super Swing | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Super Trooper | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Super Trooper | 16 | 2.487 | 0.020 | — | 2-Piece | Reactive / Polished | [자료](<https://columbia300.com/products/super-trooper>) |
+| Sur D Pro | — | — | — | — | 3-Piece | Urethane Pearl / Polished | [자료](<https://columbia300.com/products/sur-d-pro>) |
 | Surge | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Swerve | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Swerve | 16 | 2.47 | 0.048 | — | Swerve | Reflex Solid / 500, 1000, 2000 Abralon® | [자료](<https://columbia300.com/products/swerve>) |
+| Swerve | 15 | 2.47 | 0.052 | — | Swerve | Reflex Solid / 500, 1000, 2000 Abralon® | [자료](<https://columbia300.com/products/swerve>) |
+| Swerve | 14 | 2.48 | 0.057 | — | Swerve | Reflex Solid / 500, 1000, 2000 Abralon® | [자료](<https://columbia300.com/products/swerve>) |
+| Swerve | 13 | 2.53 | 0.055 | — | Swerve | Reflex Solid / 500, 1000, 2000 Abralon® | [자료](<https://columbia300.com/products/swerve>) |
+| Swerve | 12 | 2.60 | 0.039 | — | Swerve | Reflex Solid / 500, 1000, 2000 Abralon® | [자료](<https://columbia300.com/products/swerve>) |
 | Swerve (MK) Orange Pin | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Swerve Big | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Swerve Fx | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Swerve Fx | 16 | 2.47 | 0.048 | — | Swerve | Reflex Pearl / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/swerve-fx>) |
+| Swerve Fx | 15 | 2.47 | 0.052 | — | Swerve | Reflex Pearl / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/swerve-fx>) |
+| Swerve Fx | 14 | 2.48 | 0.057 | — | Swerve | Reflex Pearl / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/swerve-fx>) |
+| Swerve Fx | 13 | 2.53 | 0.055 | — | Swerve | Reflex Pearl / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/swerve-fx>) |
+| Swerve Fx | 12 | 2.60 | 0.039 | — | Swerve | Reflex Pearl / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/swerve-fx>) |
 | Swerve Gold | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Swerve GT | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Swerve GT | 16 | 2.47 | 0.048 | — | Swerve | Reflex Hybrid / 500, 2000 Abralon® | [자료](<https://columbia300.com/products/swerve-gt>) |
+| Swerve GT | 15 | 2.47 | 0.052 | — | Swerve | Reflex Hybrid / 500, 2000 Abralon® | [자료](<https://columbia300.com/products/swerve-gt>) |
+| Swerve GT | 14 | 2.48 | 0.057 | — | Swerve | Reflex Hybrid / 500, 2000 Abralon® | [자료](<https://columbia300.com/products/swerve-gt>) |
+| Swerve GT | 13 | 2.53 | 0.055 | — | Swerve | Reflex Hybrid / 500, 2000 Abralon® | [자료](<https://columbia300.com/products/swerve-gt>) |
+| Swerve GT | 12 | 2.60 | 0.039 | — | Swerve | Reflex Hybrid / 500, 2000 Abralon® | [자료](<https://columbia300.com/products/swerve-gt>) |
 | Swerve Limited | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Swerve SE | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Take Down | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Take Down | 16 | 2.52 | 0.046 | 0.004 | SD Medium RG Core / Asymmetrical | Bring-It Pearl / 500, 3000 Abralon® | [자료](<https://columbia300.com/products/take-down>) |
+| Take Down | 15 | 2.51 | 0.053 | 0.004 | SD Medium RG Core / Asymmetrical | Bring-It Pearl / 500, 3000 Abralon® | [자료](<https://columbia300.com/products/take-down>) |
+| Take Down | 14 | 2.51 | 0.053 | 0.005 | SD Medium RG Core / Asymmetrical | Bring-It Pearl / 500, 3000 Abralon® | [자료](<https://columbia300.com/products/take-down>) |
+| Take Down | 13 | 2.53 | 0.055 | — | SD Medium RG Core | Bring-It Pearl / 500, 3000 Abralon® | [자료](<https://columbia300.com/products/take-down>) |
+| Take Down | 12 | 2.60 | 0.039 | — | SD Medium RG Core | Bring-It Pearl / 500, 3000 Abralon® | [자료](<https://columbia300.com/products/take-down>) |
+| Teal Pearl Shadow/R | — | — | — | — | 3-Piece | Reactive / Polished | [자료](<https://columbia300.com/products/teal-pearl-shadow-r>) |
 | Ten (10) | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | The Beast | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | The Beast Black/Pink/Purple | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
@@ -2616,7 +3188,9 @@
 | The Beast Solid W/Mica | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | The Beast Urethane | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | The Big Shot | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| The Classic U2 | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| The Classic U2 | 16 | 2.47 | 0.040 | — | Resurgance | Urethane / 2000 Abralon® | [자료](<https://columbia300.com/products/the-classic-u2>) |
+| The Classic U2 | 15 | 2.46 | 0.043 | — | Resurgance | Urethane / 2000 Abralon® | [자료](<https://columbia300.com/products/the-classic-u2>) |
+| The Classic U2 | 14 | 2.50 | 0.038 | — | Resurgance | Urethane / 2000 Abralon® | [자료](<https://columbia300.com/products/the-classic-u2>) |
 | The Classic U2 (FZ) Sky Blue/Purple | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | The Momentum | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | The Momentum (MK) 2013 Teal/Yellow/Black | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
@@ -2632,24 +3206,41 @@
 | The Momentum Super Solid | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | The Professional | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | The Rock | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Throttle | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Throttle | 16 | 2.519 | 0.057 | — | 2-Piece | Particle / Matte | [자료](<https://columbia300.com/products/throttle>) |
 | Throttle On Blue/Silver | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Throttle On Grape | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Throttle Up | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Throttle Up | 16 | 2.520 | 0.048 | — | 2-Piece | MuscleGT / Polished | [자료](<https://columbia300.com/products/throttle-up>) |
 | Throttle Xcelerator | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Throttle-R | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Throw Down | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Throttle-R | 16 | 2.519 | 0.057 | — | 2-Piece | MuscleGT / Polished | [자료](<https://columbia300.com/products/throttle-r>) |
+| Throw Down | 16 | 2.52 | 0.046 | 0.004 | SD Medium RG / Asymmetrical | Bring-It Solid / 500, 500, 500, 1000 Abralon® W/ Factory Finish at 300 RPM | [자료](<https://columbia300.com/products/throw-down>) |
+| Throw Down | 15 | 2.51 | 0.053 | 0.004 | SD Medium RG / Asymmetrical | Bring-It Solid / 500, 500, 500, 1000 Abralon® W/ Factory Finish at 300 RPM | [자료](<https://columbia300.com/products/throw-down>) |
+| Throw Down | 14 | 2.51 | 0.053 | 0.005 | SD Medium RG / Asymmetrical | Bring-It Solid / 500, 500, 500, 1000 Abralon® W/ Factory Finish at 300 RPM | [자료](<https://columbia300.com/products/throw-down>) |
+| Throw Down | 13 | 2.53 | 0.055 | — | SD Medium RG | Bring-It Solid / 500, 500, 500, 1000 Abralon® W/ Factory Finish at 300 RPM | [자료](<https://columbia300.com/products/throw-down>) |
+| Throw Down | 12 | 2.60 | 0.039 | — | SD Medium RG | Bring-It Solid / 500, 500, 500, 1000 Abralon® W/ Factory Finish at 300 RPM | [자료](<https://columbia300.com/products/throw-down>) |
 | Throw Down Black | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Throw Down Sanded (Red Pin) | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Ti Boss II Blue | — | — | — | — | 2-Piece | Reactive / Polished | [자료](<https://columbia300.com/products/ti-boss-ii-blue>) |
+| Ti Boss II Pearl | — | — | — | — | 2-Piece | Reactive Pearl / Polished | [자료](<https://columbia300.com/products/ti-boss-ii-pearl>) |
+| Ti Boss II Red - Limited Edition | — | — | — | — | 2-Piece | Reactive / Polished | [자료](<https://columbia300.com/products/ti-boss-ii-red-le>) |
+| Ti Messenger | — | — | — | — | 2-Piece | Reactive / Polished | [자료](<https://columbia300.com/products/ti-messenger>) |
+| Ti Messenger Pearl | — | — | — | — | 2-Piece | Reactive Pearl / Polished | [자료](<https://columbia300.com/products/ti-messenger-pearl>) |
+| Ti Messenger Pearl - Blue / Purple / Silver | — | — | — | — | 2-Piece | Reactive Pearl / Polished | [자료](<https://columbia300.com/products/ti-messenger-pearl-b-s-p>) |
 | Ti/Beast | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Ti/Boss II | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Ti/Boss Tec 2 | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Tite Angle Black | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Tite Angle Blue | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Tite Angle Purple | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Titeline | — | — | — | — | 3-Piece | Rubber / Polished | [자료](<https://columbia300.com/products/titeline>) |
 | Titeline/R | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Top Speed | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Total Bedlam | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Top Speed | 16 | 2.480 | 0.049 | 0.015 | Shifter / Asymmetrical | HK22 - Formula 1 Pearl / 500, 1000, 1500 Siaair / Crown Factory Compound | [자료](<https://columbia300.com/products/top-speed>) |
+| Top Speed | 15 | 2.478 | 0.050 | 0.015 | Shifter / Asymmetrical | HK22 - Formula 1 Pearl / 500, 1000, 1500 Siaair / Crown Factory Compound | [자료](<https://columbia300.com/products/top-speed>) |
+| Top Speed | 14 | 2.494 | 0.050 | 0.015 | Shifter / Asymmetrical | HK22 - Formula 1 Pearl / 500, 1000, 1500 Siaair / Crown Factory Compound | [자료](<https://columbia300.com/products/top-speed>) |
+| Top Speed | 13 | 2.597 | 0.041 | 0.014 | Shifter / Asymmetrical | HK22 - Formula 1 Pearl / 500, 1000, 1500 Siaair / Crown Factory Compound | [자료](<https://columbia300.com/products/top-speed>) |
+| Top Speed | 12 | 2.593 | 0.041 | 0.014 | Shifter / Asymmetrical | HK22 - Formula 1 Pearl / 500, 1000, 1500 Siaair / Crown Factory Compound | [자료](<https://columbia300.com/products/top-speed>) |
+| Total Bedlam | 16 | 2.54 | 0.052 | — | Bedlam V.2.0 | FULL TILT 6.0 / 500, 500, 500, 4000 Abralon® | [자료](<https://columbia300.com/products/total-bedlam>) |
+| Total Bedlam | 15 | 2.53 | 0.055 | — | Bedlam V.2.0 | FULL TILT 6.0 / 500, 500, 500, 4000 Abralon® | [자료](<https://columbia300.com/products/total-bedlam>) |
+| Total Bedlam | 14 | 2.49 | 0.054 | — | Bedlam V.2.0 | FULL TILT 6.0 / 500, 500, 500, 4000 Abralon® | [자료](<https://columbia300.com/products/total-bedlam>) |
 | Total Bedlam Black/Orange | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Total Chaos | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Tour Boss | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
@@ -2657,39 +3248,113 @@
 | Tour Boss Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Tremor Purple | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Trooper | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Tyrant | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Tyrant | 16 | 2.49 | 0.049 | — | Tyrant | Reflex Solid HST / 500, 2000 Abralon® | [자료](<https://columbia300.com/products/tyrant>) |
+| Tyrant | 15 | 2.48 | 0.056 | — | Tyrant | Reflex Solid HST / 500, 2000 Abralon® | [자료](<https://columbia300.com/products/tyrant>) |
+| Tyrant | 14 | 2.50 | 0.055 | — | Tyrant | Reflex Solid HST / 500, 2000 Abralon® | [자료](<https://columbia300.com/products/tyrant>) |
+| Tyrant | 13 | 2.53 | 0.055 | — | Tyrant | Reflex Solid HST / 500, 2000 Abralon® | [자료](<https://columbia300.com/products/tyrant>) |
+| Tyrant | 12 | 2.60 | 0.039 | — | Tyrant | Reflex Solid HST / 500, 2000 Abralon® | [자료](<https://columbia300.com/products/tyrant>) |
 | Tyrant E.A.P | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Tyrant E.A.S | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Tyrant Master | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Tyrant Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Tyrant Pearl | 16 | 2.49 | 0.049 | — | Tyrant | Reflex Pearl HST / 500 / 1000 Abralon? Polished w/Powerhouse Factory Finish Polish | [자료](<https://columbia300.com/products/tyrant-pearl>) |
+| Tyrant Pearl | 15 | 2.48 | 0.056 | — | Tyrant | Reflex Pearl HST / 500 / 1000 Abralon? Polished w/Powerhouse Factory Finish Polish | [자료](<https://columbia300.com/products/tyrant-pearl>) |
+| Tyrant Pearl | 14 | 2.50 | 0.055 | — | Tyrant | Reflex Pearl HST / 500 / 1000 Abralon? Polished w/Powerhouse Factory Finish Polish | [자료](<https://columbia300.com/products/tyrant-pearl>) |
+| Tyrant Pearl | 13 | 2.53 | 0.055 | — | Tyrant | Reflex Pearl HST / 500 / 1000 Abralon? Polished w/Powerhouse Factory Finish Polish | [자료](<https://columbia300.com/products/tyrant-pearl>) |
+| Tyrant Pearl | 12 | 2.60 | 0.039 | — | Tyrant | Reflex Pearl HST / 500 / 1000 Abralon? Polished w/Powerhouse Factory Finish Polish | [자료](<https://columbia300.com/products/tyrant-pearl>) |
 | Tyrant Pearl Black/Red/Silver | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Tyrant Rage | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| U-Dot Limited | — | — | — | — | 3-Piece | Urethane Pearl / Polished | [자료](<https://columbia300.com/products/u-dot-limited-1>) |
 | U-Turn | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | U-Turn Particle | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | U-Turn Particle Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| U-Turn Reactive Pearl | — | — | — | — | 2-Piece | Particle Pearl / Polished | [자료](<https://columbia300.com/products/u-turn-reactive-pearl>) |
+| U2 | — | — | — | — | 2-Piece | Urethane / Sanded | [자료](<https://columbia300.com/products/u2>) |
+| U2 Pearl | — | — | — | — | 2-Piece | Urethane Pearl / Polished | [자료](<https://columbia300.com/products/u2-pearl>) |
 | Ultra Eruption | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Urge | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Urge | 16 | 2.52 | 0.046 | — | Ironman | AR350 Hybrid / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/urge>) |
+| Urge | 15 | 2.50 | 0.056 | — | Ironman | AR350 Hybrid / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/urge>) |
+| Urge | 14 | 2.52 | 0.056 | — | Ironman | AR350 Hybrid / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/urge>) |
+| Urge | 13 | 2.53 | 0.055 | — | Ironman | AR350 Hybrid / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/urge>) |
+| Urge | 12 | 2.60 | 0.039 | — | Ironman | AR350 Hybrid / 500, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/urge>) |
 | Urge (Yellow Pin) | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Vector 1 | — | — | — | — | 3-Piece | Urethane / Sanded | [자료](<https://columbia300.com/products/vector-1>) |
+| Vector 2 | — | — | — | — | 3-Piece | Urethane / Matte | [자료](<https://columbia300.com/products/vector-2>) |
 | Violent Eruption | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Virus | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Virus Hybrid | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Vow | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Vow | 16 | 2.48 | 0.047 | — | Capsule | Bend-It Pearl / 500, 800, 1000, 2000 Abralon® | [자료](<https://columbia300.com/products/vow>) |
+| Vow | 15 | 2.47 | 0.054 | — | Capsule | Bend-It Pearl / 500, 800, 1000, 2000 Abralon® | [자료](<https://columbia300.com/products/vow>) |
+| Vow | 14 | 2.49 | 0.056 | — | Capsule | Bend-It Pearl / 500, 800, 1000, 2000 Abralon® | [자료](<https://columbia300.com/products/vow>) |
+| Vow | 13 | 2.53 | 0.055 | — | Capsule | Bend-It Pearl / 500, 800, 1000, 2000 Abralon® | [자료](<https://columbia300.com/products/vow>) |
+| Vow | 12 | 2.49 | 0.039 | — | Capsule | Bend-It Pearl / 500, 800, 1000, 2000 Abralon® | [자료](<https://columbia300.com/products/vow>) |
 | White Dot (All Colors) | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Wicked Encounter | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| White Dot - Americana | — | — | — | — | Pancake | Polyester / Polished | [자료](<https://columbia300.com/products/white-dot-americana>) |
+| White Dot - Black / Emerald / Silver | — | — | — | — | Pancake | Polyester | [자료](<https://columbia300.com/products/white-dot-black-emerald-silver>) |
+| White Dot - Black / Purple / Silver | — | — | — | — | Bullet | Polyester / Factory Polish | [자료](<https://columbia300.com/products/white-dot-black-purple-silver>) |
+| White Dot - Black / Purple / Yellow | — | — | — | — | Pancake | Polyester | [자료](<https://columbia300.com/products/white-dot-black-purple-yellow>) |
+| White Dot - Black / Silver / Caramel | — | — | — | — | Pancake | Polyester / Polished | [자료](<https://columbia300.com/products/white-dot-black-silver-caramel>) |
+| White Dot - Blackberry | — | — | — | — | Pancake | Polyester / Polished | [자료](<https://columbia300.com/products/white-dot-blackberry>) |
+| White Dot - Blue / Black / Silver | — | — | — | — | Bullet | Polyester / Factory Polish | [자료](<https://columbia300.com/products/white-dot-blue-black-silver-1>) |
+| White Dot - Blue / Purple / Orange | — | — | — | — | Pancake | Polyester / Polished | [자료](<https://columbia300.com/products/white-dot-blue-purple-orange>) |
+| White Dot - Blue / Purple / White | — | — | — | — | Pancake | Polyester / Polished | [자료](<https://columbia300.com/products/white-dot-blue-purple-white>) |
+| White Dot - Blue Pearl | — | — | — | — | Pancake | Polyester / Polished | [자료](<https://columbia300.com/products/white-dot-blue-pearl>) |
+| White Dot - Blue Sky | — | — | — | — | Pancake | Polyester | [자료](<https://columbia300.com/products/white-dot-blue-sky>) |
+| White Dot - Cotton Candy | — | — | — | — | Pancake | Polyester / 800, 800, 1000, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/white-dot-cotton-candy>) |
+| White Dot - Diamond | — | — | — | — | Bullet | Polyester / Factory Polish | [자료](<https://columbia300.com/products/white-dot-diamond>) |
+| White Dot - Emerald Ice | — | — | — | — | Pancake | Polyester / Polished | [자료](<https://columbia300.com/products/white-dot-emerald-ice>) |
+| White Dot - Jester | — | — | — | — | Pancake | Polyester | [자료](<https://columbia300.com/products/white-dot-jester>) |
+| White Dot - Lava | — | — | — | — | Pancake | Polyester / 800, 800, 1000, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/white-dot-lava>) |
+| White Dot - Lava Fire | — | — | — | — | Bullet | Polyester / Factory Polish | [자료](<https://columbia300.com/products/white-dot-lava-fire>) |
+| White Dot - Lime / Slime | — | — | — | — | Pancake | Polyester | [자료](<https://columbia300.com/products/white-dot-lime-slime>) |
+| White Dot - Lime Swirl | — | — | — | — | Bullet | Polyester / Factory Polish | [자료](<https://columbia300.com/products/white-dot-lime-swirl>) |
+| White Dot - Magenta Sky | — | — | — | — | Pancake | Polyester / Polished | [자료](<https://columbia300.com/products/white-dot-magenta-sky>) |
+| White Dot - Mint Frost | — | — | — | — | Bullet | Polyester / Factory Polish | [자료](<https://columbia300.com/products/white-dot-mint-frost>) |
+| White Dot - Patriot Sparkle | — | — | — | — | Bullet | Polyester / Factory Polish | [자료](<https://columbia300.com/products/white-dot-patriot-sparkle>) |
+| White Dot - Peek-A-Boo Berry | — | — | — | — | Bullet | Polyester / Factory Polish | [자료](<https://columbia300.com/products/white-dot-peek-a-boo-berry>) |
+| White Dot - Pink / Black | — | — | — | — | Bullet | Polyester / Factory Polish | [자료](<https://columbia300.com/products/white-dot-pink-black>) |
+| White Dot - Pink Pearl | — | — | — | — | Pancake | Polyester / Polished | [자료](<https://columbia300.com/products/white-dot-pink-pearl>) |
+| White Dot - Purple / Silver | — | — | — | — | Pancake | Polyester / Polished | [자료](<https://columbia300.com/products/white-dot-purple-silver>) |
+| White Dot - Purple Sparkle | — | — | — | — | Pancake | Polyester / Polished | [자료](<https://columbia300.com/products/white-dot-purple-sparkle>) |
+| White Dot - Red / Green / White | — | — | — | — | Pancake | Polyester / Polished | [자료](<https://columbia300.com/products/white-dot-red-green-white>) |
+| White Dot - Royalty | — | — | — | — | Pancake | Polyester | [자료](<https://columbia300.com/products/white-dot-royalty>) |
+| White Dot - Scarlet | — | — | — | — | Bullet | Polyester / Factory Polish | [자료](<https://columbia300.com/products/white-dot-scarlet>) |
+| White Dot - Scarlet / Gold / Black | — | — | — | — | Bullet | Polyester / Factory Polish | [자료](<https://columbia300.com/products/white-dot-scarlet-gold-black>) |
+| White Dot - Scarlet / Gold / Black Original | — | — | — | — | Pancake | Polyester | [자료](<https://columbia300.com/products/white-dot-scarlet-gold-black-original>) |
+| White Dot - Sunburst | — | — | — | — | Pancake | Polyester | [자료](<https://columbia300.com/products/white-dot-sunburst>) |
+| White Dot - Tie Dye | — | — | — | — | Pancake | Polyester | [자료](<https://columbia300.com/products/white-dot-tie-dye>) |
+| White Dot - Wild Orchid | — | — | — | — | Bullet | Polyester / Factory Polish | [자료](<https://columbia300.com/products/white-dot-wild-orchid>) |
+| White Dot - Wolverine | — | — | — | — | Pancake | Polyester / 800, 800, 1000, 2000 Abralon® Polished w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/white-dot-wolverine>) |
+| Wicked | 16 | 2.497 | 0.049 | — | 2-Piece | Reactive / Polished | [자료](<https://columbia300.com/products/wicked>) |
+| Wicked - Black / Red / Teal | 16 | 2.508 | 0.047 | — | 2-Piece | Reactive / Polished | [자료](<https://columbia300.com/products/wicked-b-r-t>) |
+| Wicked Encounter | 16 | 2.51 | 0.047 | 0.011 | Encounter / Asymmetrical | Elastin 8.0 Supreme (Hybrid) / 800, 800 Abralon®, 1500, 1500 Abranet™ | [자료](<https://columbia300.com/products/wicked-encounter>) |
+| Wicked Encounter | 15 | 2.50 | 0.052 | 0.013 | Encounter / Asymmetrical | Elastin 8.0 Supreme (Hybrid) / 800, 800 Abralon®, 1500, 1500 Abranet™ | [자료](<https://columbia300.com/products/wicked-encounter>) |
+| Wicked Encounter | 14 | 2.52 | 0.050 | 0.012 | Encounter / Asymmetrical | Elastin 8.0 Supreme (Hybrid) / 800, 800 Abralon®, 1500, 1500 Abranet™ | [자료](<https://columbia300.com/products/wicked-encounter>) |
+| Wicked Encounter | 13 | 2.53 | 0.055 | — | Encounter | Elastin 8.0 Supreme (Hybrid) / 800, 800 Abralon®, 1500, 1500 Abranet™ | [자료](<https://columbia300.com/products/wicked-encounter>) |
+| Wicked Encounter | 12 | 2.60 | 0.039 | — | Encounter | Elastin 8.0 Supreme (Hybrid) / 800, 800 Abralon®, 1500, 1500 Abranet™ | [자료](<https://columbia300.com/products/wicked-encounter>) |
 | Wicked Ultra | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Wild | — | — | — | — | 3-Piece Asymmetrical / Asymmetrical | Reactive Pearl / Polished | [자료](<https://columbia300.com/products/wild>) |
+| Wild - Red / Gold / Royal Pearl | — | — | — | — | 3-Piece Asymmetrical / Asymmetrical | Reactive / Polished | [자료](<https://columbia300.com/products/wild-r-g-r>) |
+| Wine U-Dot | — | — | — | — | 3-Piece | Urethane / Sanded | [자료](<https://columbia300.com/products/wine-u-dot>) |
 | Wired | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Wired Extreme | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| World Beater | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| World Beater | 16 | 2.550 | 0.048 | 0.017 | Arrowhead / Asymmetrical | Super Tilt Solid / 800 Abranet™, 1000, 2000, 2000 Abralon® | [자료](<https://columbia300.com/products/world-beater-1>) |
+| World Beater | 15 | 2.540 | 0.055 | 0.017 | Arrowhead / Asymmetrical | Super Tilt Solid / 800 Abranet™, 1000, 2000, 2000 Abralon® | [자료](<https://columbia300.com/products/world-beater-1>) |
+| World Beater | 14 | 2.550 | 0.057 | 0.017 | Arrowhead / Asymmetrical | Super Tilt Solid / 800 Abranet™, 1000, 2000, 2000 Abralon® | [자료](<https://columbia300.com/products/world-beater-1>) |
 | World Beater Black/Blue/Red | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | World Beater II | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | World Beater Maximum | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Wow | — | — | — | — | 2-Piece | Particle / Matte | [자료](<https://columbia300.com/products/wow>) |
+| Wow Pearl | — | — | — | — | 2-Piece | Particle Pearl / Polished | [자료](<https://columbia300.com/products/wrath-pearl>) |
 | Wrath | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Wrath Black/Blue/Orange | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Wrath Dead Flush | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Wrath High Flush | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Wrath SF | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Wrath XP | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Wrecking | — | — | — | — | 3-Piece | Urethane / Sanded | [자료](<https://columbia300.com/products/wrecking-ball>) |
+| Wrecking Ball Pearl | — | — | — | — | 3-Piece | Urethane Pearl / Polished | [자료](<https://columbia300.com/products/wrecking-ball-pearl>) |
 | XTech (11 Lb. Only) | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Yellow Dot Legend | — | — | — | — | 3-Piece | Polyester / Polished | [자료](<https://columbia300.com/products/yellow-dot-legend>) |
 | Zenith | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 
 ## Comet&Co.
