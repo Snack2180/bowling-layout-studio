@@ -646,7 +646,6 @@
 | Purple Pearl Urethane Hammer (Except Serial #'s Starting with a 6 or 7) | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Purple Pearl Urethane Hammer (Korea) | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Purple Pearl Urethane Hammer (Purple Pin) | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Purple Reactive Solid | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Purple Solid Reactive | 16 | 2.541 | 0.035 | — | LED | Reactive Solid / 500, 1500 Siaair Micro Pad | [자료](<https://hammerbowling.com/products/purple-solid-reactive>) |
 | Purple Solid Reactive | 15 | 2.586 | 0.027 | — | LED | Reactive Solid / 500, 1500 Siaair Micro Pad | [자료](<https://hammerbowling.com/products/purple-solid-reactive>) |
 | Purple Solid Reactive | 14 | 2.605 | 0.026 | — | LED | Reactive Solid / 500, 1500 Siaair Micro Pad | [자료](<https://hammerbowling.com/products/purple-solid-reactive>) |
@@ -686,7 +685,6 @@
 | Raw Hammer Black | 12 | 2.608 | 0.040 | — | Raw Hammer / S ymmetric | Juiced Solid / 500, 1500, 3000 Siaair Micro Pad | [자료](<https://hammerbowling.com/products/raw-hammer-black>) |
 | Raw Hammer Black | 11 | 2.769 | 0.002 | — | Raw Hammer / S ymmetric | Juiced Solid / 500, 1500, 3000 Siaair Micro Pad | [자료](<https://hammerbowling.com/products/raw-hammer-black>) |
 | Raw Hammer Black | 10 | 2.800 | 0.002 | — | Raw Hammer / S ymmetric | Juiced Solid / 500, 1500, 3000 Siaair Micro Pad | [자료](<https://hammerbowling.com/products/raw-hammer-black>) |
-| Raw Hammer Black/Blue/Orange | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Raw Hammer Black/Grey | 16 | 2.543 | 0.033 | — | Raw Hammer | Juiced Solid / 500, 1500, 3000 Siaair Micro Pad | [자료](<https://hammerbowling.com/products/raw-hammer-black-grey>) |
 | Raw Hammer Black/Grey | 15 | 2.537 | 0.038 | — | Raw Hammer | Juiced Solid / 500, 1500, 3000 Siaair Micro Pad | [자료](<https://hammerbowling.com/products/raw-hammer-black-grey>) |
 | Raw Hammer Black/Grey | 14 | 2.554 | 0.038 | — | Raw Hammer | Juiced Solid / 500, 1500, 3000 Siaair Micro Pad | [자료](<https://hammerbowling.com/products/raw-hammer-black-grey>) |
@@ -701,7 +699,6 @@
 | Raw Hammer Black/Purple/Teal | 12 | 2.608 | 0.040 | — | Raw Hammer | Juiced Pearl / 500, 1000, 2000 Siaair / Factory Polish | [자료](<https://hammerbowling.com/products/raw-hammer-black-purple-teal>) |
 | Raw Hammer Black/Purple/Teal | 11 | 2.769 | 0.002 | — | Raw Hammer | Juiced Pearl / 500, 1000, 2000 Siaair / Factory Polish | [자료](<https://hammerbowling.com/products/raw-hammer-black-purple-teal>) |
 | Raw Hammer Black/Purple/Teal | 10 | 2.800 | 0.002 | — | Raw Hammer | Juiced Pearl / 500, 1000, 2000 Siaair / Factory Polish | [자료](<https://hammerbowling.com/products/raw-hammer-black-purple-teal>) |
-| Raw Hammer Black/Red/Smoke | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Raw Hammer Blue/Silver/White | 16 | 2.543 | 0.033 | — | Raw Hammer / S ymmetric | Juiced Pearl / 500, 1000, 2000 Siaair / Factory Polish | [자료](<https://hammerbowling.com/products/raw-hammer-blue-silver-white>) |
 | Raw Hammer Blue/Silver/White | 15 | 2.537 | 0.038 | — | Raw Hammer / S ymmetric | Juiced Pearl / 500, 1000, 2000 Siaair / Factory Polish | [자료](<https://hammerbowling.com/products/raw-hammer-blue-silver-white>) |
 | Raw Hammer Blue/Silver/White | 14 | 2.554 | 0.038 | — | Raw Hammer / S ymmetric | Juiced Pearl / 500, 1000, 2000 Siaair / Factory Polish | [자료](<https://hammerbowling.com/products/raw-hammer-blue-silver-white>) |
@@ -901,7 +898,6 @@
 | The Sauce | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | The Sauce - Black / Violet / Gold | — | — | — | — | Contrusion Core Shape; Low Mass Bias Non-Symmetric / Symmetrical | Aggressive Edge Coverstock / 4000 Grit Abralon | [자료](<https://hammerbowling.com/products/the-sauce-black-violet-gold>) |
 | The Sauce - Red / Black / Magenta | — | — | — | — | Modified Contrusion / Symmetric | Aggression Solid CFI / 500/2000 Abralon | [자료](<https://hammerbowling.com/products/the-sauce-red-black-magenta>) |
-| The Sauce Red/Magenta/Black | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | The Scorpion Black/Blue | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | The Scorpion Black/Purple/Blue | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | The Scorpion Hybrid | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |

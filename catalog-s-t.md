@@ -793,6 +793,7 @@
 | PhysiX Inspire | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | PhysiX M | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | PhysiX Maestro | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| PhysiX Paint The Lanes Pink | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | PhysiX Power Elite | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | PhysiX Power Elite Blue | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | PhysiX Power Elite IV | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
@@ -1221,12 +1222,6 @@
 | Zero Gravity Grip | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Zero Parallax | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 
-## storm
-
-| 볼링공 | lb | RG | Diff | Int. Diff | 코어 | 외피 / 출고 표면 | 출처 |
-|---|---:|---:|---:|---:|---|---|---|
-| PhysiX Paint The Lanes Pink | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-
 ## Storm (High Score Products)
 
 | 볼링공 | lb | RG | Diff | Int. Diff | 코어 | 외피 / 출고 표면 | 출처 |
@@ -1588,7 +1583,6 @@
 | Alias | 12 | 2.610 | 0.046 | — | Alias / Asymmetrical | Prime Hybrid / 500, 2000 Abralon® | [자료](<https://trackbowling.com/products/alias>) |
 | Alias Xpress | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Animal | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Animal Untamed | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Archetype | 16 | 2.526 | 0.046 | 0.018 | I-Core 3.0 Slim / Asymmetrical | QR-11 Solid / 500, 1500 Siaair | [자료](<https://trackbowling.com/products/archetype>) |
 | Archetype | 15 | 2.518 | 0.053 | 0.020 | I-Core 3.0 Slim / Asymmetrical | QR-11 Solid / 500, 1500 Siaair | [자료](<https://trackbowling.com/products/archetype>) |
 | Archetype | 14 | 2.523 | 0.053 | 0.024 | I-Core 3.0 Slim / Asymmetrical | QR-11 Solid / 500, 1500 Siaair | [자료](<https://trackbowling.com/products/archetype>) |

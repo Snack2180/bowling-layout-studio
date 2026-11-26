@@ -863,13 +863,8 @@
 
 | 볼링공 | lb | RG | Diff | Int. Diff | 코어 | 외피 / 출고 표면 | 출처 |
 |---|---:|---:|---:|---:|---|---|---|
-| Bowl Star | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-
-## Bowl-Star
-
-| 볼링공 | lb | RG | Diff | Int. Diff | 코어 | 외피 / 출고 표면 | 출처 |
-|---|---:|---:|---:|---:|---|---|---|
 | Bong Coo MVP | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Bowl Star | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 
 ## Bowl.HK
 
@@ -1411,7 +1406,6 @@
 | Move Light Blue/Purple | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Move Purple/Orange | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Move Yellow/Blue | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Mystic Aura | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | N-Valkyrie | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Nebraska Husker | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | New York Yankees | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
@@ -1451,7 +1445,6 @@
 | Onyx Soul Nirvana | 12 | 2.612 | 0.043 | 0.011 | New Nirvana Ultra Low RG 4.0+ / Asymmetrical | ECS Hook Solid Ultra 2.0 HK22C / 500, 1000, 1500 Siaair | [자료](<https://www.abowl.co.kr/us/goods/goods_view.php?goodsNo=8232>) |
 | Original Inferno | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Paint Splatter | — | — | — | — | — | Polyester / Crown Factory Polish | [자료](<https://brunswickbowling.com/products/balls/current/paint-splatter>) |
-| Paranormal Aura | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Paranormal Aura 2015 | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Parker Bohn International I | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Parker Bohn International II | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
@@ -1712,7 +1705,6 @@
 | Rhino Pro Brute | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Rhino Pro Forest Green | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Rhino Pro Gold | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Rhino Pro Ivory | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Rhino Pro LE Blue | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Rhino Pro Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Rhino Pro Purple | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
@@ -2496,7 +2488,6 @@
 | Freeze - Pink / Black | 16 | 2.56 | 0.045 | — | Modified Messenger | NE2 / 4000 Polished | [자료](<https://columbia300.com/products/freeze-pink-black>) |
 | Freeze - Pink / Black | 15 | 2.56 | 0.047 | — | Modified Messenger | NE2 / 4000 Polished | [자료](<https://columbia300.com/products/freeze-pink-black>) |
 | Freeze - Pink / Black | 14 | 2.56 | 0.049 | — | Modified Messenger | NE2 / 4000 Polished | [자료](<https://columbia300.com/products/freeze-pink-black>) |
-| Freeze Black/Pink | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Freeze Black/Silver | 16 | 2.56 | 0.045 | — | Modified Messenger | NE2 / 4000 grit Abralon® w/Powerhouse Factory Finish Polish | [자료](<https://columbia300.com/products/freeze-black-silver>) |
 | Freeze Black/Silver | 15 | 2.56 | 0.047 | — | Modified Messenger | NE2 / 4000 grit Abralon® w/Powerhouse Factory Finish Polish | [자료](<https://columbia300.com/products/freeze-black-silver>) |
 | Freeze Black/Silver | 14 | 2.56 | 0.049 | — | Modified Messenger | NE2 / 4000 grit Abralon® w/Powerhouse Factory Finish Polish | [자료](<https://columbia300.com/products/freeze-black-silver>) |
@@ -2519,7 +2510,6 @@
 | Freeze Hybrid | 10 | 2.72 | 0.031 | — | Symmetric / Symmetrical | New Era Hybrid / 2000 / PH Factory Finish Polish | [자료](<https://columbia300.com/products/freeze-hybrid>) |
 | Freeze Navy Blue/Purple/Yellow | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Freeze Orange/Green | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Freeze Purple/Orange | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Freeze Red/Blue | 16 | 2.56 | 0.045 | — | Modified Messenger | NE2 / 4000 grit Abralon® w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/freeze-red-blue>) |
 | Freeze Red/Blue | 15 | 2.56 | 0.047 | — | Modified Messenger | NE2 / 4000 grit Abralon® w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/freeze-red-blue>) |
 | Freeze Red/Blue | 14 | 2.56 | 0.049 | — | Modified Messenger | NE2 / 4000 grit Abralon® w/ Power House Factory Finish Polish | [자료](<https://columbia300.com/products/freeze-red-blue>) |
@@ -2895,7 +2885,6 @@
 | Pure Swing | 14 | 2.53 | 0.056 | — | Full Swing | Full Tilt 5.0 Pearl / 800, 1000 Abralon® w/ Power House Factory Finish | [자료](<https://columbia300.com/products/pure-swing>) |
 | Purple Quake | — | — | — | — | 2-Piece | Reactive / Matte | [자료](<https://columbia300.com/products/purple-quake>) |
 | Quake Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Quake Purple | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Quaker State 1988 Pro-Am | — | — | — | — | 3-Piece | Polyester / Polished | [자료](<https://columbia300.com/products/quaker-state-1988-pro-am-ball>) |
 | Race C300 | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Race C300 Hybrid | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |

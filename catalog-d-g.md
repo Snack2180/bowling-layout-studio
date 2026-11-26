@@ -187,7 +187,6 @@
 | Misfit Neon Yellow Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Misfit Pearl | 15 | 2.545 | 0.032 | — | High RG Misfit | Class 1L Reactive / 500 Siaair / Rough Buff / High Gloss | [자료](<https://dv8bowling.com/products/balls/retired/misfit-pearl>) |
 | Misfit Violet/White Hybrid | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Misfit Yellow/Magenta | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Nasty Rumor | 15 | 2.534 | 0.048 | — | Rumor Medium RG Symmetric | Deception Pearl Plus / 500 Siaair / Crown Factory Compound | [자료](<https://dv8bowling.com/products/balls/retired/nasty-rumor>) |
 | Night Prowler | — | — | — | — | Divergent | N-Forcer SF / 500 Siaair / Crown Factory Compound | [자료](<https://dv8bowling.com/products/balls/retired/night-prowler>) |
 | Nightmare | 15 | 2.505 | 0.052 | 0.013 | Nightmare Low RG / Asymmetrical | Class 8 Reactive / 500, 1,000, and 4,000 Siaair Micro Pad | [자료](<https://dv8bowling.com/products/balls/retired/nightmare>) |
@@ -691,7 +690,6 @@
 | Cyclone Pro Model Purple/Black | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Cyclone Pro Model Red/Gold | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Cyclone Purple/Orange/Purple/Red | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Cyclone Purple/Orange/Red | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Cyclone Purple/Orange/Yellow | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Cyclone Purple/Teal/Lime | 16 | 2.520 | 0.047 | — | Cyclone Torq | GB 10.7 / 800, 1000, 2000, 4000 Abralon® with Power House Factory Finish Polish | [자료](<https://ebonite.com/products/cyclone-purple-teal-lime>) |
 | Cyclone Purple/Teal/Lime | 15 | 2.530 | 0.053 | — | Cyclone Torq | GB 10.7 / 800, 1000, 2000, 4000 Abralon® with Power House Factory Finish Polish | [자료](<https://ebonite.com/products/cyclone-purple-teal-lime>) |
@@ -877,12 +875,12 @@
 | Game Breaker | 12 | 2.620 | 0.046 | — | VII | GB 10.7 | [자료](<https://ebonite.com/products/gamebreaker>) |
 | Game Breaker | 11 | 2.620 | 0.032 | — | VII | GB 10.7 | [자료](<https://ebonite.com/products/gamebreaker>) |
 | Game Breaker | 10 | 2.720 | 0.031 | — | VII | GB 10.7 | [자료](<https://ebonite.com/products/gamebreaker>) |
-| Game Breaker 2 | 16 | 2.491 | 0.041 | — | Enhanced V2 | GB 10.7 Solid / 500, 2000 Siaair Micro Pad | [자료](<https://ebonite.com/products/game-breaker-2>) |
-| Game Breaker 2 | 15 | 2.480 | 0.048 | — | Enhanced V2 | GB 10.7 Solid / 500, 2000 Siaair Micro Pad | [자료](<https://ebonite.com/products/game-breaker-2>) |
-| Game Breaker 2 | 14 | 2.517 | 0.048 | — | Enhanced V2 | GB 10.7 Solid / 500, 2000 Siaair Micro Pad | [자료](<https://ebonite.com/products/game-breaker-2>) |
-| Game Breaker 2 | 13 | 2.574 | 0.040 | — | Enhanced V2 | GB 10.7 Solid / 500, 2000 Siaair Micro Pad | [자료](<https://ebonite.com/products/game-breaker-2>) |
-| Game Breaker 2 | 12 | 2.597 | 0.040 | — | Enhanced V2 | GB 10.7 Solid / 500, 2000 Siaair Micro Pad | [자료](<https://ebonite.com/products/game-breaker-2>) |
-| Game Breaker 2 (2022) | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Game Breaker 2 | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
+| Game Breaker 2 (2022) | 16 | 2.491 | 0.041 | — | Enhanced V2 | GB 10.7 Solid / 500, 2000 Siaair Micro Pad | [자료](<https://ebonite.com/products/game-breaker-2>) |
+| Game Breaker 2 (2022) | 15 | 2.480 | 0.048 | — | Enhanced V2 | GB 10.7 Solid / 500, 2000 Siaair Micro Pad | [자료](<https://ebonite.com/products/game-breaker-2>) |
+| Game Breaker 2 (2022) | 14 | 2.517 | 0.048 | — | Enhanced V2 | GB 10.7 Solid / 500, 2000 Siaair Micro Pad | [자료](<https://ebonite.com/products/game-breaker-2>) |
+| Game Breaker 2 (2022) | 13 | 2.574 | 0.040 | — | Enhanced V2 | GB 10.7 Solid / 500, 2000 Siaair Micro Pad | [자료](<https://ebonite.com/products/game-breaker-2>) |
+| Game Breaker 2 (2022) | 12 | 2.597 | 0.040 | — | Enhanced V2 | GB 10.7 Solid / 500, 2000 Siaair Micro Pad | [자료](<https://ebonite.com/products/game-breaker-2>) |
 | Game Breaker 2 Area | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Game Breaker 2 Gold | 16 | 2.490 | 0.041 | — | Enhanced V2 | GB 10.7 Pearl / 500, 1000 Abralon® Polished w/Power House Factory Finish Polish | [자료](<https://ebonite.com/products/game-breaker-2-gold>) |
 | Game Breaker 2 Gold | 15 | 2.480 | 0.048 | — | Enhanced V2 | GB 10.7 Pearl / 500, 1000 Abralon® Polished w/Power House Factory Finish Polish | [자료](<https://ebonite.com/products/game-breaker-2-gold>) |
@@ -1740,10 +1738,8 @@
 | Tornado Black/Purple/Silver | 14 | 2.670 | 0.045 | — | Full size core w/offset flip puck | F5 Reactive | [자료](<https://ebonite.com/products/tornado-black-purple-silver>) |
 | Tornado Black/Purple/Silver | 13 | 2.700 | 0.034 | — | Full size core w/offset flip puck | F5 Reactive | [자료](<https://ebonite.com/products/tornado-black-purple-silver>) |
 | Tornado Black/Purple/Silver | 12 | 2.730 | 0.036 | — | Full size core w/offset flip puck | F5 Reactive | [자료](<https://ebonite.com/products/tornado-black-purple-silver>) |
-| Tornado Black/Red/Orange | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Tornado Blue/Violet Sparkle | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Tornado Navy Green Silver | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Tornado Navy/Red/Gold | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Tornado Pearl | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Tornado Purple/Red/Gold | 16 | 2.640 | 0.034 | — | Full size core w/offset flip block | F5 Reactive | [자료](<https://ebonite.com/products/tornado-purple-red-gold>) |
 | Tornado Purple/Red/Gold | 15 | 2.650 | 0.040 | — | Full size core w/offset flip block | F5 Reactive | [자료](<https://ebonite.com/products/tornado-purple-red-gold>) |
@@ -1769,7 +1765,6 @@
 | Tornado Silver/Navy/Gold | 11 | 2.770 | 0.020 | — | Full Pancake with Offset Flip Puck | Super Tack Plus Reactive | [자료](<https://ebonite.com/products/tornado-silver-navy-gold>) |
 | Tornado Silver/Navy/Gold | 10 | 2.810 | 0.020 | — | Full Pancake with Offset Flip Puck | Super Tack Plus Reactive | [자료](<https://ebonite.com/products/tornado-silver-navy-gold>) |
 | Tornado TPS | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
-| Tornado Turquoise/Navy/Silver | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Tornado Violet/Red | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Tornado Warning Black/Purple | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Tornado Warning Burgundy/Purple/Gold | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |

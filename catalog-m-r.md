@@ -1080,7 +1080,6 @@
 | Radical Conspiracy | 16 | 2.474 | 0.056 | 0.021 | Conspiracy Asymmetric / Asymmetrical | HK22+ Solid / 500, 2000 Siaair Micro Pad | [자료](<https://radicalbowling.com/products/balls/retired/radical-conspiracy>) |
 | Radical Conspiracy | 15 | 2.487 | 0.056 | 0.021 | Conspiracy Asymmetric / Asymmetrical | HK22+ Solid / 500, 2000 Siaair Micro Pad | [자료](<https://radicalbowling.com/products/balls/retired/radical-conspiracy>) |
 | Radical Conspiracy | 14 | 2.503 | 0.056 | 0.021 | Conspiracy Asymmetric / Asymmetrical | HK22+ Solid / 500, 2000 Siaair Micro Pad | [자료](<https://radicalbowling.com/products/balls/retired/radical-conspiracy>) |
-| Radical Spare | — | — | — | — | — | — | [자료](<https://bowl.com/approved-ball-list>) |
 | Radical Spare Ball | — | — | — | — | Standard 3-Piece | Polyester / High Gloss | [자료](<https://radicalbowling.com/products/balls/retired/radical-spare-ball>) |
 | Rattler | 15 | 2.480 | 0.035 | — | Rattler Symmetric | S.H.A.R.P. Solid / 500, 1500, 4000 Siaair | [자료](<https://radicalbowling.com/products/balls/retired/rattler>) |
 | Rattler Big Bite | 16 | 2.493 | 0.030 | — | Rattler Symmetric | S.H.A.R.P. Hybrid / 500, 1500, 3000, Siaair Micro Pad | [자료](<https://radicalbowling.com/products/balls/retired/rattler-big-bite>) |
